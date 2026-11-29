@@ -1,0 +1,26 @@
+{
+  "id": 21,
+  "slug": "021-restaurant-recommendation-assistant",
+  "name": "Restaurant recommendation assistant",
+  "category": "02-food-dining",
+  "purpose": "Recommends restaurants that fit a group's tastes, budget, location, and occasion. The user describes the situation, sees a short ranked list with reasons, refines by chatting, and moves on to booking or directions.",
+  "flow": [
+    "Chat UI",
+    "Preference parser",
+    "Places search APIs",
+    "Review/fit ranker",
+    "Explanation generator",
+    "Map/booking handoff"
+  ],
+  "tools": [
+    "Preference parser",
+    "Places search APIs",
+    "Review/fit ranker",
+    "Explanation generator"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/02-food-dining/021-restaurant-recommendation-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/021-restaurant-recommendation-assistant.mmd",
+  "documentationPath": "docs/architectures/02-food-dining.md#restaurant-recommendation-assistant",
+  "sampleRequest": "Demonstrate the main workflow for restaurant recommendation assistant"
+}

@@ -1,0 +1,26 @@
+{
+  "id": 4,
+  "slug": "004-product-discovery-assistant",
+  "name": "Product discovery assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Helps shoppers who do not know what to search for. They browse by need, mood or use case, refine through facets and conversation, and discover products they would not have found by keyword.",
+  "flow": [
+    "Query/browse UI",
+    "intent and facet agent",
+    "hybrid retrieval keyword + vector + graph",
+    "diversified reranker",
+    "explained results",
+    "refinement loop"
+  ],
+  "tools": [
+    "intent and facet agent",
+    "hybrid retrieval keyword + vector + graph",
+    "diversified reranker",
+    "explained results"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/004-product-discovery-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/004-product-discovery-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#product-discovery-assistant",
+  "sampleRequest": "Demonstrate the main workflow for product discovery assistant"
+}

@@ -1,0 +1,25 @@
+{
+  "id": 51,
+  "slug": "051-fitness-coach",
+  "name": "Fitness coach",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed conversational coach that turns goals, equipment, and schedule into daily training guidance. Journey: consent and goal intake, readiness screening, plan, guided session with live adjustments, weekly review. It does not diagnose or replace doctors or qualified trainers.",
+  "flow": [
+    "Mobile app",
+    "API gateway",
+    "Coach agent",
+    "Planner/Safety rules",
+    "Profile + Activity store",
+    "Wearable connectors"
+  ],
+  "tools": [
+    "Coach agent",
+    "Planner/Safety rules",
+    "Profile + Activity store"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/051-fitness-coach.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/051-fitness-coach.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#fitness-coach",
+  "sampleRequest": "Demonstrate the main workflow for fitness coach"
+}

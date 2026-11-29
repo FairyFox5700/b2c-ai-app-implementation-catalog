@@ -1,0 +1,26 @@
+{
+  "id": 19,
+  "slug": "019-recipe-assistant",
+  "name": "Recipe assistant",
+  "category": "02-food-dining",
+  "purpose": "Finds, adapts, and guides cooking of recipes. The user describes ingredients, cuisine, or constraints, picks a result, scales or substitutes ingredients, and receives hands-free step-by-step guidance with timers and troubleshooting.",
+  "flow": [
+    "Text/voice UI",
+    "Intent router",
+    "Recipe search hybrid",
+    "Adaptation engine",
+    "Cooking-mode session",
+    "Timer/voice output"
+  ],
+  "tools": [
+    "Intent router",
+    "Recipe search hybrid",
+    "Adaptation engine",
+    "Cooking-mode session"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/02-food-dining/019-recipe-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/019-recipe-assistant.mmd",
+  "documentationPath": "docs/architectures/02-food-dining.md#recipe-assistant",
+  "sampleRequest": "Demonstrate the main workflow for recipe assistant"
+}

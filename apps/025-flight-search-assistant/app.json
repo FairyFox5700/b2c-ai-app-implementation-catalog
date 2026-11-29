@@ -1,0 +1,26 @@
+{
+  "id": 25,
+  "slug": "025-flight-search-assistant",
+  "name": "Flight-search assistant",
+  "category": "03-travel-events",
+  "purpose": "Finds and compares flights using natural-language preferences. The user states route, dates, flexibility, and priorities; the assistant returns ranked itineraries with tradeoffs, explains fare rules, and can set price alerts.",
+  "flow": [
+    "Chat UI",
+    "Query normalizer",
+    "Flight search APIs",
+    "Itinerary ranker",
+    "Fare-rule explainer",
+    "Price alert service"
+  ],
+  "tools": [
+    "Query normalizer",
+    "Flight search APIs",
+    "Itinerary ranker",
+    "Fare-rule explainer"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/03-travel-events/025-flight-search-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/025-flight-search-assistant.mmd",
+  "documentationPath": "docs/architectures/03-travel-events.md#flight-search-assistant",
+  "sampleRequest": "Demonstrate the main workflow for flight-search assistant"
+}

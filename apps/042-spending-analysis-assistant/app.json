@@ -1,0 +1,26 @@
+{
+  "id": 42,
+  "slug": "042-spending-analysis-assistant",
+  "name": "Spending-analysis assistant",
+  "category": "05-finance-legal-automotive",
+  "purpose": "A proposed assistant that turns raw transactions into understandable insight. The user uploads or links transactions, sees categorized spending, trends, recurring charges and anomalies, asks natural-language questions (\"why was March higher?\"), and receives suggestions for review rather than orders.",
+  "flow": [
+    "Transaction feed",
+    "normalizer",
+    "categorizer",
+    "analytics store SQL",
+    "query agent",
+    "insights UI"
+  ],
+  "tools": [
+    "normalizer",
+    "categorizer",
+    "analytics store SQL",
+    "query agent"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/042-spending-analysis-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/042-spending-analysis-assistant.mmd",
+  "documentationPath": "docs/architectures/05-finance-legal-automotive.md#spending-analysis-assistant",
+  "sampleRequest": "Demonstrate the main workflow for spending-analysis assistant"
+}

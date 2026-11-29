@@ -1,0 +1,26 @@
+{
+  "id": 36,
+  "slug": "036-rental-assistant",
+  "name": "Rental assistant",
+  "category": "04-home-property",
+  "purpose": "Helps renters find apartments and manage the rental process. The user sets budget and needs, sees vetted listings with true monthly cost, receives scam warnings, schedules tours, and gets help with applications and lease questions.",
+  "flow": [
+    "Chat UI",
+    "Rental listing search",
+    "Scam/cost analyzer",
+    "Tour scheduler",
+    "Application assistant",
+    "Lease explainer"
+  ],
+  "tools": [
+    "Rental listing search",
+    "Scam/cost analyzer",
+    "Tour scheduler",
+    "Application assistant"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/04-home-property/036-rental-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/036-rental-assistant.mmd",
+  "documentationPath": "docs/architectures/04-home-property.md#rental-assistant",
+  "sampleRequest": "Demonstrate the main workflow for rental assistant"
+}

@@ -1,0 +1,28 @@
+{
+  "id": 7,
+  "slug": "007-visual-product-search-app",
+  "name": "Visual product-search app",
+  "category": "01-commerce-retail",
+  "purpose": "Lets users search with a photo, screenshot or sketch to find the same or similar products. The user takes a photo, crops the region of interest, receives exact and similar matches, and refines with text such as \"in blue\".",
+  "flow": [
+    "Image upload",
+    "preprocessing/detection",
+    "embedding model",
+    "vector index",
+    "exact-match verifier + similar-item ranker",
+    "results",
+    "text refinement"
+  ],
+  "tools": [
+    "preprocessing/detection",
+    "embedding model",
+    "vector index",
+    "exact-match verifier + similar-item ranker",
+    "results"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/007-visual-product-search-app.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/007-visual-product-search-app.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#visual-product-search-app",
+  "sampleRequest": "Demonstrate the main workflow for visual product-search app"
+}

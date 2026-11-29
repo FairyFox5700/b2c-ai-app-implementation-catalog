@@ -1,0 +1,26 @@
+{
+  "id": 55,
+  "slug": "055-habit-building-assistant",
+  "name": "Habit-building assistant",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed assistant that helps users define tiny habits, anchor them to routines, and recover from lapses. Journey: consent, choose a habit, set cue and reward, daily prompts, weekly reflection. It is a wellness tool, not therapy or medical care, and does not replace professionals.",
+  "flow": [
+    "Mobile app",
+    "Habit agent",
+    "Habit engine cues, streaks",
+    "Scheduler",
+    "Push/SMS",
+    "Insights store"
+  ],
+  "tools": [
+    "Habit agent",
+    "Habit engine cues, streaks",
+    "Scheduler",
+    "Push/SMS"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/055-habit-building-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/055-habit-building-assistant.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#habit-building-assistant",
+  "sampleRequest": "Demonstrate the main workflow for habit-building assistant"
+}

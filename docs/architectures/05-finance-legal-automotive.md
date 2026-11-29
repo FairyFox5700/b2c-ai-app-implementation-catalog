@@ -56,6 +56,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/05-finance-legal-automotive/
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [040-personal-finance-coach](../../apps/040-personal-finance-coach/README.md).
 - **Catalog mapping:** [App #40 in Finance, insurance, legal and automotive](../../README.md#finance-insurance-legal-and-automotive).
 <!-- implementation-links:auto:end -->
 
@@ -102,6 +103,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/05-finance-legal-automotive/
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [041-budget-planning-assistant](../../apps/041-budget-planning-assistant/README.md).
 - **Catalog mapping:** [App #41 in Finance, insurance, legal and automotive](../../README.md#finance-insurance-legal-and-automotive).
 <!-- implementation-links:auto:end -->
 
@@ -148,6 +150,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/05-finance-legal-automotive/
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [042-spending-analysis-assistant](../../apps/042-spending-analysis-assistant/README.md).
 - **Catalog mapping:** [App #42 in Finance, insurance, legal and automotive](../../README.md#finance-insurance-legal-and-automotive).
 <!-- implementation-links:auto:end -->
 
@@ -194,6 +197,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/05-finance-legal-automotive/
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [043-savings-goal-coach](../../apps/043-savings-goal-coach/README.md).
 - **Catalog mapping:** [App #43 in Finance, insurance, legal and automotive](../../README.md#finance-insurance-legal-and-automotive).
 <!-- implementation-links:auto:end -->
 
@@ -240,6 +244,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/05-finance-legal-automotive/
 
 - **Azure / Microsoft (Base match):** [Azure Search + OpenAI C# RAG app](https://github.com/Azure-Samples/azure-search-openai-demo-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [044-insurance-policy-assistant](../../apps/044-insurance-policy-assistant/README.md).
 - **Catalog mapping:** [App #44 in Finance, insurance, legal and automotive](../../README.md#finance-insurance-legal-and-automotive).
 <!-- implementation-links:auto:end -->
 
@@ -286,6 +291,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/05-finance-legal-automotive/
 
 - **Azure / Microsoft (Base match):** [Multi-Agent Orchestration Workshop](https://github.com/Azure-Samples/multi-agent-orchestration-workshop) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [LangChain deployment cookbook](https://github.com/langchain-ai/deployment-cookbook).
+- **Runnable local prototype:** [045-insurance-claim-assistant](../../apps/045-insurance-claim-assistant/README.md).
 - **Catalog mapping:** [App #45 in Finance, insurance, legal and automotive](../../README.md#finance-insurance-legal-and-automotive).
 <!-- implementation-links:auto:end -->
 
@@ -332,6 +338,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/05-finance-legal-automotive/
 
 - **Azure / Microsoft (Base match):** [Azure Search + OpenAI C# RAG app](https://github.com/Azure-Samples/azure-search-openai-demo-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [046-consumer-contract-explainer](../../apps/046-consumer-contract-explainer/README.md).
 - **Catalog mapping:** [App #46 in Finance, insurance, legal and automotive](../../README.md#finance-insurance-legal-and-automotive).
 <!-- implementation-links:auto:end -->
 
@@ -378,6 +385,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/05-finance-legal-automotive/
 
 - **Azure / Microsoft (Base match):** [Azure Search + OpenAI C# RAG app](https://github.com/Azure-Samples/azure-search-openai-demo-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [047-tax-document-organizer](../../apps/047-tax-document-organizer/README.md).
 - **Catalog mapping:** [App #47 in Finance, insurance, legal and automotive](../../README.md#finance-insurance-legal-and-automotive).
 <!-- implementation-links:auto:end -->
 
@@ -424,6 +432,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/05-finance-legal-automotive/
 
 - **Azure / Microsoft (Adjacent match):** [eShopLite reference apps](https://github.com/Azure-Samples/eShopLite) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel semantic image search](https://github.com/vercel-labs/semantic-image-search).
+- **Runnable local prototype:** [048-car-buying-assistant](../../apps/048-car-buying-assistant/README.md).
 - **Catalog mapping:** [App #48 in Finance, insurance, legal and automotive](../../README.md#finance-insurance-legal-and-automotive).
 <!-- implementation-links:auto:end -->
 
@@ -470,6 +479,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/05-finance-legal-automotive/
 
 - **Azure / Microsoft (Adjacent match):** [eShopLite reference apps](https://github.com/Azure-Samples/eShopLite) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel semantic image search](https://github.com/vercel-labs/semantic-image-search).
+- **Runnable local prototype:** [049-vehicle-comparison-assistant](../../apps/049-vehicle-comparison-assistant/README.md).
 - **Catalog mapping:** [App #49 in Finance, insurance, legal and automotive](../../README.md#finance-insurance-legal-and-automotive).
 <!-- implementation-links:auto:end -->
 
@@ -516,6 +526,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/05-finance-legal-automotive/
 
 - **Azure / Microsoft (Adjacent match):** [eShopSupport](https://github.com/dotnet/eShopSupport) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph customer-support workflow](https://github.com/langchain-ai/langgraph/tree/main/examples/customer-support).
+- **Runnable local prototype:** [050-vehicle-maintenance-assistant](../../apps/050-vehicle-maintenance-assistant/README.md).
 - **Catalog mapping:** [App #50 in Finance, insurance, legal and automotive](../../README.md#finance-insurance-legal-and-automotive).
 <!-- implementation-links:auto:end -->
 

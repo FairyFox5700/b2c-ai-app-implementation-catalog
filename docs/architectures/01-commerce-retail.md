@@ -57,6 +57,7 @@ A conversational assistant that turns a vague need ("running shoes under 120 EUR
 
 - **Azure / Microsoft (Exact match):** [Fashion Assistant with Foundry agents](https://github.com/Azure-Samples/app-service-aspire-eshop-agents) — implements the same scenario and is the closest starting point.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [001-personal-shopping-assistant](../../apps/001-personal-shopping-assistant/README.md).
 - **Catalog mapping:** [App #1 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -117,6 +118,7 @@ Suggests complete outfits for an occasion, body preference and budget. The user 
 
 - **Azure / Microsoft (Exact match):** [Fashion Assistant with Foundry agents](https://github.com/Azure-Samples/app-service-aspire-eshop-agents) — implements the same scenario and is the closest starting point.
 - **LangChain / Vercel alternative:** [Vercel semantic image search](https://github.com/vercel-labs/semantic-image-search).
+- **Runnable local prototype:** [002-fashion-and-styling-assistant](../../apps/002-fashion-and-styling-assistant/README.md).
 - **Catalog mapping:** [App #2 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -176,6 +178,7 @@ Helps users catalog clothes they already own, plan outfits from them, and spot g
 
 - **Azure / Microsoft (Exact match):** [Fashion Assistant with Foundry agents](https://github.com/Azure-Samples/app-service-aspire-eshop-agents) — implements the same scenario and is the closest starting point.
 - **LangChain / Vercel alternative:** [Vercel semantic image search](https://github.com/vercel-labs/semantic-image-search).
+- **Runnable local prototype:** [003-personal-wardrobe-assistant](../../apps/003-personal-wardrobe-assistant/README.md).
 - **Catalog mapping:** [App #3 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -235,6 +238,7 @@ Helps shoppers who do not know what to search for. They browse by need, mood or 
 
 - **Azure / Microsoft (Adjacent match):** [eShopLite reference apps](https://github.com/Azure-Samples/eShopLite) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel semantic image search](https://github.com/vercel-labs/semantic-image-search).
+- **Runnable local prototype:** [004-product-discovery-assistant](../../apps/004-product-discovery-assistant/README.md).
 - **Catalog mapping:** [App #4 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -294,6 +298,7 @@ Compares two to five products on the criteria the user cares about. The user pic
 
 - **Azure / Microsoft (Adjacent match):** [eShopLite reference apps](https://github.com/Azure-Samples/eShopLite) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel semantic image search](https://github.com/vercel-labs/semantic-image-search).
+- **Runnable local prototype:** [005-product-comparison-assistant](../../apps/005-product-comparison-assistant/README.md).
 - **Catalog mapping:** [App #5 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -353,6 +358,7 @@ Finds suitable gifts for a recipient, occasion and budget. The buyer answers a s
 
 - **Azure / Microsoft (Adjacent match):** [eShopLite reference apps](https://github.com/Azure-Samples/eShopLite) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel semantic image search](https://github.com/vercel-labs/semantic-image-search).
+- **Runnable local prototype:** [006-gift-recommendation-assistant](../../apps/006-gift-recommendation-assistant/README.md).
 - **Catalog mapping:** [App #6 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -412,6 +418,7 @@ Lets users search with a photo, screenshot or sketch to find the same or similar
 
 - **Azure / Microsoft (Adjacent match):** [eShopLite reference apps](https://github.com/Azure-Samples/eShopLite) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel semantic image search](https://github.com/vercel-labs/semantic-image-search).
+- **Runnable local prototype:** [007-visual-product-search-app](../../apps/007-visual-product-search-app/README.md).
 - **Catalog mapping:** [App #7 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -471,6 +478,7 @@ Helps users complete and optimize a cart. While shopping, it flags compatibility
 
 - **Azure / Microsoft (Adjacent match):** [Garden Shop AI Chat](https://github.com/dotnet/maui-labs/tree/main/samples/AIExtensions.Sample.Garden) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph auth + payments app (archived reference)](https://github.com/langchain-ai/agent-auth-payments).
+- **Runnable local prototype:** [008-shopping-cart-assistant](../../apps/008-shopping-cart-assistant/README.md).
 - **Catalog mapping:** [App #8 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -530,6 +538,7 @@ Reduces friction and errors during checkout. It helps with address correction, s
 
 - **Azure / Microsoft (Adjacent match):** [Garden Shop AI Chat](https://github.com/dotnet/maui-labs/tree/main/samples/AIExtensions.Sample.Garden) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph auth + payments app (archived reference)](https://github.com/langchain-ai/agent-auth-payments).
+- **Runnable local prototype:** [009-checkout-assistant](../../apps/009-checkout-assistant/README.md).
 - **Catalog mapping:** [App #9 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -589,6 +598,7 @@ Answers "where is my order?" across channels. The user asks via chat, SMS or ema
 
 - **Azure / Microsoft (Adjacent match):** [eShopSupport](https://github.com/dotnet/eShopSupport) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph customer-support workflow](https://github.com/langchain-ai/langgraph/tree/main/examples/customer-support).
+- **Runnable local prototype:** [010-order-tracking-assistant](../../apps/010-order-tracking-assistant/README.md).
 - **Catalog mapping:** [App #10 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -648,6 +658,7 @@ Detects and resolves delivery problems such as delays, failed attempts, damage, 
 
 - **Azure / Microsoft (Adjacent match):** [eShopSupport](https://github.com/dotnet/eShopSupport) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph customer-support workflow](https://github.com/langchain-ai/langgraph/tree/main/examples/customer-support).
+- **Runnable local prototype:** [011-delivery-exception-assistant](../../apps/011-delivery-exception-assistant/README.md).
 - **Catalog mapping:** [App #11 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -707,6 +718,7 @@ Guides customers through eligibility, reason capture, return method, label creat
 
 - **Azure / Microsoft (Adjacent match):** [eShopSupport](https://github.com/dotnet/eShopSupport) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph customer-support workflow](https://github.com/langchain-ai/langgraph/tree/main/examples/customer-support).
+- **Runnable local prototype:** [012-returns-and-refunds-assistant](../../apps/012-returns-and-refunds-assistant/README.md).
 - **Catalog mapping:** [App #12 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -766,6 +778,7 @@ A general support agent that resolves common customer requests across orders, pr
 
 - **Azure / Microsoft (Adjacent match):** [eShopSupport](https://github.com/dotnet/eShopSupport) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph customer-support workflow](https://github.com/langchain-ai/langgraph/tree/main/examples/customer-support).
+- **Runnable local prototype:** [013-e-commerce-customer-support-agent](../../apps/013-e-commerce-customer-support-agent/README.md).
 - **Catalog mapping:** [App #13 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -825,6 +838,7 @@ Lets customers manage recurring orders: skip, delay, swap products, change frequ
 
 - **Azure / Microsoft (Base match):** [Agentic App Service CRUD and tool-calling app](https://github.com/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [LangGraph auth + payments app (archived reference)](https://github.com/langchain-ai/agent-auth-payments).
+- **Runnable local prototype:** [014-subscription-management-assistant](../../apps/014-subscription-management-assistant/README.md).
 - **Catalog mapping:** [App #14 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -884,6 +898,7 @@ Helps members understand and use loyalty programs. They ask about points, tier p
 
 - **Azure / Microsoft (Adjacent match):** [Garden Shop AI Chat](https://github.com/dotnet/maui-labs/tree/main/samples/AIExtensions.Sample.Garden) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph auth + payments app (archived reference)](https://github.com/langchain-ai/agent-auth-payments).
+- **Runnable local prototype:** [015-loyalty-and-rewards-assistant](../../apps/015-loyalty-and-rewards-assistant/README.md).
 - **Catalog mapping:** [App #15 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 
@@ -943,6 +958,7 @@ Delivers relevant offers to the right customer at the right time within margin a
 
 - **Azure / Microsoft (Adjacent match):** [Garden Shop AI Chat](https://github.com/dotnet/maui-labs/tree/main/samples/AIExtensions.Sample.Garden) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph auth + payments app (archived reference)](https://github.com/langchain-ai/agent-auth-payments).
+- **Runnable local prototype:** [016-personalized-promotion-assistant](../../apps/016-personalized-promotion-assistant/README.md).
 - **Catalog mapping:** [App #16 in Commerce and retail](../../README.md#commerce-and-retail).
 <!-- implementation-links:auto:end -->
 

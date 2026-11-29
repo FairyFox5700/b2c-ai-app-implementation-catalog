@@ -1,0 +1,28 @@
+{
+  "id": 12,
+  "slug": "012-returns-and-refunds-assistant",
+  "name": "Returns and refunds assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Guides customers through eligibility, reason capture, return method, label creation and refund or exchange, then keeps them informed until the money is returned. It also helps merchants cut avoidable returns.",
+  "flow": [
+    "Return request",
+    "eligibility engine",
+    "returns agent",
+    "label/carrier | exchange suggester | refund service",
+    "warehouse receipt",
+    "refund status updates"
+  ],
+  "tools": [
+    "eligibility engine",
+    "returns agent",
+    "label/carrier",
+    "exchange suggester",
+    "refund service",
+    "warehouse receipt"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/012-returns-and-refunds-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/012-returns-and-refunds-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#returns-and-refunds-assistant",
+  "sampleRequest": "Demonstrate the main workflow for returns and refunds assistant"
+}

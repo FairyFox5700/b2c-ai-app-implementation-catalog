@@ -1,0 +1,26 @@
+{
+  "id": 60,
+  "slug": "060-appointment-booking-assistant",
+  "name": "Appointment-booking assistant",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed assistant that finds, books, reschedules, and reminds users about healthcare appointments. Journey: consent, choose provider and reason category, select slot, confirm, receive reminders, update. It does not diagnose or decide medical urgency and does not replace clinical staff.",
+  "flow": [
+    "Chat/voice",
+    "Booking agent",
+    "Availability service",
+    "EHR/scheduling APIs",
+    "Confirmation + Reminders",
+    "Audit log"
+  ],
+  "tools": [
+    "Booking agent",
+    "Availability service",
+    "EHR/scheduling APIs",
+    "Confirmation + Reminders"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/060-appointment-booking-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/060-appointment-booking-assistant.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#appointment-booking-assistant",
+  "sampleRequest": "Demonstrate the main workflow for appointment-booking assistant"
+}

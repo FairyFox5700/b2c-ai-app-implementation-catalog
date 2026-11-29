@@ -57,6 +57,7 @@ Turns vague travel ideas into a workable trip plan covering destination, dates, 
 
 - **Azure / Microsoft (Exact match):** [Multi-agent Travel Planner](https://github.com/Azure-Samples/app-service-maf-openai-travel-agent-dotnet) — implements the same scenario and is the closest starting point.
 - **LangChain / Vercel alternative:** [LangGraph generative-UI agents (archived reference)](https://github.com/langchain-ai/langgraphjs-gen-ui-examples).
+- **Runnable local prototype:** [024-travel-planning-assistant](../../apps/024-travel-planning-assistant/README.md).
 - **Catalog mapping:** [App #24 in Travel and events](../../README.md#travel-and-events).
 <!-- implementation-links:auto:end -->
 
@@ -111,6 +112,7 @@ Finds and compares flights using natural-language preferences. The user states r
 
 - **Azure / Microsoft (Exact match):** [Multi-agent Travel Planner](https://github.com/Azure-Samples/app-service-maf-openai-travel-agent-dotnet) — implements the same scenario and is the closest starting point.
 - **LangChain / Vercel alternative:** [LangGraph generative-UI agents (archived reference)](https://github.com/langchain-ai/langgraphjs-gen-ui-examples).
+- **Runnable local prototype:** [025-flight-search-assistant](../../apps/025-flight-search-assistant/README.md).
 - **Catalog mapping:** [App #25 in Travel and events](../../README.md#travel-and-events).
 <!-- implementation-links:auto:end -->
 
@@ -165,6 +167,7 @@ Recommends hotels and stays that match traveler needs such as location, budget, 
 
 - **Azure / Microsoft (Exact match):** [Multi-agent Travel Planner](https://github.com/Azure-Samples/app-service-maf-openai-travel-agent-dotnet) — implements the same scenario and is the closest starting point.
 - **LangChain / Vercel alternative:** [LangGraph generative-UI agents (archived reference)](https://github.com/langchain-ai/langgraphjs-gen-ui-examples).
+- **Runnable local prototype:** [026-hotel-recommendation-assistant](../../apps/026-hotel-recommendation-assistant/README.md).
 - **Catalog mapping:** [App #26 in Travel and events](../../README.md#travel-and-events).
 <!-- implementation-links:auto:end -->
 
@@ -219,6 +222,7 @@ Executes bookings for flights, hotels, and extras from an approved plan. The use
 
 - **Azure / Microsoft (Exact match):** [Multi-agent Travel Planner](https://github.com/Azure-Samples/app-service-maf-openai-travel-agent-dotnet) — implements the same scenario and is the closest starting point.
 - **LangChain / Vercel alternative:** [LangGraph generative-UI agents (archived reference)](https://github.com/langchain-ai/langgraphjs-gen-ui-examples).
+- **Runnable local prototype:** [027-trip-booking-assistant](../../apps/027-trip-booking-assistant/README.md).
 - **Catalog mapping:** [App #27 in Travel and events](../../README.md#travel-and-events).
 <!-- implementation-links:auto:end -->
 
@@ -273,6 +277,7 @@ Produces day-by-day itineraries balancing interests, pace, logistics, and openin
 
 - **Azure / Microsoft (Exact match):** [Multi-agent Travel Planner](https://github.com/Azure-Samples/app-service-maf-openai-travel-agent-dotnet) — implements the same scenario and is the closest starting point.
 - **LangChain / Vercel alternative:** [LangGraph generative-UI agents (archived reference)](https://github.com/langchain-ai/langgraphjs-gen-ui-examples).
+- **Runnable local prototype:** [028-itinerary-generator](../../apps/028-itinerary-generator/README.md).
 - **Catalog mapping:** [App #28 in Travel and events](../../README.md#travel-and-events).
 <!-- implementation-links:auto:end -->
 
@@ -327,6 +332,7 @@ Monitors trips for delays, cancellations, and other disruptions and helps recove
 
 - **Azure / Microsoft (Exact match):** [Multi-agent Travel Planner](https://github.com/Azure-Samples/app-service-maf-openai-travel-agent-dotnet) — implements the same scenario and is the closest starting point.
 - **LangChain / Vercel alternative:** [LangGraph generative-UI agents (archived reference)](https://github.com/langchain-ai/langgraphjs-gen-ui-examples).
+- **Runnable local prototype:** [029-travel-disruption-assistant](../../apps/029-travel-disruption-assistant/README.md).
 - **Catalog mapping:** [App #29 in Travel and events](../../README.md#travel-and-events).
 <!-- implementation-links:auto:end -->
 
@@ -381,6 +387,7 @@ Suggests things to do nearby right now or later, matched to mood, group, weather
 
 - **Azure / Microsoft (Exact match):** [Multi-agent Travel Planner](https://github.com/Azure-Samples/app-service-maf-openai-travel-agent-dotnet) — implements the same scenario and is the closest starting point.
 - **LangChain / Vercel alternative:** [LangGraph generative-UI agents (archived reference)](https://github.com/langchain-ai/langgraphjs-gen-ui-examples).
+- **Runnable local prototype:** [030-local-activity-concierge](../../apps/030-local-activity-concierge/README.md).
 - **Catalog mapping:** [App #30 in Travel and events](../../README.md#travel-and-events).
 <!-- implementation-links:auto:end -->
 
@@ -435,6 +442,7 @@ Guides organizers through planning parties, meetings, and gatherings. The user s
 
 - **Azure / Microsoft (Base match):** [Multi-Agent Orchestration Workshop](https://github.com/Azure-Samples/multi-agent-orchestration-workshop) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [LangChain deployment cookbook](https://github.com/langchain-ai/deployment-cookbook).
+- **Runnable local prototype:** [031-event-planning-assistant](../../apps/031-event-planning-assistant/README.md).
 - **Catalog mapping:** [App #31 in Travel and events](../../README.md#travel-and-events).
 <!-- implementation-links:auto:end -->
 
@@ -489,6 +497,7 @@ Helps users find tickets to concerts, sports, and shows at fair prices. The user
 
 - **Azure / Microsoft (Base match):** [Multi-Agent Orchestration Workshop](https://github.com/Azure-Samples/multi-agent-orchestration-workshop) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [LangChain deployment cookbook](https://github.com/langchain-ai/deployment-cookbook).
+- **Runnable local prototype:** [032-ticket-discovery-assistant](../../apps/032-ticket-discovery-assistant/README.md).
 - **Catalog mapping:** [App #32 in Travel and events](../../README.md#travel-and-events).
 <!-- implementation-links:auto:end -->
 

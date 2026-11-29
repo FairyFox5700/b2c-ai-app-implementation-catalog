@@ -1,0 +1,28 @@
+{
+  "id": 78,
+  "slug": "078-email-writing-assistant",
+  "name": "Email-writing assistant",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed assistant that helps users draft, rewrite and reply to email with the right tone. Journey: select a thread or start a new message, state intent, receive draft options with tone controls, edit, and send manually or via an approved action.",
+  "flow": [
+    "Mail client plugin",
+    "thread reader",
+    "context retriever",
+    "drafting agent",
+    "tone and safety checker",
+    "user review",
+    "send"
+  ],
+  "tools": [
+    "thread reader",
+    "context retriever",
+    "drafting agent",
+    "tone and safety checker",
+    "user review"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/078-email-writing-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/078-email-writing-assistant.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#email-writing-assistant",
+  "sampleRequest": "Demonstrate the main workflow for email-writing assistant"
+}

@@ -1,0 +1,26 @@
+{
+  "id": 106,
+  "slug": "106-immigration-document-organizer",
+  "name": "Immigration-document organizer",
+  "category": "10-creative-social-public",
+  "purpose": "Helps applicants organise paperwork for visa, residence or citizenship processes, not provide legal advice or submit filings on their behalf. The user picks a route and uploads documents; the assistant classifies them, extracts dates, tracks expiry, builds an official-requirements checklist and prepares a reviewable package.",
+  "flow": [
+    "Secure upload vault",
+    "OCR/classification",
+    "field extraction",
+    "requirements checklist engine",
+    "consistency checker",
+    "export for applicant/lawyer"
+  ],
+  "tools": [
+    "OCR/classification",
+    "field extraction",
+    "requirements checklist engine",
+    "consistency checker"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/106-immigration-document-organizer.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/106-immigration-document-organizer.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#immigration-document-organizer",
+  "sampleRequest": "Demonstrate the main workflow for immigration-document organizer"
+}

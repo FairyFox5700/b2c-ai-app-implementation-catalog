@@ -1,0 +1,26 @@
+{
+  "id": 45,
+  "slug": "045-insurance-claim-assistant",
+  "name": "Insurance-claim assistant",
+  "category": "05-finance-legal-automotive",
+  "purpose": "A proposed assistant that guides a policyholder through preparing and tracking a claim. The user describes the incident, receives a checklist of evidence and deadlines, uploads photos and receipts, gets a drafted claim narrative to review, and tracks insurer correspondence through to settlement or dispute.",
+  "flow": [
+    "Incident intake",
+    "claim workflow engine",
+    "evidence manager",
+    "drafting agent",
+    "user approval",
+    "insurer submission/tracker"
+  ],
+  "tools": [
+    "claim workflow engine",
+    "evidence manager",
+    "drafting agent",
+    "user approval"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/045-insurance-claim-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/045-insurance-claim-assistant.mmd",
+  "documentationPath": "docs/architectures/05-finance-legal-automotive.md#insurance-claim-assistant",
+  "sampleRequest": "Demonstrate the main workflow for insurance-claim assistant"
+}

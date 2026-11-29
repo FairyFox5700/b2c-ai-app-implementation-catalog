@@ -1,0 +1,28 @@
+{
+  "id": 2,
+  "slug": "002-fashion-and-styling-assistant",
+  "name": "Fashion and styling assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Suggests complete outfits for an occasion, body preference and budget. The user describes an event or uploads a reference photo, gets three outfit options with swap-able items, and buys the full look or single pieces.",
+  "flow": [
+    "Chat/photo UI",
+    "style agent",
+    "attribute extractor | outfit composer | catalog + inventory search",
+    "compatibility scorer",
+    "outfit cards",
+    "cart"
+  ],
+  "tools": [
+    "style agent",
+    "attribute extractor",
+    "outfit composer",
+    "catalog + inventory search",
+    "compatibility scorer",
+    "outfit cards"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/002-fashion-and-styling-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/002-fashion-and-styling-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#fashion-and-styling-assistant",
+  "sampleRequest": "Demonstrate the main workflow for fashion and styling assistant"
+}

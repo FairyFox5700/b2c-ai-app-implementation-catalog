@@ -1,0 +1,28 @@
+{
+  "id": 69,
+  "slug": "069-exam-preparation-coach",
+  "name": "Exam-preparation coach",
+  "category": "07-education-learning",
+  "purpose": "Prepares learners for a specific exam through a diagnostic test, a personalized plan, timed practice and review. The user selects an exam and date, receives a readiness estimate, practices weak topics and sits mock exams.",
+  "flow": [
+    "Exam profile",
+    "Diagnostic engine",
+    "Coach agent",
+    "Question bank + generator",
+    "Timed mock runner",
+    "Readiness model",
+    "Plan updater"
+  ],
+  "tools": [
+    "Diagnostic engine",
+    "Coach agent",
+    "Question bank + generator",
+    "Timed mock runner",
+    "Readiness model"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/07-education-learning/069-exam-preparation-coach.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/07-education-learning/source/069-exam-preparation-coach.mmd",
+  "documentationPath": "docs/architectures/07-education-learning.md#exam-preparation-coach",
+  "sampleRequest": "Demonstrate the main workflow for exam-preparation coach"
+}

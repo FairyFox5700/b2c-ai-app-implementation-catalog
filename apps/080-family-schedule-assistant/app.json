@@ -1,0 +1,26 @@
+{
+  "id": 80,
+  "slug": "080-family-schedule-assistant",
+  "name": "Family schedule assistant",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed assistant that coordinates shared family calendars, school events, activities and chores. Journey: adult members create a household, link calendars and school feeds, review detected conflicts, accept suggested solutions, and get role-based reminders and a weekly family overview.",
+  "flow": [
+    "Member calendars + school feeds",
+    "ingest",
+    "conflict detector",
+    "coordination agent",
+    "household calendar",
+    "role-based notifications"
+  ],
+  "tools": [
+    "ingest",
+    "conflict detector",
+    "coordination agent",
+    "household calendar"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/080-family-schedule-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/080-family-schedule-assistant.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#family-schedule-assistant",
+  "sampleRequest": "Demonstrate the main workflow for family schedule assistant"
+}

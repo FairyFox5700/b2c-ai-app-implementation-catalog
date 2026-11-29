@@ -1,0 +1,28 @@
+{
+  "id": 11,
+  "slug": "011-delivery-exception-assistant",
+  "name": "Delivery-exception assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Detects and resolves delivery problems such as delays, failed attempts, damage, lost parcels and address issues. The customer is notified before they ask, picks a resolution (reschedule, pickup point, reship, refund), and the case is closed or escalated.",
+  "flow": [
+    "Carrier events",
+    "exception detector",
+    "case manager",
+    "resolution agent",
+    "carrier actions | reship/refund engine | customer messaging",
+    "outcome tracking"
+  ],
+  "tools": [
+    "exception detector",
+    "case manager",
+    "resolution agent",
+    "carrier actions",
+    "reship/refund engine",
+    "customer messaging"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/011-delivery-exception-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/011-delivery-exception-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#delivery-exception-assistant",
+  "sampleRequest": "Demonstrate the main workflow for delivery-exception assistant"
+}

@@ -1,0 +1,26 @@
+{
+  "id": 43,
+  "slug": "043-savings-goal-coach",
+  "name": "Savings-goal coach",
+  "category": "05-finance-legal-automotive",
+  "purpose": "A proposed coach that helps users define, size and keep savings goals such as an emergency fund, deposit or holiday. The user states a target and deadline, receives a feasible contribution schedule, sees progress, and gets encouragement and re-planning when life changes.",
+  "flow": [
+    "Goal intake",
+    "feasibility engine",
+    "schedule planner",
+    "progress tracker",
+    "nudge agent",
+    "notifications"
+  ],
+  "tools": [
+    "feasibility engine",
+    "schedule planner",
+    "progress tracker",
+    "nudge agent"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/043-savings-goal-coach.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/043-savings-goal-coach.mmd",
+  "documentationPath": "docs/architectures/05-finance-legal-automotive.md#savings-goal-coach",
+  "sampleRequest": "Demonstrate the main workflow for savings-goal coach"
+}

@@ -1,0 +1,26 @@
+{
+  "id": 67,
+  "slug": "067-study-assistant",
+  "name": "Study assistant",
+  "category": "07-education-learning",
+  "purpose": "Helps students turn their own notes, slides and readings into a study plan, summaries, flashcards and practice questions. A student uploads materials, picks a deadline, follows a daily plan and asks questions grounded in the sources.",
+  "flow": [
+    "Upload portal",
+    "Parser/chunker",
+    "Vector index",
+    "Study agent RAG + planner",
+    "Cards/summaries/plan",
+    "Progress tracker"
+  ],
+  "tools": [
+    "Parser/chunker",
+    "Vector index",
+    "Study agent RAG + planner",
+    "Cards/summaries/plan"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/07-education-learning/067-study-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/07-education-learning/source/067-study-assistant.mmd",
+  "documentationPath": "docs/architectures/07-education-learning.md#study-assistant",
+  "sampleRequest": "Demonstrate the main workflow for study assistant"
+}

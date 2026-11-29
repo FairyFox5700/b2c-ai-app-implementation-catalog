@@ -57,6 +57,7 @@ Finds, vets, and books home-service providers such as plumbers, cleaners, and el
 
 - **Azure / Microsoft (Base match):** [Agentic App Service CRUD and tool-calling app](https://github.com/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [LangChain deployment cookbook](https://github.com/langchain-ai/deployment-cookbook).
+- **Runnable local prototype:** [033-home-services-booking-assistant](../../apps/033-home-services-booking-assistant/README.md).
 - **Catalog mapping:** [App #33 in Home and property](../../README.md#home-and-property).
 <!-- implementation-links:auto:end -->
 
@@ -111,6 +112,7 @@ Helps homeowners diagnose problems and decide between DIY and a professional. Th
 
 - **Azure / Microsoft (Base match):** [C# vision chat application](https://github.com/Azure-Samples/ai-chat-vision-quickstart-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [034-home-repair-diagnostic-assistant](../../apps/034-home-repair-diagnostic-assistant/README.md).
 - **Catalog mapping:** [App #34 in Home and property](../../README.md#home-and-property).
 <!-- implementation-links:auto:end -->
 
@@ -165,6 +167,7 @@ Helps buyers find homes matching budget, location, and lifestyle. The user descr
 
 - **Azure / Microsoft (Base match):** [Azure Search + OpenAI C# RAG app](https://github.com/Azure-Samples/azure-search-openai-demo-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [035-property-search-assistant](../../apps/035-property-search-assistant/README.md).
 - **Catalog mapping:** [App #35 in Home and property](../../README.md#home-and-property).
 <!-- implementation-links:auto:end -->
 
@@ -219,6 +222,7 @@ Helps renters find apartments and manage the rental process. The user sets budge
 
 - **Azure / Microsoft (Base match):** [Agentic App Service CRUD and tool-calling app](https://github.com/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [036-rental-assistant](../../apps/036-rental-assistant/README.md).
 - **Catalog mapping:** [App #36 in Home and property](../../README.md#home-and-property).
 <!-- implementation-links:auto:end -->
 
@@ -273,6 +277,7 @@ Organizes a move from decision to settling in. The user enters origin, destinati
 
 - **Azure / Microsoft (Base match):** [Azure Search + OpenAI C# RAG app](https://github.com/Azure-Samples/azure-search-openai-demo-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [037-moving-and-relocation-assistant](../../apps/037-moving-and-relocation-assistant/README.md).
 - **Catalog mapping:** [App #37 in Home and property](../../README.md#home-and-property).
 <!-- implementation-links:auto:end -->
 
@@ -327,6 +332,7 @@ Helps users plan and visualize room designs. The user uploads room photos and di
 
 - **Azure / Microsoft (Base match):** [C# vision chat application](https://github.com/Azure-Samples/ai-chat-vision-quickstart-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK image generator](https://github.com/vercel-labs/ai-sdk-image-generator).
+- **Runnable local prototype:** [038-interior-design-assistant](../../apps/038-interior-design-assistant/README.md).
 - **Catalog mapping:** [App #38 in Home and property](../../README.md#home-and-property).
 <!-- implementation-links:auto:end -->
 
@@ -381,6 +387,7 @@ Helps users set up, troubleshoot, and automate smart-home devices. The user repo
 
 - **Azure / Microsoft (Adjacent match):** [eShopSupport](https://github.com/dotnet/eShopSupport) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [039-smart-home-support-assistant](../../apps/039-smart-home-support-assistant/README.md).
 - **Catalog mapping:** [App #39 in Home and property](../../README.md#home-and-property).
 <!-- implementation-links:auto:end -->
 

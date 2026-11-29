@@ -1,0 +1,26 @@
+{
+  "id": 34,
+  "slug": "034-home-repair-diagnostic-assistant",
+  "name": "Home-repair diagnostic assistant",
+  "category": "04-home-property",
+  "purpose": "Helps homeowners diagnose problems and decide between DIY and a professional. The user describes symptoms or uploads photos, answers targeted questions, receives likely causes with safety guidance, and gets a repair plan or a provider handoff.",
+  "flow": [
+    "Symptoms/photos",
+    "Triage agent",
+    "Diagnostic knowledge retrieval",
+    "Risk classifier",
+    "Repair guide or pro referral",
+    "Parts/tool list"
+  ],
+  "tools": [
+    "Triage agent",
+    "Diagnostic knowledge retrieval",
+    "Risk classifier",
+    "Repair guide or pro referral"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/04-home-property/034-home-repair-diagnostic-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/034-home-repair-diagnostic-assistant.mmd",
+  "documentationPath": "docs/architectures/04-home-property.md#home-repair-diagnostic-assistant",
+  "sampleRequest": "Demonstrate the main workflow for home-repair diagnostic assistant"
+}

@@ -1,0 +1,26 @@
+{
+  "id": 76,
+  "slug": "076-personal-productivity-assistant",
+  "name": "Personal productivity assistant",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed assistant that helps individuals capture tasks, set priorities and sustain good work habits. Journey: connect task sources, capture commitments by chat or voice, receive a prioritized view, run focus sessions, and complete a brief weekly review with suggested adjustments.",
+  "flow": [
+    "Chat/voice capture",
+    "inbox normalizer",
+    "priority agent",
+    "task store",
+    "calendar and notification connectors",
+    "weekly review generator"
+  ],
+  "tools": [
+    "inbox normalizer",
+    "priority agent",
+    "task store",
+    "calendar and notification connectors"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/076-personal-productivity-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/076-personal-productivity-assistant.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#personal-productivity-assistant",
+  "sampleRequest": "Demonstrate the main workflow for personal productivity assistant"
+}

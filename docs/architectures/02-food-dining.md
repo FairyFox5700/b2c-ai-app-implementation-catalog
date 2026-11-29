@@ -57,6 +57,7 @@ Helps households build a weekly grocery list, compare stores, and check out with
 
 - **Azure / Microsoft (Adjacent match):** [Garden Shop AI Chat](https://github.com/dotnet/maui-labs/tree/main/samples/AIExtensions.Sample.Garden) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [017-grocery-shopping-assistant](../../apps/017-grocery-shopping-assistant/README.md).
 - **Catalog mapping:** [App #17 in Food and dining](../../README.md#food-and-dining).
 <!-- implementation-links:auto:end -->
 
@@ -111,6 +112,7 @@ Creates weekly meal plans fitted to goals, time, budget, and tastes, then adapts
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [018-meal-planning-coach](../../apps/018-meal-planning-coach/README.md).
 - **Catalog mapping:** [App #18 in Food and dining](../../README.md#food-and-dining).
 <!-- implementation-links:auto:end -->
 
@@ -165,6 +167,7 @@ Finds, adapts, and guides cooking of recipes. The user describes ingredients, cu
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [019-recipe-assistant](../../apps/019-recipe-assistant/README.md).
 - **Catalog mapping:** [App #19 in Food and dining](../../README.md#food-and-dining).
 <!-- implementation-links:auto:end -->
 
@@ -219,6 +222,7 @@ Helps users understand and improve eating habits through logging, insights, and 
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [020-nutrition-coach](../../apps/020-nutrition-coach/README.md).
 - **Catalog mapping:** [App #20 in Food and dining](../../README.md#food-and-dining).
 <!-- implementation-links:auto:end -->
 
@@ -273,6 +277,7 @@ Recommends restaurants that fit a group's tastes, budget, location, and occasion
 
 - **Azure / Microsoft (Adjacent match):** [Pizza Ordering Agent with Foundry and MCP](https://github.com/microsoft/ignite25-LAB571-build-a-pizza-ordering-agent-with-microsoft-foundry-and-mcp) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph generative-UI agents (archived reference)](https://github.com/langchain-ai/langgraphjs-gen-ui-examples).
+- **Runnable local prototype:** [021-restaurant-recommendation-assistant](../../apps/021-restaurant-recommendation-assistant/README.md).
 - **Catalog mapping:** [App #21 in Food and dining](../../README.md#food-and-dining).
 <!-- implementation-links:auto:end -->
 
@@ -327,6 +332,7 @@ Books, modifies, and cancels restaurant tables on the user's behalf. The user gi
 
 - **Azure / Microsoft (Adjacent match):** [Pizza Ordering Agent with Foundry and MCP](https://github.com/microsoft/ignite25-LAB571-build-a-pizza-ordering-agent-with-microsoft-foundry-and-mcp) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph generative-UI agents (archived reference)](https://github.com/langchain-ai/langgraphjs-gen-ui-examples).
+- **Runnable local prototype:** [022-restaurant-reservation-assistant](../../apps/022-restaurant-reservation-assistant/README.md).
 - **Catalog mapping:** [App #22 in Food and dining](../../README.md#food-and-dining).
 <!-- implementation-links:auto:end -->
 
@@ -381,6 +387,7 @@ Orders delivery or pickup meals from natural-language requests. The user asks fo
 
 - **Azure / Microsoft (Adjacent match):** [Pizza Ordering Agent with Foundry and MCP](https://github.com/microsoft/ignite25-LAB571-build-a-pizza-ordering-agent-with-microsoft-foundry-and-mcp) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph generative-UI agents (archived reference)](https://github.com/langchain-ai/langgraphjs-gen-ui-examples).
+- **Runnable local prototype:** [023-food-ordering-agent](../../apps/023-food-ordering-agent/README.md).
 - **Catalog mapping:** [App #23 in Food and dining](../../README.md#food-and-dining).
 <!-- implementation-links:auto:end -->
 

@@ -1,0 +1,26 @@
+{
+  "id": 48,
+  "slug": "048-car-buying-assistant",
+  "name": "Car-buying assistant",
+  "category": "05-finance-legal-automotive",
+  "purpose": "A proposed assistant that guides a buyer from need definition to purchase decision, for new or used vehicles. The user states budget, usage and preferences, receives a shortlist with total-cost estimates, a listing-evaluation checklist, negotiation preparation, and a financing and paperwork guide.",
+  "flow": [
+    "Needs intake",
+    "candidate search",
+    "cost model + listing checker",
+    "agent shortlist",
+    "negotiation brief",
+    "decision log"
+  ],
+  "tools": [
+    "candidate search",
+    "cost model + listing checker",
+    "agent shortlist",
+    "negotiation brief"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/048-car-buying-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/048-car-buying-assistant.mmd",
+  "documentationPath": "docs/architectures/05-finance-legal-automotive.md#car-buying-assistant",
+  "sampleRequest": "Demonstrate the main workflow for car-buying assistant"
+}

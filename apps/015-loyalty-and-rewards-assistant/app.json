@@ -1,0 +1,28 @@
+{
+  "id": 15,
+  "slug": "015-loyalty-and-rewards-assistant",
+  "name": "Loyalty and rewards assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Helps members understand and use loyalty programs. They ask about points, tier progress and expiry, get suggestions for redeeming rewards, and receive nudges to earn more in ways that fit their shopping habits.",
+  "flow": [
+    "Member query/event",
+    "identity",
+    "loyalty agent",
+    "points ledger | tier engine | rewards catalog | offers",
+    "explanation or redemption",
+    "ledger update"
+  ],
+  "tools": [
+    "identity",
+    "loyalty agent",
+    "points ledger",
+    "tier engine",
+    "rewards catalog",
+    "offers"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/015-loyalty-and-rewards-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/015-loyalty-and-rewards-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#loyalty-and-rewards-assistant",
+  "sampleRequest": "Demonstrate the main workflow for loyalty and rewards assistant"
+}

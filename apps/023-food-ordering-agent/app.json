@@ -1,0 +1,30 @@
+{
+  "id": 23,
+  "slug": "023-food-ordering-agent",
+  "name": "Food-ordering agent",
+  "category": "02-food-dining",
+  "purpose": "Orders delivery or pickup meals from natural-language requests. The user asks for a dish or reorder, the agent finds matching menus, builds the cart with customizations, displays the total, and places the order after approval, then tracks it.",
+  "flow": [
+    "Chat UI",
+    "Ordering agent",
+    "Menu search",
+    "Cart builder",
+    "Price/ETA check",
+    "Approval",
+    "Payment/order API",
+    "Tracker"
+  ],
+  "tools": [
+    "Ordering agent",
+    "Menu search",
+    "Cart builder",
+    "Price/ETA check",
+    "Approval",
+    "Payment/order API"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/02-food-dining/023-food-ordering-agent.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/023-food-ordering-agent.mmd",
+  "documentationPath": "docs/architectures/02-food-dining.md#food-ordering-agent",
+  "sampleRequest": "Demonstrate the main workflow for food-ordering agent"
+}

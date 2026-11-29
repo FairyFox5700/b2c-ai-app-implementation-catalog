@@ -1,0 +1,28 @@
+{
+  "id": 13,
+  "slug": "013-e-commerce-customer-support-agent",
+  "name": "E-commerce customer-support agent",
+  "category": "01-commerce-retail",
+  "purpose": "A general support agent that resolves common customer requests across orders, products, policies and accounts, and hands complex cases to humans. The customer asks in chat or email, gets an answer or action, and can escalate with context preserved.",
+  "flow": [
+    "Channel",
+    "router/intent classifier",
+    "support agent",
+    "knowledge RAG | order tools | account tools | specialist sub-agents",
+    "response or human handoff",
+    "QA loop"
+  ],
+  "tools": [
+    "router/intent classifier",
+    "support agent",
+    "knowledge RAG",
+    "order tools",
+    "account tools",
+    "specialist sub-agents"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/013-e-commerce-customer-support-agent.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/013-e-commerce-customer-support-agent.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#e-commerce-customer-support-agent",
+  "sampleRequest": "Demonstrate the main workflow for e-commerce customer-support agent"
+}

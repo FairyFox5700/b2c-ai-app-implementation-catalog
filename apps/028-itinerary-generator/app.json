@@ -1,0 +1,26 @@
+{
+  "id": 28,
+  "slug": "028-itinerary-generator",
+  "name": "Itinerary generator",
+  "category": "03-travel-events",
+  "purpose": "Produces day-by-day itineraries balancing interests, pace, logistics, and opening hours. The user gives destination, dates, and interests, receives a map-aware schedule, and edits by chat or drag and drop.",
+  "flow": [
+    "Preferences",
+    "Candidate POI retrieval",
+    "Route/time optimizer",
+    "Itinerary composer",
+    "Editable map/calendar view",
+    "Export"
+  ],
+  "tools": [
+    "Candidate POI retrieval",
+    "Route/time optimizer",
+    "Itinerary composer",
+    "Editable map/calendar view"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/03-travel-events/028-itinerary-generator.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/028-itinerary-generator.mmd",
+  "documentationPath": "docs/architectures/03-travel-events.md#itinerary-generator",
+  "sampleRequest": "Demonstrate the main workflow for itinerary generator"
+}

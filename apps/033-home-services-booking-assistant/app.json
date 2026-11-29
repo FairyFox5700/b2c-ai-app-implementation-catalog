@@ -1,0 +1,28 @@
+{
+  "id": 33,
+  "slug": "033-home-services-booking-assistant",
+  "name": "Home-services booking assistant",
+  "category": "04-home-property",
+  "purpose": "Finds, vets, and books home-service providers such as plumbers, cleaners, and electricians. The user describes the job, receives quotes and availability from vetted providers, compares them, books a slot, and follows up after the visit.",
+  "flow": [
+    "Chat/photos",
+    "Job intake agent",
+    "Provider search",
+    "Quote/availability connectors",
+    "Comparison",
+    "Approval",
+    "Booking/follow-up"
+  ],
+  "tools": [
+    "Job intake agent",
+    "Provider search",
+    "Quote/availability connectors",
+    "Comparison",
+    "Approval"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/04-home-property/033-home-services-booking-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/033-home-services-booking-assistant.mmd",
+  "documentationPath": "docs/architectures/04-home-property.md#home-services-booking-assistant",
+  "sampleRequest": "Demonstrate the main workflow for home-services booking assistant"
+}

@@ -1,0 +1,26 @@
+{
+  "id": 105,
+  "slug": "105-citizen-services-navigator",
+  "name": "Citizen-services navigator",
+  "category": "10-creative-social-public",
+  "purpose": "Helps residents find and complete government services such as renewing a passport, registering a business, claiming benefits or paying a fine. A user describes the need in plain language, the assistant identifies the correct service, jurisdiction, eligibility, documents, fees and deadlines, walks them through steps, and hands off to the official portal or a human office.",
+  "flow": [
+    "Chat/voice",
+    "intent and jurisdiction router",
+    "service-knowledge retrieval",
+    "guidance agent",
+    "checklist/appointment tools",
+    "human handoff"
+  ],
+  "tools": [
+    "intent and jurisdiction router",
+    "service-knowledge retrieval",
+    "guidance agent",
+    "checklist/appointment tools"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/105-citizen-services-navigator.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/105-citizen-services-navigator.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#citizen-services-navigator",
+  "sampleRequest": "Demonstrate the main workflow for citizen-services navigator"
+}

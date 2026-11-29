@@ -1,0 +1,26 @@
+{
+  "id": 5,
+  "slug": "005-product-comparison-assistant",
+  "name": "Product comparison assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Compares two to five products on the criteria the user cares about. The user picks items or describes a decision, receives a normalized comparison table with a plain-language verdict, and can adjust priorities.",
+  "flow": [
+    "Selected SKUs",
+    "spec normalizer",
+    "criteria weighting",
+    "evidence retriever specs, reviews",
+    "comparison generator",
+    "table + verdict + citations"
+  ],
+  "tools": [
+    "spec normalizer",
+    "criteria weighting",
+    "evidence retriever specs, reviews",
+    "comparison generator"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/005-product-comparison-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/005-product-comparison-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#product-comparison-assistant",
+  "sampleRequest": "Demonstrate the main workflow for product comparison assistant"
+}

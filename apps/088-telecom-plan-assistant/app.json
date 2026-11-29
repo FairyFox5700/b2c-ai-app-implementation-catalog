@@ -1,0 +1,28 @@
+{
+  "id": 88,
+  "slug": "088-telecom-plan-assistant",
+  "name": "Telecom-plan assistant",
+  "category": "09-technology-sustainability",
+  "purpose": "Helps customers choose or change mobile, broadband and bundle plans. A user provides usage, location and preferences, compares eligible plans with total cost and contract terms, and receives a switching checklist.",
+  "flow": [
+    "Usage input",
+    "Customer profile",
+    "Plan agent",
+    "Offer/coverage APIs",
+    "Cost simulator",
+    "Ranked comparison",
+    "Switch checklist"
+  ],
+  "tools": [
+    "Customer profile",
+    "Plan agent",
+    "Offer/coverage APIs",
+    "Cost simulator",
+    "Ranked comparison"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/088-telecom-plan-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/088-telecom-plan-assistant.mmd",
+  "documentationPath": "docs/architectures/09-technology-sustainability.md#telecom-plan-assistant",
+  "sampleRequest": "Demonstrate the main workflow for telecom-plan assistant"
+}

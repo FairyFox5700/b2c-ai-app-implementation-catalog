@@ -56,6 +56,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [072-career-planning-assistant](../../apps/072-career-planning-assistant/README.md).
 - **Catalog mapping:** [App #72 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 
@@ -102,6 +103,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [073-cv-and-resume-assistant](../../apps/073-cv-and-resume-assistant/README.md).
 - **Catalog mapping:** [App #73 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 
@@ -148,6 +150,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel real-time voice fact checker](https://github.com/vercel-labs/ai-facts).
+- **Runnable local prototype:** [074-interview-practice-coach](../../apps/074-interview-practice-coach/README.md).
 - **Catalog mapping:** [App #74 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 
@@ -194,6 +197,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [075-job-search-assistant](../../apps/075-job-search-assistant/README.md).
 - **Catalog mapping:** [App #75 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 
@@ -240,6 +244,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Base match):** [Agentic App Service CRUD and tool-calling app](https://github.com/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [076-personal-productivity-assistant](../../apps/076-personal-productivity-assistant/README.md).
 - **Catalog mapping:** [App #76 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 
@@ -286,6 +291,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Base match):** [Agentic App Service CRUD and tool-calling app](https://github.com/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [LangChain deployment cookbook](https://github.com/langchain-ai/deployment-cookbook).
+- **Runnable local prototype:** [077-daily-planning-assistant](../../apps/077-daily-planning-assistant/README.md).
 - **Catalog mapping:** [App #77 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 
@@ -332,6 +338,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [078-email-writing-assistant](../../apps/078-email-writing-assistant/README.md).
 - **Catalog mapping:** [App #78 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 
@@ -378,6 +385,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel real-time voice fact checker](https://github.com/vercel-labs/ai-facts).
+- **Runnable local prototype:** [079-personal-knowledge-assistant](../../apps/079-personal-knowledge-assistant/README.md).
 - **Catalog mapping:** [App #79 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 
@@ -424,6 +432,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Base match):** [Agentic App Service CRUD and tool-calling app](https://github.com/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [LangChain deployment cookbook](https://github.com/langchain-ai/deployment-cookbook).
+- **Runnable local prototype:** [080-family-schedule-assistant](../../apps/080-family-schedule-assistant/README.md).
 - **Catalog mapping:** [App #80 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 
@@ -470,6 +479,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Base match):** [Agentic App Service CRUD and tool-calling app](https://github.com/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [081-parenting-assistant](../../apps/081-parenting-assistant/README.md).
 - **Catalog mapping:** [App #81 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 
@@ -516,6 +526,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Base match):** [Agentic App Service CRUD and tool-calling app](https://github.com/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [082-baby-care-tracker](../../apps/082-baby-care-tracker/README.md).
 - **Catalog mapping:** [App #82 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 
@@ -562,6 +573,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Adjacent match):** [Healthcare Agent Orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [083-elder-care-coordination-assistant](../../apps/083-elder-care-coordination-assistant/README.md).
 - **Catalog mapping:** [App #83 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 
@@ -608,6 +620,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/08-career-productivity-famil
 
 - **Azure / Microsoft (Adjacent match):** [Healthcare Agent Orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [084-accessible-living-assistant](../../apps/084-accessible-living-assistant/README.md).
 - **Catalog mapping:** [App #84 in Career, productivity and family](../../README.md#career-productivity-and-family).
 <!-- implementation-links:auto:end -->
 

@@ -1,0 +1,26 @@
+{
+  "id": 39,
+  "slug": "039-smart-home-support-assistant",
+  "name": "Smart-home support assistant",
+  "category": "04-home-property",
+  "purpose": "Helps users set up, troubleshoot, and automate smart-home devices. The user reports a problem or goal, the assistant inspects device status, walks through diagnostics, fixes issues, and proposes automations in plain language.",
+  "flow": [
+    "Chat UI",
+    "Support agent",
+    "Device inventory/status tools",
+    "Diagnostic knowledge base",
+    "Fix executor",
+    "Automation builder"
+  ],
+  "tools": [
+    "Support agent",
+    "Device inventory/status tools",
+    "Diagnostic knowledge base",
+    "Fix executor"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/04-home-property/039-smart-home-support-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/039-smart-home-support-assistant.mmd",
+  "documentationPath": "docs/architectures/04-home-property.md#smart-home-support-assistant",
+  "sampleRequest": "Demonstrate the main workflow for smart-home support assistant"
+}

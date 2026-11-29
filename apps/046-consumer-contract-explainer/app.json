@@ -1,0 +1,26 @@
+{
+  "id": 46,
+  "slug": "046-consumer-contract-explainer",
+  "name": "Consumer contract explainer",
+  "category": "05-finance-legal-automotive",
+  "purpose": "A proposed assistant that translates consumer contracts (subscriptions, leases, phone plans, gym memberships) into plain language. The user uploads or pastes a contract, receives a summary of key obligations, costs, renewal and cancellation terms, flagged unusual clauses with citations, and suggested questions before signing.",
+  "flow": [
+    "Contract upload",
+    "parser",
+    "clause classifier",
+    "risk-flag rules + LLM explainer",
+    "cited summary",
+    "optional lawyer referral"
+  ],
+  "tools": [
+    "parser",
+    "clause classifier",
+    "risk-flag rules + LLM explainer",
+    "cited summary"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/046-consumer-contract-explainer.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/046-consumer-contract-explainer.mmd",
+  "documentationPath": "docs/architectures/05-finance-legal-automotive.md#consumer-contract-explainer",
+  "sampleRequest": "Demonstrate the main workflow for consumer contract explainer"
+}

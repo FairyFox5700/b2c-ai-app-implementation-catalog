@@ -1,0 +1,28 @@
+{
+  "id": 71,
+  "slug": "071-educational-quiz-generator",
+  "name": "Educational quiz generator",
+  "category": "07-education-learning",
+  "purpose": "Lets teachers and learners create quizzes from lesson materials with chosen difficulty, standards and question types. A creator uploads content, reviews generated items, publishes a quiz and analyzes results.",
+  "flow": [
+    "Content input",
+    "Standards mapper",
+    "Quiz agent",
+    "Item generator",
+    "Validator/reviewer",
+    "Quiz builder",
+    "Delivery + analytics"
+  ],
+  "tools": [
+    "Standards mapper",
+    "Quiz agent",
+    "Item generator",
+    "Validator/reviewer",
+    "Quiz builder"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/07-education-learning/071-educational-quiz-generator.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/07-education-learning/source/071-educational-quiz-generator.mmd",
+  "documentationPath": "docs/architectures/07-education-learning.md#educational-quiz-generator",
+  "sampleRequest": "Demonstrate the main workflow for educational quiz generator"
+}

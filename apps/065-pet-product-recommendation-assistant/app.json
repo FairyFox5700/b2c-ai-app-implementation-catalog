@@ -1,0 +1,28 @@
+{
+  "id": 65,
+  "slug": "065-pet-product-recommendation-assistant",
+  "name": "Pet-product recommendation assistant",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed shopping assistant recommending food, toys, grooming items, and supplies matched to species, size, age, preferences, and budget. Journey: consent, pet profile, needs discussion, shortlist, comparison, purchase handoff. It does not diagnose animals or prescribe diets, and veterinarians remain the authority for medical needs.",
+  "flow": [
+    "Chat UI",
+    "Recommendation agent",
+    "Pet profile",
+    "Product catalog/search",
+    "Safety filters",
+    "Retailer links",
+    "Feedback loop"
+  ],
+  "tools": [
+    "Recommendation agent",
+    "Pet profile",
+    "Product catalog/search",
+    "Safety filters",
+    "Retailer links"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/065-pet-product-recommendation-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/065-pet-product-recommendation-assistant.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#pet-product-recommendation-assistant",
+  "sampleRequest": "Demonstrate the main workflow for pet-product recommendation assistant"
+}

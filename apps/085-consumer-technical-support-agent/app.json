@@ -1,0 +1,26 @@
+{
+  "id": 85,
+  "slug": "085-consumer-technical-support-agent",
+  "name": "Consumer technical-support agent",
+  "category": "09-technology-sustainability",
+  "purpose": "Resolves common product problems through chat or voice, from identification to resolution or handoff. A customer describes an issue, confirms product and warranty, follows guided checks, and receives a fix, replacement or human escalation.",
+  "flow": [
+    "Customer channel",
+    "Identity/product lookup",
+    "Support agent",
+    "KB retrieval + diagnostic tools",
+    "Policy engine",
+    "Ticket system/human handoff"
+  ],
+  "tools": [
+    "Identity/product lookup",
+    "Support agent",
+    "KB retrieval + diagnostic tools",
+    "Policy engine"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/085-consumer-technical-support-agent.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/085-consumer-technical-support-agent.mmd",
+  "documentationPath": "docs/architectures/09-technology-sustainability.md#consumer-technical-support-agent",
+  "sampleRequest": "Demonstrate the main workflow for consumer technical-support agent"
+}

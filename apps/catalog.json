@@ -1,0 +1,2849 @@
+[
+  {
+    "id": 1,
+    "slug": "001-personal-shopping-assistant",
+    "name": "Personal shopping assistant",
+    "category": "01-commerce-retail",
+    "purpose": "A conversational assistant that turns a vague need (\"running shoes under 120 EUR for flat feet\") into a ranked shortlist. The user states a need, answers one or two clarifying questions, reviews product cards with reasons, then saves items or sends them to the cart.",
+    "flow": [
+      "Chat UI",
+      "API gateway",
+      "orchestrator agent",
+      "catalog search | profile memory | price/stock tools",
+      "ranker",
+      "product cards",
+      "cart handoff"
+    ],
+    "tools": [
+      "orchestrator agent",
+      "catalog search",
+      "profile memory",
+      "price/stock tools",
+      "ranker",
+      "product cards"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/001-personal-shopping-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/001-personal-shopping-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#personal-shopping-assistant",
+    "sampleRequest": "Demonstrate the main workflow for personal shopping assistant"
+  },
+  {
+    "id": 2,
+    "slug": "002-fashion-and-styling-assistant",
+    "name": "Fashion and styling assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Suggests complete outfits for an occasion, body preference and budget. The user describes an event or uploads a reference photo, gets three outfit options with swap-able items, and buys the full look or single pieces.",
+    "flow": [
+      "Chat/photo UI",
+      "style agent",
+      "attribute extractor | outfit composer | catalog + inventory search",
+      "compatibility scorer",
+      "outfit cards",
+      "cart"
+    ],
+    "tools": [
+      "style agent",
+      "attribute extractor",
+      "outfit composer",
+      "catalog + inventory search",
+      "compatibility scorer",
+      "outfit cards"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/002-fashion-and-styling-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/002-fashion-and-styling-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#fashion-and-styling-assistant",
+    "sampleRequest": "Demonstrate the main workflow for fashion and styling assistant"
+  },
+  {
+    "id": 3,
+    "slug": "003-personal-wardrobe-assistant",
+    "name": "Personal wardrobe assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Helps users catalog clothes they already own, plan outfits from them, and spot gaps worth buying. The user photographs items, confirms detected attributes, gets daily outfit suggestions, and sees targeted purchase suggestions.",
+    "flow": [
+      "Photo capture",
+      "image pipeline segment, tag, embed",
+      "wardrobe store",
+      "outfit agent",
+      "daily plan / gap analysis",
+      "optional shop links"
+    ],
+    "tools": [
+      "image pipeline segment, tag, embed",
+      "wardrobe store",
+      "outfit agent",
+      "daily plan / gap analysis"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/003-personal-wardrobe-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/003-personal-wardrobe-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#personal-wardrobe-assistant",
+    "sampleRequest": "Demonstrate the main workflow for personal wardrobe assistant"
+  },
+  {
+    "id": 4,
+    "slug": "004-product-discovery-assistant",
+    "name": "Product discovery assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Helps shoppers who do not know what to search for. They browse by need, mood or use case, refine through facets and conversation, and discover products they would not have found by keyword.",
+    "flow": [
+      "Query/browse UI",
+      "intent and facet agent",
+      "hybrid retrieval keyword + vector + graph",
+      "diversified reranker",
+      "explained results",
+      "refinement loop"
+    ],
+    "tools": [
+      "intent and facet agent",
+      "hybrid retrieval keyword + vector + graph",
+      "diversified reranker",
+      "explained results"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/004-product-discovery-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/004-product-discovery-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#product-discovery-assistant",
+    "sampleRequest": "Demonstrate the main workflow for product discovery assistant"
+  },
+  {
+    "id": 5,
+    "slug": "005-product-comparison-assistant",
+    "name": "Product comparison assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Compares two to five products on the criteria the user cares about. The user picks items or describes a decision, receives a normalized comparison table with a plain-language verdict, and can adjust priorities.",
+    "flow": [
+      "Selected SKUs",
+      "spec normalizer",
+      "criteria weighting",
+      "evidence retriever specs, reviews",
+      "comparison generator",
+      "table + verdict + citations"
+    ],
+    "tools": [
+      "spec normalizer",
+      "criteria weighting",
+      "evidence retriever specs, reviews",
+      "comparison generator"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/005-product-comparison-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/005-product-comparison-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#product-comparison-assistant",
+    "sampleRequest": "Demonstrate the main workflow for product comparison assistant"
+  },
+  {
+    "id": 6,
+    "slug": "006-gift-recommendation-assistant",
+    "name": "Gift recommendation assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Finds suitable gifts for a recipient, occasion and budget. The buyer answers a short guided interview, gets diverse ideas with rationale, and can order with gift wrap, a message and a delivery date.",
+    "flow": [
+      "Gift brief form/chat",
+      "recipient profile builder",
+      "idea generator",
+      "catalog matcher + delivery-date filter",
+      "curated shortlist",
+      "gift checkout options"
+    ],
+    "tools": [
+      "recipient profile builder",
+      "idea generator",
+      "catalog matcher + delivery-date filter",
+      "curated shortlist"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/006-gift-recommendation-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/006-gift-recommendation-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#gift-recommendation-assistant",
+    "sampleRequest": "Demonstrate the main workflow for gift recommendation assistant"
+  },
+  {
+    "id": 7,
+    "slug": "007-visual-product-search-app",
+    "name": "Visual product-search app",
+    "category": "01-commerce-retail",
+    "purpose": "Lets users search with a photo, screenshot or sketch to find the same or similar products. The user takes a photo, crops the region of interest, receives exact and similar matches, and refines with text such as \"in blue\".",
+    "flow": [
+      "Image upload",
+      "preprocessing/detection",
+      "embedding model",
+      "vector index",
+      "exact-match verifier + similar-item ranker",
+      "results",
+      "text refinement"
+    ],
+    "tools": [
+      "preprocessing/detection",
+      "embedding model",
+      "vector index",
+      "exact-match verifier + similar-item ranker",
+      "results"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/007-visual-product-search-app.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/007-visual-product-search-app.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#visual-product-search-app",
+    "sampleRequest": "Demonstrate the main workflow for visual product-search app"
+  },
+  {
+    "id": 8,
+    "slug": "008-shopping-cart-assistant",
+    "name": "Shopping-cart assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Helps users complete and optimize a cart. While shopping, it flags compatibility problems, suggests missing accessories, finds cheaper alternatives or bundles, and reminds users about abandoned items.",
+    "flow": [
+      "Cart events",
+      "cart-state service",
+      "assistant agent",
+      "compatibility rules | pricing/promo engine | inventory | recommendations",
+      "inline suggestions",
+      "user-approved cart change"
+    ],
+    "tools": [
+      "cart-state service",
+      "assistant agent",
+      "compatibility rules",
+      "pricing/promo engine",
+      "inventory",
+      "recommendations"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/008-shopping-cart-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/008-shopping-cart-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#shopping-cart-assistant",
+    "sampleRequest": "Demonstrate the main workflow for shopping-cart assistant"
+  },
+  {
+    "id": 9,
+    "slug": "009-checkout-assistant",
+    "name": "Checkout assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Reduces friction and errors during checkout. It helps with address correction, shipping choice, payment-method questions, tax and fee explanations, and failed-payment recovery, while keeping payment handling out of the model.",
+    "flow": [
+      "Checkout UI",
+      "checkout orchestrator",
+      "address validation | shipping options | tax/fees | payment provider hosted fields",
+      "assistant explanations",
+      "order confirmation"
+    ],
+    "tools": [
+      "checkout orchestrator",
+      "address validation",
+      "shipping options",
+      "tax/fees",
+      "payment provider hosted fields",
+      "assistant explanations"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/009-checkout-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/009-checkout-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#checkout-assistant",
+    "sampleRequest": "Demonstrate the main workflow for checkout assistant"
+  },
+  {
+    "id": 10,
+    "slug": "010-order-tracking-assistant",
+    "name": "Order-tracking assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Answers \"where is my order?\" across channels. The user asks via chat, SMS or email, is verified, and receives a plain status with an estimated delivery window, proactive updates, and options such as rerouting or notifications.",
+    "flow": [
+      "Channel web/SMS/WhatsApp",
+      "identity check",
+      "tracking agent",
+      "order API | carrier tracking aggregator | event store",
+      "status explanation",
+      "proactive notifier"
+    ],
+    "tools": [
+      "identity check",
+      "tracking agent",
+      "order API",
+      "carrier tracking aggregator",
+      "event store",
+      "status explanation"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/010-order-tracking-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/010-order-tracking-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#order-tracking-assistant",
+    "sampleRequest": "Demonstrate the main workflow for order-tracking assistant"
+  },
+  {
+    "id": 11,
+    "slug": "011-delivery-exception-assistant",
+    "name": "Delivery-exception assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Detects and resolves delivery problems such as delays, failed attempts, damage, lost parcels and address issues. The customer is notified before they ask, picks a resolution (reschedule, pickup point, reship, refund), and the case is closed or escalated.",
+    "flow": [
+      "Carrier events",
+      "exception detector",
+      "case manager",
+      "resolution agent",
+      "carrier actions | reship/refund engine | customer messaging",
+      "outcome tracking"
+    ],
+    "tools": [
+      "exception detector",
+      "case manager",
+      "resolution agent",
+      "carrier actions",
+      "reship/refund engine",
+      "customer messaging"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/011-delivery-exception-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/011-delivery-exception-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#delivery-exception-assistant",
+    "sampleRequest": "Demonstrate the main workflow for delivery-exception assistant"
+  },
+  {
+    "id": 12,
+    "slug": "012-returns-and-refunds-assistant",
+    "name": "Returns and refunds assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Guides customers through eligibility, reason capture, return method, label creation and refund or exchange, then keeps them informed until the money is returned. It also helps merchants cut avoidable returns.",
+    "flow": [
+      "Return request",
+      "eligibility engine",
+      "returns agent",
+      "label/carrier | exchange suggester | refund service",
+      "warehouse receipt",
+      "refund status updates"
+    ],
+    "tools": [
+      "eligibility engine",
+      "returns agent",
+      "label/carrier",
+      "exchange suggester",
+      "refund service",
+      "warehouse receipt"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/012-returns-and-refunds-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/012-returns-and-refunds-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#returns-and-refunds-assistant",
+    "sampleRequest": "Demonstrate the main workflow for returns and refunds assistant"
+  },
+  {
+    "id": 13,
+    "slug": "013-e-commerce-customer-support-agent",
+    "name": "E-commerce customer-support agent",
+    "category": "01-commerce-retail",
+    "purpose": "A general support agent that resolves common customer requests across orders, products, policies and accounts, and hands complex cases to humans. The customer asks in chat or email, gets an answer or action, and can escalate with context preserved.",
+    "flow": [
+      "Channel",
+      "router/intent classifier",
+      "support agent",
+      "knowledge RAG | order tools | account tools | specialist sub-agents",
+      "response or human handoff",
+      "QA loop"
+    ],
+    "tools": [
+      "router/intent classifier",
+      "support agent",
+      "knowledge RAG",
+      "order tools",
+      "account tools",
+      "specialist sub-agents"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/013-e-commerce-customer-support-agent.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/013-e-commerce-customer-support-agent.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#e-commerce-customer-support-agent",
+    "sampleRequest": "Demonstrate the main workflow for e-commerce customer-support agent"
+  },
+  {
+    "id": 14,
+    "slug": "014-subscription-management-assistant",
+    "name": "Subscription-management assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Lets customers manage recurring orders: skip, delay, swap products, change frequency, update payment or cancel. It also helps merchants retain customers with fair offers and prevents surprise charges.",
+    "flow": [
+      "User request",
+      "authentication",
+      "subscription agent",
+      "subscription API | billing/dunning | catalog swaps | retention offers",
+      "confirmation",
+      "scheduled-event updates"
+    ],
+    "tools": [
+      "authentication",
+      "subscription agent",
+      "subscription API",
+      "billing/dunning",
+      "catalog swaps",
+      "retention offers"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/014-subscription-management-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/014-subscription-management-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#subscription-management-assistant",
+    "sampleRequest": "Demonstrate the main workflow for subscription-management assistant"
+  },
+  {
+    "id": 15,
+    "slug": "015-loyalty-and-rewards-assistant",
+    "name": "Loyalty and rewards assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Helps members understand and use loyalty programs. They ask about points, tier progress and expiry, get suggestions for redeeming rewards, and receive nudges to earn more in ways that fit their shopping habits.",
+    "flow": [
+      "Member query/event",
+      "identity",
+      "loyalty agent",
+      "points ledger | tier engine | rewards catalog | offers",
+      "explanation or redemption",
+      "ledger update"
+    ],
+    "tools": [
+      "identity",
+      "loyalty agent",
+      "points ledger",
+      "tier engine",
+      "rewards catalog",
+      "offers"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/015-loyalty-and-rewards-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/015-loyalty-and-rewards-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#loyalty-and-rewards-assistant",
+    "sampleRequest": "Demonstrate the main workflow for loyalty and rewards assistant"
+  },
+  {
+    "id": 16,
+    "slug": "016-personalized-promotion-assistant",
+    "name": "Personalized promotion assistant",
+    "category": "01-commerce-retail",
+    "purpose": "Delivers relevant offers to the right customer at the right time within margin and fairness limits. A shopper sees tailored coupons or bundles in the app, email or on-site, and merchants control budgets and measure true incremental lift.",
+    "flow": [
+      "Customer events",
+      "feature store",
+      "eligibility and propensity models",
+      "offer optimizer budget/margin rules",
+      "message generator",
+      "channel delivery",
+      "holdout measurement"
+    ],
+    "tools": [
+      "feature store",
+      "eligibility and propensity models",
+      "offer optimizer budget/margin rules",
+      "message generator",
+      "channel delivery"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/016-personalized-promotion-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/016-personalized-promotion-assistant.mmd",
+    "documentationPath": "docs/architectures/01-commerce-retail.md#personalized-promotion-assistant",
+    "sampleRequest": "Demonstrate the main workflow for personalized promotion assistant"
+  },
+  {
+    "id": 17,
+    "slug": "017-grocery-shopping-assistant",
+    "name": "Grocery-shopping assistant",
+    "category": "02-food-dining",
+    "purpose": "Helps households build a weekly grocery list, compare stores, and check out with minimal effort. The user states needs or approves a meal plan, reviews a substituted, priced basket, adjusts quantities, and confirms delivery or pickup.",
+    "flow": [
+      "Chat UI",
+      "Orchestrator agent",
+      "Catalog/price tools",
+      "Basket optimizer",
+      "Retailer cart API",
+      "Approval gate",
+      "Order tracker"
+    ],
+    "tools": [
+      "Orchestrator agent",
+      "Catalog/price tools",
+      "Basket optimizer",
+      "Retailer cart API",
+      "Approval gate"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/02-food-dining/017-grocery-shopping-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/017-grocery-shopping-assistant.mmd",
+    "documentationPath": "docs/architectures/02-food-dining.md#grocery-shopping-assistant",
+    "sampleRequest": "Demonstrate the main workflow for grocery-shopping assistant"
+  },
+  {
+    "id": 18,
+    "slug": "018-meal-planning-coach",
+    "name": "Meal-planning coach",
+    "category": "02-food-dining",
+    "purpose": "Creates weekly meal plans fitted to goals, time, budget, and tastes, then adapts as life changes. The user completes onboarding, receives a plan, swaps meals, gets a shopping list, and logs feedback that improves later weeks.",
+    "flow": [
+      "Onboarding UI",
+      "Planner agent",
+      "Constraint solver",
+      "Recipe retrieval",
+      "Nutrition calculator",
+      "Plan calendar",
+      "Grocery list export"
+    ],
+    "tools": [
+      "Planner agent",
+      "Constraint solver",
+      "Recipe retrieval",
+      "Nutrition calculator",
+      "Plan calendar"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/02-food-dining/018-meal-planning-coach.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/018-meal-planning-coach.mmd",
+    "documentationPath": "docs/architectures/02-food-dining.md#meal-planning-coach",
+    "sampleRequest": "Demonstrate the main workflow for meal-planning coach"
+  },
+  {
+    "id": 19,
+    "slug": "019-recipe-assistant",
+    "name": "Recipe assistant",
+    "category": "02-food-dining",
+    "purpose": "Finds, adapts, and guides cooking of recipes. The user describes ingredients, cuisine, or constraints, picks a result, scales or substitutes ingredients, and receives hands-free step-by-step guidance with timers and troubleshooting.",
+    "flow": [
+      "Text/voice UI",
+      "Intent router",
+      "Recipe search hybrid",
+      "Adaptation engine",
+      "Cooking-mode session",
+      "Timer/voice output"
+    ],
+    "tools": [
+      "Intent router",
+      "Recipe search hybrid",
+      "Adaptation engine",
+      "Cooking-mode session"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/02-food-dining/019-recipe-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/019-recipe-assistant.mmd",
+    "documentationPath": "docs/architectures/02-food-dining.md#recipe-assistant",
+    "sampleRequest": "Demonstrate the main workflow for recipe assistant"
+  },
+  {
+    "id": 20,
+    "slug": "020-nutrition-coach",
+    "name": "Nutrition coach",
+    "category": "02-food-dining",
+    "purpose": "Helps users understand and improve eating habits through logging, insights, and goal-based guidance. The user logs meals by text or photo, sees nutrient trends against goals, and receives small weekly adjustments.",
+    "flow": [
+      "Log UI text/photo",
+      "Food parser",
+      "Nutrient DB lookup",
+      "Trend analyzer",
+      "Coaching agent",
+      "Safety filter",
+      "Weekly report"
+    ],
+    "tools": [
+      "Food parser",
+      "Nutrient DB lookup",
+      "Trend analyzer",
+      "Coaching agent",
+      "Safety filter"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/02-food-dining/020-nutrition-coach.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/020-nutrition-coach.mmd",
+    "documentationPath": "docs/architectures/02-food-dining.md#nutrition-coach",
+    "sampleRequest": "Demonstrate the main workflow for nutrition coach"
+  },
+  {
+    "id": 21,
+    "slug": "021-restaurant-recommendation-assistant",
+    "name": "Restaurant recommendation assistant",
+    "category": "02-food-dining",
+    "purpose": "Recommends restaurants that fit a group's tastes, budget, location, and occasion. The user describes the situation, sees a short ranked list with reasons, refines by chatting, and moves on to booking or directions.",
+    "flow": [
+      "Chat UI",
+      "Preference parser",
+      "Places search APIs",
+      "Review/fit ranker",
+      "Explanation generator",
+      "Map/booking handoff"
+    ],
+    "tools": [
+      "Preference parser",
+      "Places search APIs",
+      "Review/fit ranker",
+      "Explanation generator"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/02-food-dining/021-restaurant-recommendation-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/021-restaurant-recommendation-assistant.mmd",
+    "documentationPath": "docs/architectures/02-food-dining.md#restaurant-recommendation-assistant",
+    "sampleRequest": "Demonstrate the main workflow for restaurant recommendation assistant"
+  },
+  {
+    "id": 22,
+    "slug": "022-restaurant-reservation-assistant",
+    "name": "Restaurant reservation assistant",
+    "category": "02-food-dining",
+    "purpose": "Books, modifies, and cancels restaurant tables on the user's behalf. The user gives party size, time window, and preferences; the assistant checks availability, proposes options, confirms details, books, and adds the reservation to the calendar.",
+    "flow": [
+      "Chat UI",
+      "Reservation agent",
+      "Availability connectors",
+      "Booking executor",
+      "Confirmation store",
+      "Calendar/reminders"
+    ],
+    "tools": [
+      "Reservation agent",
+      "Availability connectors",
+      "Booking executor",
+      "Confirmation store"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/02-food-dining/022-restaurant-reservation-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/022-restaurant-reservation-assistant.mmd",
+    "documentationPath": "docs/architectures/02-food-dining.md#restaurant-reservation-assistant",
+    "sampleRequest": "Demonstrate the main workflow for restaurant reservation assistant"
+  },
+  {
+    "id": 23,
+    "slug": "023-food-ordering-agent",
+    "name": "Food-ordering agent",
+    "category": "02-food-dining",
+    "purpose": "Orders delivery or pickup meals from natural-language requests. The user asks for a dish or reorder, the agent finds matching menus, builds the cart with customizations, displays the total, and places the order after approval, then tracks it.",
+    "flow": [
+      "Chat UI",
+      "Ordering agent",
+      "Menu search",
+      "Cart builder",
+      "Price/ETA check",
+      "Approval",
+      "Payment/order API",
+      "Tracker"
+    ],
+    "tools": [
+      "Ordering agent",
+      "Menu search",
+      "Cart builder",
+      "Price/ETA check",
+      "Approval",
+      "Payment/order API"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/02-food-dining/023-food-ordering-agent.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/023-food-ordering-agent.mmd",
+    "documentationPath": "docs/architectures/02-food-dining.md#food-ordering-agent",
+    "sampleRequest": "Demonstrate the main workflow for food-ordering agent"
+  },
+  {
+    "id": 24,
+    "slug": "024-travel-planning-assistant",
+    "name": "Travel-planning assistant",
+    "category": "03-travel-events",
+    "purpose": "Turns vague travel ideas into a workable trip plan covering destination, dates, budget, and logistics. The user describes goals, compares shortlisted options, refines through conversation, and exports a plan ready for booking.",
+    "flow": [
+      "Chat UI",
+      "Trip planner agent",
+      "Destination/price/weather tools",
+      "Constraint scorer",
+      "Plan builder",
+      "Shareable trip workspace"
+    ],
+    "tools": [
+      "Trip planner agent",
+      "Destination/price/weather tools",
+      "Constraint scorer",
+      "Plan builder"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/03-travel-events/024-travel-planning-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/024-travel-planning-assistant.mmd",
+    "documentationPath": "docs/architectures/03-travel-events.md#travel-planning-assistant",
+    "sampleRequest": "Demonstrate the main workflow for travel-planning assistant"
+  },
+  {
+    "id": 25,
+    "slug": "025-flight-search-assistant",
+    "name": "Flight-search assistant",
+    "category": "03-travel-events",
+    "purpose": "Finds and compares flights using natural-language preferences. The user states route, dates, flexibility, and priorities; the assistant returns ranked itineraries with tradeoffs, explains fare rules, and can set price alerts.",
+    "flow": [
+      "Chat UI",
+      "Query normalizer",
+      "Flight search APIs",
+      "Itinerary ranker",
+      "Fare-rule explainer",
+      "Price alert service"
+    ],
+    "tools": [
+      "Query normalizer",
+      "Flight search APIs",
+      "Itinerary ranker",
+      "Fare-rule explainer"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/03-travel-events/025-flight-search-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/025-flight-search-assistant.mmd",
+    "documentationPath": "docs/architectures/03-travel-events.md#flight-search-assistant",
+    "sampleRequest": "Demonstrate the main workflow for flight-search assistant"
+  },
+  {
+    "id": 26,
+    "slug": "026-hotel-recommendation-assistant",
+    "name": "Hotel recommendation assistant",
+    "category": "03-travel-events",
+    "purpose": "Recommends hotels and stays that match traveler needs such as location, budget, amenities, and trip purpose. The user describes the trip, reviews a ranked shortlist with neighborhood context, compares options, and proceeds to booking.",
+    "flow": [
+      "Chat UI",
+      "Requirement extractor",
+      "Hotel inventory APIs",
+      "Review/location analyzer",
+      "Ranker",
+      "Comparison view",
+      "Booking handoff"
+    ],
+    "tools": [
+      "Requirement extractor",
+      "Hotel inventory APIs",
+      "Review/location analyzer",
+      "Ranker",
+      "Comparison view"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/03-travel-events/026-hotel-recommendation-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/026-hotel-recommendation-assistant.mmd",
+    "documentationPath": "docs/architectures/03-travel-events.md#hotel-recommendation-assistant",
+    "sampleRequest": "Demonstrate the main workflow for hotel recommendation assistant"
+  },
+  {
+    "id": 27,
+    "slug": "027-trip-booking-assistant",
+    "name": "Trip-booking assistant",
+    "category": "03-travel-events",
+    "purpose": "Executes bookings for flights, hotels, and extras from an approved plan. The user reviews a consolidated itinerary and price, confirms traveler details and payment, and receives confirmations, receipts, and changes in one place.",
+    "flow": [
+      "Approved plan",
+      "Booking orchestrator",
+      "Provider booking APIs",
+      "Payment service",
+      "Confirmation vault",
+      "Itinerary sync/notifications"
+    ],
+    "tools": [
+      "Booking orchestrator",
+      "Provider booking APIs",
+      "Payment service",
+      "Confirmation vault"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/03-travel-events/027-trip-booking-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/027-trip-booking-assistant.mmd",
+    "documentationPath": "docs/architectures/03-travel-events.md#trip-booking-assistant",
+    "sampleRequest": "Demonstrate the main workflow for trip-booking assistant"
+  },
+  {
+    "id": 28,
+    "slug": "028-itinerary-generator",
+    "name": "Itinerary generator",
+    "category": "03-travel-events",
+    "purpose": "Produces day-by-day itineraries balancing interests, pace, logistics, and opening hours. The user gives destination, dates, and interests, receives a map-aware schedule, and edits by chat or drag and drop.",
+    "flow": [
+      "Preferences",
+      "Candidate POI retrieval",
+      "Route/time optimizer",
+      "Itinerary composer",
+      "Editable map/calendar view",
+      "Export"
+    ],
+    "tools": [
+      "Candidate POI retrieval",
+      "Route/time optimizer",
+      "Itinerary composer",
+      "Editable map/calendar view"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/03-travel-events/028-itinerary-generator.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/028-itinerary-generator.mmd",
+    "documentationPath": "docs/architectures/03-travel-events.md#itinerary-generator",
+    "sampleRequest": "Demonstrate the main workflow for itinerary generator"
+  },
+  {
+    "id": 29,
+    "slug": "029-travel-disruption-assistant",
+    "name": "Travel-disruption assistant",
+    "category": "03-travel-events",
+    "purpose": "Monitors trips for delays, cancellations, and other disruptions and helps recover quickly. The user's itinerary is tracked; on a disruption, the assistant explains impact, proposes rebooking options, and assists with claims.",
+    "flow": [
+      "Itinerary store",
+      "Flight/status monitors",
+      "Disruption detector",
+      "Recovery agent",
+      "Rebooking options",
+      "Approval",
+      "Notifications/claims"
+    ],
+    "tools": [
+      "Flight/status monitors",
+      "Disruption detector",
+      "Recovery agent",
+      "Rebooking options",
+      "Approval"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/03-travel-events/029-travel-disruption-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/029-travel-disruption-assistant.mmd",
+    "documentationPath": "docs/architectures/03-travel-events.md#travel-disruption-assistant",
+    "sampleRequest": "Demonstrate the main workflow for travel-disruption assistant"
+  },
+  {
+    "id": 30,
+    "slug": "030-local-activity-concierge",
+    "name": "Local activity concierge",
+    "category": "03-travel-events",
+    "purpose": "Suggests things to do nearby right now or later, matched to mood, group, weather, and budget. The user asks for ideas, gets a few time-aware options with logistics, and can save, share, or book.",
+    "flow": [
+      "Context location/time/weather",
+      "Concierge agent",
+      "Places/events retrieval",
+      "Context ranker",
+      "Suggestions",
+      "Save/share/book"
+    ],
+    "tools": [
+      "Concierge agent",
+      "Places/events retrieval",
+      "Context ranker",
+      "Suggestions"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/03-travel-events/030-local-activity-concierge.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/030-local-activity-concierge.mmd",
+    "documentationPath": "docs/architectures/03-travel-events.md#local-activity-concierge",
+    "sampleRequest": "Demonstrate the main workflow for local activity concierge"
+  },
+  {
+    "id": 31,
+    "slug": "031-event-planning-assistant",
+    "name": "Event-planning assistant",
+    "category": "03-travel-events",
+    "purpose": "Guides organizers through planning parties, meetings, and gatherings. The user states event type, size, budget, and date; the assistant builds a plan, shortlists venues and vendors, tracks tasks and RSVPs, and manages the timeline.",
+    "flow": [
+      "Brief",
+      "Planner agent",
+      "Venue/vendor search",
+      "Budget/task engine",
+      "Guest/RSVP service",
+      "Timeline dashboard",
+      "Vendor messaging"
+    ],
+    "tools": [
+      "Planner agent",
+      "Venue/vendor search",
+      "Budget/task engine",
+      "Guest/RSVP service",
+      "Timeline dashboard"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/03-travel-events/031-event-planning-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/031-event-planning-assistant.mmd",
+    "documentationPath": "docs/architectures/03-travel-events.md#event-planning-assistant",
+    "sampleRequest": "Demonstrate the main workflow for event-planning assistant"
+  },
+  {
+    "id": 32,
+    "slug": "032-ticket-discovery-assistant",
+    "name": "Ticket-discovery assistant",
+    "category": "03-travel-events",
+    "purpose": "Helps users find tickets to concerts, sports, and shows at fair prices. The user names artists or interests, sees upcoming events and seat or price options, sets alerts, and buys through trusted sellers.",
+    "flow": [
+      "Chat UI",
+      "Event search",
+      "Ticket marketplace APIs",
+      "Price/seat ranker",
+      "Alert service",
+      "Verified seller handoff"
+    ],
+    "tools": [
+      "Event search",
+      "Ticket marketplace APIs",
+      "Price/seat ranker",
+      "Alert service"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/03-travel-events/032-ticket-discovery-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/032-ticket-discovery-assistant.mmd",
+    "documentationPath": "docs/architectures/03-travel-events.md#ticket-discovery-assistant",
+    "sampleRequest": "Demonstrate the main workflow for ticket-discovery assistant"
+  },
+  {
+    "id": 33,
+    "slug": "033-home-services-booking-assistant",
+    "name": "Home-services booking assistant",
+    "category": "04-home-property",
+    "purpose": "Finds, vets, and books home-service providers such as plumbers, cleaners, and electricians. The user describes the job, receives quotes and availability from vetted providers, compares them, books a slot, and follows up after the visit.",
+    "flow": [
+      "Chat/photos",
+      "Job intake agent",
+      "Provider search",
+      "Quote/availability connectors",
+      "Comparison",
+      "Approval",
+      "Booking/follow-up"
+    ],
+    "tools": [
+      "Job intake agent",
+      "Provider search",
+      "Quote/availability connectors",
+      "Comparison",
+      "Approval"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/04-home-property/033-home-services-booking-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/033-home-services-booking-assistant.mmd",
+    "documentationPath": "docs/architectures/04-home-property.md#home-services-booking-assistant",
+    "sampleRequest": "Demonstrate the main workflow for home-services booking assistant"
+  },
+  {
+    "id": 34,
+    "slug": "034-home-repair-diagnostic-assistant",
+    "name": "Home-repair diagnostic assistant",
+    "category": "04-home-property",
+    "purpose": "Helps homeowners diagnose problems and decide between DIY and a professional. The user describes symptoms or uploads photos, answers targeted questions, receives likely causes with safety guidance, and gets a repair plan or a provider handoff.",
+    "flow": [
+      "Symptoms/photos",
+      "Triage agent",
+      "Diagnostic knowledge retrieval",
+      "Risk classifier",
+      "Repair guide or pro referral",
+      "Parts/tool list"
+    ],
+    "tools": [
+      "Triage agent",
+      "Diagnostic knowledge retrieval",
+      "Risk classifier",
+      "Repair guide or pro referral"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/04-home-property/034-home-repair-diagnostic-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/034-home-repair-diagnostic-assistant.mmd",
+    "documentationPath": "docs/architectures/04-home-property.md#home-repair-diagnostic-assistant",
+    "sampleRequest": "Demonstrate the main workflow for home-repair diagnostic assistant"
+  },
+  {
+    "id": 35,
+    "slug": "035-property-search-assistant",
+    "name": "Property-search assistant",
+    "category": "04-home-property",
+    "purpose": "Helps buyers find homes matching budget, location, and lifestyle. The user describes needs, reviews ranked listings with neighborhood insights, saves favorites, gets alerts on new matches, and arranges viewings.",
+    "flow": [
+      "Chat UI",
+      "Requirement parser",
+      "Listing search MLS/portal",
+      "Neighborhood enrichment",
+      "Ranker",
+      "Alerts",
+      "Viewing scheduler"
+    ],
+    "tools": [
+      "Requirement parser",
+      "Listing search MLS/portal",
+      "Neighborhood enrichment",
+      "Ranker",
+      "Alerts"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/04-home-property/035-property-search-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/035-property-search-assistant.mmd",
+    "documentationPath": "docs/architectures/04-home-property.md#property-search-assistant",
+    "sampleRequest": "Demonstrate the main workflow for property-search assistant"
+  },
+  {
+    "id": 36,
+    "slug": "036-rental-assistant",
+    "name": "Rental assistant",
+    "category": "04-home-property",
+    "purpose": "Helps renters find apartments and manage the rental process. The user sets budget and needs, sees vetted listings with true monthly cost, receives scam warnings, schedules tours, and gets help with applications and lease questions.",
+    "flow": [
+      "Chat UI",
+      "Rental listing search",
+      "Scam/cost analyzer",
+      "Tour scheduler",
+      "Application assistant",
+      "Lease explainer"
+    ],
+    "tools": [
+      "Rental listing search",
+      "Scam/cost analyzer",
+      "Tour scheduler",
+      "Application assistant"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/04-home-property/036-rental-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/036-rental-assistant.mmd",
+    "documentationPath": "docs/architectures/04-home-property.md#rental-assistant",
+    "sampleRequest": "Demonstrate the main workflow for rental assistant"
+  },
+  {
+    "id": 37,
+    "slug": "037-moving-and-relocation-assistant",
+    "name": "Moving and relocation assistant",
+    "category": "04-home-property",
+    "purpose": "Organizes a move from decision to settling in. The user enters origin, destination, and date; the assistant builds a timeline, compares movers, tracks tasks, handles address changes, and supplies a destination setup checklist.",
+    "flow": [
+      "Move brief",
+      "Planner agent",
+      "Mover quotes/inventory tools",
+      "Task timeline",
+      "Address-change workflows",
+      "Destination setup guide"
+    ],
+    "tools": [
+      "Planner agent",
+      "Mover quotes/inventory tools",
+      "Task timeline",
+      "Address-change workflows"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/04-home-property/037-moving-and-relocation-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/037-moving-and-relocation-assistant.mmd",
+    "documentationPath": "docs/architectures/04-home-property.md#moving-and-relocation-assistant",
+    "sampleRequest": "Demonstrate the main workflow for moving and relocation assistant"
+  },
+  {
+    "id": 38,
+    "slug": "038-interior-design-assistant",
+    "name": "Interior-design assistant",
+    "category": "04-home-property",
+    "purpose": "Helps users plan and visualize room designs. The user uploads room photos and dimensions, states style and budget, receives layout and palette concepts with shoppable items, and refines them iteratively.",
+    "flow": [
+      "Room photos/dims",
+      "Vision analyzer",
+      "Design agent",
+      "Layout checker",
+      "Product catalog search",
+      "Render/mood board",
+      "Shopping list"
+    ],
+    "tools": [
+      "Vision analyzer",
+      "Design agent",
+      "Layout checker",
+      "Product catalog search",
+      "Render/mood board"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/04-home-property/038-interior-design-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/038-interior-design-assistant.mmd",
+    "documentationPath": "docs/architectures/04-home-property.md#interior-design-assistant",
+    "sampleRequest": "Demonstrate the main workflow for interior-design assistant"
+  },
+  {
+    "id": 39,
+    "slug": "039-smart-home-support-assistant",
+    "name": "Smart-home support assistant",
+    "category": "04-home-property",
+    "purpose": "Helps users set up, troubleshoot, and automate smart-home devices. The user reports a problem or goal, the assistant inspects device status, walks through diagnostics, fixes issues, and proposes automations in plain language.",
+    "flow": [
+      "Chat UI",
+      "Support agent",
+      "Device inventory/status tools",
+      "Diagnostic knowledge base",
+      "Fix executor",
+      "Automation builder"
+    ],
+    "tools": [
+      "Support agent",
+      "Device inventory/status tools",
+      "Diagnostic knowledge base",
+      "Fix executor"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/04-home-property/039-smart-home-support-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/039-smart-home-support-assistant.mmd",
+    "documentationPath": "docs/architectures/04-home-property.md#smart-home-support-assistant",
+    "sampleRequest": "Demonstrate the main workflow for smart-home support assistant"
+  },
+  {
+    "id": 40,
+    "slug": "040-personal-finance-coach",
+    "name": "Personal finance coach",
+    "category": "05-finance-legal-automotive",
+    "purpose": "A proposed assistant that gives a household one coherent view of its finances and a prioritized plan. The user connects or enters balances, income, debts and goals, receives a ranked action list (emergency fund, high-interest debt, employer retirement match), then returns for monthly check-ins that track progress and adjust the plan.",
+    "flow": [
+      "Web/mobile chat",
+      "API gateway",
+      "orchestrator agent",
+      "finance calc engine | data aggregator | knowledge base",
+      "encrypted store",
+      "audit log"
+    ],
+    "tools": [
+      "orchestrator agent",
+      "finance calc engine",
+      "data aggregator",
+      "knowledge base",
+      "encrypted store"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/040-personal-finance-coach.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/040-personal-finance-coach.mmd",
+    "documentationPath": "docs/architectures/05-finance-legal-automotive.md#personal-finance-coach",
+    "sampleRequest": "Demonstrate the main workflow for personal finance coach"
+  },
+  {
+    "id": 41,
+    "slug": "041-budget-planning-assistant",
+    "name": "Budget-planning assistant",
+    "category": "05-finance-legal-automotive",
+    "purpose": "A proposed tool that helps a user build a realistic monthly or annual budget from income, fixed obligations and priorities. Journey: describe income and commitments (or import history), receive a draft budget using a chosen method (zero-based, 50/30/20, envelope), adjust categories conversationally, then get alerts when plans drift.",
+    "flow": [
+      "Chat UI",
+      "budget agent",
+      "category model | budget engine | forecast module",
+      "ledger store",
+      "alerts service"
+    ],
+    "tools": [
+      "budget agent",
+      "category model",
+      "budget engine",
+      "forecast module",
+      "ledger store"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/041-budget-planning-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/041-budget-planning-assistant.mmd",
+    "documentationPath": "docs/architectures/05-finance-legal-automotive.md#budget-planning-assistant",
+    "sampleRequest": "Demonstrate the main workflow for budget-planning assistant"
+  },
+  {
+    "id": 42,
+    "slug": "042-spending-analysis-assistant",
+    "name": "Spending-analysis assistant",
+    "category": "05-finance-legal-automotive",
+    "purpose": "A proposed assistant that turns raw transactions into understandable insight. The user uploads or links transactions, sees categorized spending, trends, recurring charges and anomalies, asks natural-language questions (\"why was March higher?\"), and receives suggestions for review rather than orders.",
+    "flow": [
+      "Transaction feed",
+      "normalizer",
+      "categorizer",
+      "analytics store SQL",
+      "query agent",
+      "insights UI"
+    ],
+    "tools": [
+      "normalizer",
+      "categorizer",
+      "analytics store SQL",
+      "query agent"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/042-spending-analysis-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/042-spending-analysis-assistant.mmd",
+    "documentationPath": "docs/architectures/05-finance-legal-automotive.md#spending-analysis-assistant",
+    "sampleRequest": "Demonstrate the main workflow for spending-analysis assistant"
+  },
+  {
+    "id": 43,
+    "slug": "043-savings-goal-coach",
+    "name": "Savings-goal coach",
+    "category": "05-finance-legal-automotive",
+    "purpose": "A proposed coach that helps users define, size and keep savings goals such as an emergency fund, deposit or holiday. The user states a target and deadline, receives a feasible contribution schedule, sees progress, and gets encouragement and re-planning when life changes.",
+    "flow": [
+      "Goal intake",
+      "feasibility engine",
+      "schedule planner",
+      "progress tracker",
+      "nudge agent",
+      "notifications"
+    ],
+    "tools": [
+      "feasibility engine",
+      "schedule planner",
+      "progress tracker",
+      "nudge agent"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/043-savings-goal-coach.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/043-savings-goal-coach.mmd",
+    "documentationPath": "docs/architectures/05-finance-legal-automotive.md#savings-goal-coach",
+    "sampleRequest": "Demonstrate the main workflow for savings-goal coach"
+  },
+  {
+    "id": 44,
+    "slug": "044-insurance-policy-assistant",
+    "name": "Insurance-policy assistant",
+    "category": "05-finance-legal-automotive",
+    "purpose": "A proposed assistant that explains an existing insurance policy and helps users compare coverage with their needs. The user uploads a policy or schedule, asks what is covered, excluded, or required, sees citations to the exact clauses, and receives a list of questions to put to the insurer or broker.",
+    "flow": [
+      "Policy PDF",
+      "OCR/parse",
+      "clause index",
+      "RAG agent with citations",
+      "answer + gap checklist",
+      "human-handoff"
+    ],
+    "tools": [
+      "OCR/parse",
+      "clause index",
+      "RAG agent with citations",
+      "answer + gap checklist"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/044-insurance-policy-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/044-insurance-policy-assistant.mmd",
+    "documentationPath": "docs/architectures/05-finance-legal-automotive.md#insurance-policy-assistant",
+    "sampleRequest": "Demonstrate the main workflow for insurance-policy assistant"
+  },
+  {
+    "id": 45,
+    "slug": "045-insurance-claim-assistant",
+    "name": "Insurance-claim assistant",
+    "category": "05-finance-legal-automotive",
+    "purpose": "A proposed assistant that guides a policyholder through preparing and tracking a claim. The user describes the incident, receives a checklist of evidence and deadlines, uploads photos and receipts, gets a drafted claim narrative to review, and tracks insurer correspondence through to settlement or dispute.",
+    "flow": [
+      "Incident intake",
+      "claim workflow engine",
+      "evidence manager",
+      "drafting agent",
+      "user approval",
+      "insurer submission/tracker"
+    ],
+    "tools": [
+      "claim workflow engine",
+      "evidence manager",
+      "drafting agent",
+      "user approval"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/045-insurance-claim-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/045-insurance-claim-assistant.mmd",
+    "documentationPath": "docs/architectures/05-finance-legal-automotive.md#insurance-claim-assistant",
+    "sampleRequest": "Demonstrate the main workflow for insurance-claim assistant"
+  },
+  {
+    "id": 46,
+    "slug": "046-consumer-contract-explainer",
+    "name": "Consumer contract explainer",
+    "category": "05-finance-legal-automotive",
+    "purpose": "A proposed assistant that translates consumer contracts (subscriptions, leases, phone plans, gym memberships) into plain language. The user uploads or pastes a contract, receives a summary of key obligations, costs, renewal and cancellation terms, flagged unusual clauses with citations, and suggested questions before signing.",
+    "flow": [
+      "Contract upload",
+      "parser",
+      "clause classifier",
+      "risk-flag rules + LLM explainer",
+      "cited summary",
+      "optional lawyer referral"
+    ],
+    "tools": [
+      "parser",
+      "clause classifier",
+      "risk-flag rules + LLM explainer",
+      "cited summary"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/046-consumer-contract-explainer.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/046-consumer-contract-explainer.mmd",
+    "documentationPath": "docs/architectures/05-finance-legal-automotive.md#consumer-contract-explainer",
+    "sampleRequest": "Demonstrate the main workflow for consumer contract explainer"
+  },
+  {
+    "id": 47,
+    "slug": "047-tax-document-organizer",
+    "name": "Tax-document organizer",
+    "category": "05-finance-legal-automotive",
+    "purpose": "A proposed assistant that collects, classifies and checks tax paperwork for a tax year. The user uploads receipts, payslips, bank and broker statements, receives an organized folder with a checklist of expected documents, missing-item alerts, and an export package for themselves or their accountant.",
+    "flow": [
+      "Upload/email inbox",
+      "OCR",
+      "document classifier",
+      "field extractor",
+      "checklist engine",
+      "reviewed export pack"
+    ],
+    "tools": [
+      "OCR",
+      "document classifier",
+      "field extractor",
+      "checklist engine"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/047-tax-document-organizer.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/047-tax-document-organizer.mmd",
+    "documentationPath": "docs/architectures/05-finance-legal-automotive.md#tax-document-organizer",
+    "sampleRequest": "Demonstrate the main workflow for tax-document organizer"
+  },
+  {
+    "id": 48,
+    "slug": "048-car-buying-assistant",
+    "name": "Car-buying assistant",
+    "category": "05-finance-legal-automotive",
+    "purpose": "A proposed assistant that guides a buyer from need definition to purchase decision, for new or used vehicles. The user states budget, usage and preferences, receives a shortlist with total-cost estimates, a listing-evaluation checklist, negotiation preparation, and a financing and paperwork guide.",
+    "flow": [
+      "Needs intake",
+      "candidate search",
+      "cost model + listing checker",
+      "agent shortlist",
+      "negotiation brief",
+      "decision log"
+    ],
+    "tools": [
+      "candidate search",
+      "cost model + listing checker",
+      "agent shortlist",
+      "negotiation brief"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/048-car-buying-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/048-car-buying-assistant.mmd",
+    "documentationPath": "docs/architectures/05-finance-legal-automotive.md#car-buying-assistant",
+    "sampleRequest": "Demonstrate the main workflow for car-buying assistant"
+  },
+  {
+    "id": 49,
+    "slug": "049-vehicle-comparison-assistant",
+    "name": "Vehicle comparison assistant",
+    "category": "05-finance-legal-automotive",
+    "purpose": "A proposed assistant focused on side-by-side comparison of specific vehicles or variants. The user selects two to five candidates, states weighted priorities, and receives a normalized comparison of specifications, running costs, safety ratings, reliability signals and practical fit, with a transparent explanation of the ranking.",
+    "flow": [
+      "Vehicle selection",
+      "spec normalizer",
+      "multi-criteria scorer",
+      "comparison agent",
+      "table/charts with sources"
+    ],
+    "tools": [
+      "spec normalizer",
+      "multi-criteria scorer",
+      "comparison agent"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/049-vehicle-comparison-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/049-vehicle-comparison-assistant.mmd",
+    "documentationPath": "docs/architectures/05-finance-legal-automotive.md#vehicle-comparison-assistant",
+    "sampleRequest": "Demonstrate the main workflow for vehicle comparison assistant"
+  },
+  {
+    "id": 50,
+    "slug": "050-vehicle-maintenance-assistant",
+    "name": "Vehicle-maintenance assistant",
+    "category": "05-finance-legal-automotive",
+    "purpose": "A proposed assistant that helps owners keep a vehicle serviced and safe. The user adds a vehicle (VIN or registration), receives a manufacturer-based service schedule, logs work and mileage, gets reminders, and can describe symptoms to receive possible causes, urgency guidance and questions to ask a garage.",
+    "flow": [
+      "Vehicle profile",
+      "schedule engine + service log",
+      "symptom agent RAG on manuals",
+      "reminders",
+      "garage handoff"
+    ],
+    "tools": [
+      "schedule engine + service log",
+      "symptom agent RAG on manuals",
+      "reminders"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/050-vehicle-maintenance-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/050-vehicle-maintenance-assistant.mmd",
+    "documentationPath": "docs/architectures/05-finance-legal-automotive.md#vehicle-maintenance-assistant",
+    "sampleRequest": "Demonstrate the main workflow for vehicle-maintenance assistant"
+  },
+  {
+    "id": 51,
+    "slug": "051-fitness-coach",
+    "name": "Fitness coach",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed conversational coach that turns goals, equipment, and schedule into daily training guidance. Journey: consent and goal intake, readiness screening, plan, guided session with live adjustments, weekly review. It does not diagnose or replace doctors or qualified trainers.",
+    "flow": [
+      "Mobile app",
+      "API gateway",
+      "Coach agent",
+      "Planner/Safety rules",
+      "Profile + Activity store",
+      "Wearable connectors"
+    ],
+    "tools": [
+      "Coach agent",
+      "Planner/Safety rules",
+      "Profile + Activity store"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/051-fitness-coach.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/051-fitness-coach.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#fitness-coach",
+    "sampleRequest": "Demonstrate the main workflow for fitness coach"
+  },
+  {
+    "id": 52,
+    "slug": "052-workout-planning-assistant",
+    "name": "Workout-planning assistant",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed planner that builds and revises multi-week training programs from goals, available days, equipment, and constraints. Journey: consent, constraint intake, draft plan, user edits, calendar export, adjustment. It is not medical advice and does not replace professional trainers or clinicians.",
+    "flow": [
+      "Web/mobile UI",
+      "Planner API",
+      "Constraint solver + LLM drafter",
+      "Exercise DB",
+      "Calendar sync",
+      "Feedback loop"
+    ],
+    "tools": [
+      "Planner API",
+      "Constraint solver + LLM drafter",
+      "Exercise DB",
+      "Calendar sync"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/052-workout-planning-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/052-workout-planning-assistant.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#workout-planning-assistant",
+    "sampleRequest": "Demonstrate the main workflow for workout-planning assistant"
+  },
+  {
+    "id": 53,
+    "slug": "053-wellness-coach",
+    "name": "Wellness coach",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed whole-person coach helping users set small goals across movement, nutrition awareness, stress, and social connection. Journey: consent, values and goal discussion, weekly focus, check-ins, reflection. It does not diagnose or treat conditions and does not replace clinicians, therapists, or dietitians.",
+    "flow": [
+      "Chat UI",
+      "Coach orchestrator",
+      "Goal/Check-in services",
+      "Guardrail classifier",
+      "Memory store",
+      "Integrations"
+    ],
+    "tools": [
+      "Coach orchestrator",
+      "Goal/Check-in services",
+      "Guardrail classifier",
+      "Memory store"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/053-wellness-coach.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/053-wellness-coach.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#wellness-coach",
+    "sampleRequest": "Demonstrate the main workflow for wellness coach"
+  },
+  {
+    "id": 54,
+    "slug": "054-sleep-coach",
+    "name": "Sleep coach",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed coach that helps users understand sleep habits and improve routines using diaries and optional wearable data. Journey: consent, baseline diary, routine experiments, weekly review. It does not diagnose sleep disorders and does not replace physicians or sleep specialists.",
+    "flow": [
+      "App",
+      "Sleep coach agent",
+      "Diary + Wearable ingest",
+      "Pattern analyzer",
+      "CBT-I style content",
+      "Notifications"
+    ],
+    "tools": [
+      "Sleep coach agent",
+      "Diary + Wearable ingest",
+      "Pattern analyzer",
+      "CBT-I style content"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/054-sleep-coach.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/054-sleep-coach.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#sleep-coach",
+    "sampleRequest": "Demonstrate the main workflow for sleep coach"
+  },
+  {
+    "id": 55,
+    "slug": "055-habit-building-assistant",
+    "name": "Habit-building assistant",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed assistant that helps users define tiny habits, anchor them to routines, and recover from lapses. Journey: consent, choose a habit, set cue and reward, daily prompts, weekly reflection. It is a wellness tool, not therapy or medical care, and does not replace professionals.",
+    "flow": [
+      "Mobile app",
+      "Habit agent",
+      "Habit engine cues, streaks",
+      "Scheduler",
+      "Push/SMS",
+      "Insights store"
+    ],
+    "tools": [
+      "Habit agent",
+      "Habit engine cues, streaks",
+      "Scheduler",
+      "Push/SMS"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/055-habit-building-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/055-habit-building-assistant.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#habit-building-assistant",
+    "sampleRequest": "Demonstrate the main workflow for habit-building assistant"
+  },
+  {
+    "id": 56,
+    "slug": "056-skincare-advisor",
+    "name": "Skincare advisor",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed advisor that builds simple routines from skin type, preferences, allergies, and climate. Journey: consent, profile quiz, optional photo upload, routine suggestion, patch-test guidance, review. It does not diagnose skin conditions and does not replace dermatologists or other clinicians.",
+    "flow": [
+      "App",
+      "Advisor agent",
+      "Ingredient KB + Rules",
+      "Product catalog",
+      "Photo processing optional",
+      "Profile store"
+    ],
+    "tools": [
+      "Advisor agent",
+      "Ingredient KB + Rules",
+      "Product catalog",
+      "Photo processing optional"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/056-skincare-advisor.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/056-skincare-advisor.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#skincare-advisor",
+    "sampleRequest": "Demonstrate the main workflow for skincare advisor"
+  },
+  {
+    "id": 57,
+    "slug": "057-beauty-product-assistant",
+    "name": "Beauty-product assistant",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed shopping assistant that helps users compare makeup, haircare, and personal-care products by preference, shade, budget, and ingredient sensitivities. Journey: consent, preferences, shortlist, comparison, purchase handoff. It gives cosmetic guidance only, not medical diagnosis or treatment.",
+    "flow": [
+      "Chat UI",
+      "Recommender agent",
+      "Catalog search + Reviews index",
+      "Ingredient filter",
+      "Affiliate/checkout links",
+      "Feedback"
+    ],
+    "tools": [
+      "Recommender agent",
+      "Catalog search + Reviews index",
+      "Ingredient filter",
+      "Affiliate/checkout links"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/057-beauty-product-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/057-beauty-product-assistant.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#beauty-product-assistant",
+    "sampleRequest": "Demonstrate the main workflow for beauty-product assistant"
+  },
+  {
+    "id": 58,
+    "slug": "058-medication-reminder",
+    "name": "Medication reminder",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed reminder service that helps users and caregivers remember prescribed medicines. Journey: consent, enter or scan regimen, confirm schedule, receive reminders, log doses, share summaries. It does not diagnose, prescribe, or change doses, and does not replace physicians or pharmacists.",
+    "flow": [
+      "App/SMS",
+      "Reminder API",
+      "Regimen store",
+      "Scheduler",
+      "Notification service",
+      "Adherence log",
+      "Caregiver alerts"
+    ],
+    "tools": [
+      "Reminder API",
+      "Regimen store",
+      "Scheduler",
+      "Notification service",
+      "Adherence log"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/058-medication-reminder.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/058-medication-reminder.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#medication-reminder",
+    "sampleRequest": "Demonstrate the main workflow for medication reminder"
+  },
+  {
+    "id": 59,
+    "slug": "059-healthcare-navigation-assistant",
+    "name": "Healthcare navigation assistant",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed assistant that helps users understand care options, insurance terms, referrals, and next administrative steps. Journey: consent, describe need, identify care setting, prepare questions and documents, follow up. It does not diagnose or provide treatment advice and does not replace clinicians or insurers.",
+    "flow": [
+      "Chat/voice",
+      "Navigation agent",
+      "Triage-safe router",
+      "Provider directory + Insurance rules",
+      "Document checklist",
+      "Handoff"
+    ],
+    "tools": [
+      "Navigation agent",
+      "Triage-safe router",
+      "Provider directory + Insurance rules",
+      "Document checklist"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/059-healthcare-navigation-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/059-healthcare-navigation-assistant.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#healthcare-navigation-assistant",
+    "sampleRequest": "Demonstrate the main workflow for healthcare navigation assistant"
+  },
+  {
+    "id": 60,
+    "slug": "060-appointment-booking-assistant",
+    "name": "Appointment-booking assistant",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed assistant that finds, books, reschedules, and reminds users about healthcare appointments. Journey: consent, choose provider and reason category, select slot, confirm, receive reminders, update. It does not diagnose or decide medical urgency and does not replace clinical staff.",
+    "flow": [
+      "Chat/voice",
+      "Booking agent",
+      "Availability service",
+      "EHR/scheduling APIs",
+      "Confirmation + Reminders",
+      "Audit log"
+    ],
+    "tools": [
+      "Booking agent",
+      "Availability service",
+      "EHR/scheduling APIs",
+      "Confirmation + Reminders"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/060-appointment-booking-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/060-appointment-booking-assistant.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#appointment-booking-assistant",
+    "sampleRequest": "Demonstrate the main workflow for appointment-booking assistant"
+  },
+  {
+    "id": 61,
+    "slug": "061-symptom-intake-assistant",
+    "name": "Symptom-intake assistant",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed intake assistant that collects structured symptom history before a clinician visit. Journey: consent, red-flag screening, guided questions, review and edit summary, submit to clinic. It does not diagnose, recommend treatments, or replace professional triage or clinical judgment.",
+    "flow": [
+      "Patient UI",
+      "Red-flag screener",
+      "Intake agent",
+      "Structured summary",
+      "Clinician review queue",
+      "EHR/FHIR"
+    ],
+    "tools": [
+      "Red-flag screener",
+      "Intake agent",
+      "Structured summary",
+      "Clinician review queue"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/061-symptom-intake-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/061-symptom-intake-assistant.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#symptom-intake-assistant",
+    "sampleRequest": "Demonstrate the main workflow for symptom-intake assistant"
+  },
+  {
+    "id": 62,
+    "slug": "062-mental-wellness-journaling-assistant",
+    "name": "Mental-wellness journaling assistant",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed private journaling companion offering reflective prompts, mood tracking, and gentle pattern summaries. Journey: consent, choose privacy settings, journal, receive optional reflections, review trends. It does not diagnose, provide therapy, or replace mental-health professionals.",
+    "flow": [
+      "App",
+      "Local encrypted journal",
+      "Reflection agent",
+      "Crisis classifier",
+      "Insight service",
+      "Optional clinician export"
+    ],
+    "tools": [
+      "Local encrypted journal",
+      "Reflection agent",
+      "Crisis classifier",
+      "Insight service"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/062-mental-wellness-journaling-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/062-mental-wellness-journaling-assistant.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#mental-wellness-journaling-assistant",
+    "sampleRequest": "Demonstrate the main workflow for mental-wellness journaling assistant"
+  },
+  {
+    "id": 63,
+    "slug": "063-pet-care-assistant",
+    "name": "Pet-care assistant",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed assistant helping owners manage routines for feeding, exercise, grooming, vaccines, and general care. Journey: consent, pet profile, schedule setup, daily reminders, Q&A, record storage. It does not diagnose animals or replace veterinarians.",
+    "flow": [
+      "App",
+      "Pet-care agent",
+      "Pet profile + Care calendar",
+      "Knowledge base",
+      "Urgency rules",
+      "Vet handoff"
+    ],
+    "tools": [
+      "Pet-care agent",
+      "Pet profile + Care calendar",
+      "Knowledge base",
+      "Urgency rules"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/063-pet-care-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/063-pet-care-assistant.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#pet-care-assistant",
+    "sampleRequest": "Demonstrate the main workflow for pet-care assistant"
+  },
+  {
+    "id": 64,
+    "slug": "064-veterinary-appointment-assistant",
+    "name": "Veterinary appointment assistant",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed assistant that helps owners find, book, prepare for, and follow up on veterinary appointments. Journey: consent, select pet and reason, check urgency, choose clinic and slot, receive prep reminders, share notes. It does not diagnose animals or replace veterinary triage or care.",
+    "flow": [
+      "Chat/app",
+      "Vet booking agent",
+      "Urgency screener",
+      "Clinic availability APIs",
+      "Booking service",
+      "Reminders + Pet records"
+    ],
+    "tools": [
+      "Vet booking agent",
+      "Urgency screener",
+      "Clinic availability APIs",
+      "Booking service"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/064-veterinary-appointment-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/064-veterinary-appointment-assistant.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#veterinary-appointment-assistant",
+    "sampleRequest": "Demonstrate the main workflow for veterinary appointment assistant"
+  },
+  {
+    "id": 65,
+    "slug": "065-pet-product-recommendation-assistant",
+    "name": "Pet-product recommendation assistant",
+    "category": "06-health-wellness-pets",
+    "purpose": "A proposed shopping assistant recommending food, toys, grooming items, and supplies matched to species, size, age, preferences, and budget. Journey: consent, pet profile, needs discussion, shortlist, comparison, purchase handoff. It does not diagnose animals or prescribe diets, and veterinarians remain the authority for medical needs.",
+    "flow": [
+      "Chat UI",
+      "Recommendation agent",
+      "Pet profile",
+      "Product catalog/search",
+      "Safety filters",
+      "Retailer links",
+      "Feedback loop"
+    ],
+    "tools": [
+      "Recommendation agent",
+      "Pet profile",
+      "Product catalog/search",
+      "Safety filters",
+      "Retailer links"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/065-pet-product-recommendation-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/065-pet-product-recommendation-assistant.mmd",
+    "documentationPath": "docs/architectures/06-health-wellness-pets.md#pet-product-recommendation-assistant",
+    "sampleRequest": "Demonstrate the main workflow for pet-product recommendation assistant"
+  },
+  {
+    "id": 66,
+    "slug": "066-language-learning-tutor",
+    "name": "Language-learning tutor",
+    "category": "07-education-learning",
+    "purpose": "Gives learners conversational practice, corrections and spaced review in a target language. A learner sets a goal and level, chats or speaks through a scenario, receives gentle feedback, then reviews personalized flashcards and weekly progress summaries.",
+    "flow": [
+      "Learner app text/voice",
+      "Session API",
+      "Tutor agent",
+      "LLM + CEFR curriculum",
+      "Feedback + SRS scheduler",
+      "Progress DB"
+    ],
+    "tools": [
+      "Session API",
+      "Tutor agent",
+      "LLM + CEFR curriculum",
+      "Feedback + SRS scheduler"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/07-education-learning/066-language-learning-tutor.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/07-education-learning/source/066-language-learning-tutor.mmd",
+    "documentationPath": "docs/architectures/07-education-learning.md#language-learning-tutor",
+    "sampleRequest": "Demonstrate the main workflow for language-learning tutor"
+  },
+  {
+    "id": 67,
+    "slug": "067-study-assistant",
+    "name": "Study assistant",
+    "category": "07-education-learning",
+    "purpose": "Helps students turn their own notes, slides and readings into a study plan, summaries, flashcards and practice questions. A student uploads materials, picks a deadline, follows a daily plan and asks questions grounded in the sources.",
+    "flow": [
+      "Upload portal",
+      "Parser/chunker",
+      "Vector index",
+      "Study agent RAG + planner",
+      "Cards/summaries/plan",
+      "Progress tracker"
+    ],
+    "tools": [
+      "Parser/chunker",
+      "Vector index",
+      "Study agent RAG + planner",
+      "Cards/summaries/plan"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/07-education-learning/067-study-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/07-education-learning/source/067-study-assistant.mmd",
+    "documentationPath": "docs/architectures/07-education-learning.md#study-assistant",
+    "sampleRequest": "Demonstrate the main workflow for study assistant"
+  },
+  {
+    "id": 68,
+    "slug": "068-homework-tutor",
+    "name": "Homework tutor",
+    "category": "07-education-learning",
+    "purpose": "Guides students through homework by asking questions, giving hints and checking reasoning rather than handing over answers. A student photographs or types a problem, chooses a hint level, works step by step and receives a reflection summary.",
+    "flow": [
+      "Student UI",
+      "Safety filter",
+      "Tutor agent hint ladder",
+      "Solver/verifier tools",
+      "Step checker",
+      "Guardian/teacher report"
+    ],
+    "tools": [
+      "Safety filter",
+      "Tutor agent hint ladder",
+      "Solver/verifier tools",
+      "Step checker"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/07-education-learning/068-homework-tutor.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/07-education-learning/source/068-homework-tutor.mmd",
+    "documentationPath": "docs/architectures/07-education-learning.md#homework-tutor",
+    "sampleRequest": "Demonstrate the main workflow for homework tutor"
+  },
+  {
+    "id": 69,
+    "slug": "069-exam-preparation-coach",
+    "name": "Exam-preparation coach",
+    "category": "07-education-learning",
+    "purpose": "Prepares learners for a specific exam through a diagnostic test, a personalized plan, timed practice and review. The user selects an exam and date, receives a readiness estimate, practices weak topics and sits mock exams.",
+    "flow": [
+      "Exam profile",
+      "Diagnostic engine",
+      "Coach agent",
+      "Question bank + generator",
+      "Timed mock runner",
+      "Readiness model",
+      "Plan updater"
+    ],
+    "tools": [
+      "Diagnostic engine",
+      "Coach agent",
+      "Question bank + generator",
+      "Timed mock runner",
+      "Readiness model"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/07-education-learning/069-exam-preparation-coach.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/07-education-learning/source/069-exam-preparation-coach.mmd",
+    "documentationPath": "docs/architectures/07-education-learning.md#exam-preparation-coach",
+    "sampleRequest": "Demonstrate the main workflow for exam-preparation coach"
+  },
+  {
+    "id": 70,
+    "slug": "070-reading-assistant",
+    "name": "Reading assistant",
+    "category": "07-education-learning",
+    "purpose": "Supports comprehension of texts for learners, including struggling readers and multilingual students. A reader opens a passage, gets leveled explanations, vocabulary help, read-aloud and comprehension questions, then reflects on understanding.",
+    "flow": [
+      "Reader UI",
+      "Text processor",
+      "Reading agent",
+      "Readability + glossary tools",
+      "TTS/translation",
+      "Comprehension checks",
+      "Progress log"
+    ],
+    "tools": [
+      "Text processor",
+      "Reading agent",
+      "Readability + glossary tools",
+      "TTS/translation",
+      "Comprehension checks"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/07-education-learning/070-reading-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/07-education-learning/source/070-reading-assistant.mmd",
+    "documentationPath": "docs/architectures/07-education-learning.md#reading-assistant",
+    "sampleRequest": "Demonstrate the main workflow for reading assistant"
+  },
+  {
+    "id": 71,
+    "slug": "071-educational-quiz-generator",
+    "name": "Educational quiz generator",
+    "category": "07-education-learning",
+    "purpose": "Lets teachers and learners create quizzes from lesson materials with chosen difficulty, standards and question types. A creator uploads content, reviews generated items, publishes a quiz and analyzes results.",
+    "flow": [
+      "Content input",
+      "Standards mapper",
+      "Quiz agent",
+      "Item generator",
+      "Validator/reviewer",
+      "Quiz builder",
+      "Delivery + analytics"
+    ],
+    "tools": [
+      "Standards mapper",
+      "Quiz agent",
+      "Item generator",
+      "Validator/reviewer",
+      "Quiz builder"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/07-education-learning/071-educational-quiz-generator.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/07-education-learning/source/071-educational-quiz-generator.mmd",
+    "documentationPath": "docs/architectures/07-education-learning.md#educational-quiz-generator",
+    "sampleRequest": "Demonstrate the main workflow for educational quiz generator"
+  },
+  {
+    "id": 72,
+    "slug": "072-career-planning-assistant",
+    "name": "Career-planning assistant",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed assistant that helps professionals explore roles, identify skill gaps and build a 6\u201324 month career plan. Journey: onboarding questionnaire and optional r\u00e9sum\u00e9 import, goal exploration, role and skill-gap map, milestone plan, then monthly check-ins that revise the plan.",
+    "flow": [
+      "Web/mobile chat",
+      "API gateway",
+      "planner agent",
+      "skills-taxonomy + labor-market tools",
+      "profile store",
+      "plan and reminder service"
+    ],
+    "tools": [
+      "planner agent",
+      "skills-taxonomy + labor-market tools",
+      "profile store"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/072-career-planning-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/072-career-planning-assistant.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#career-planning-assistant",
+    "sampleRequest": "Demonstrate the main workflow for career-planning assistant"
+  },
+  {
+    "id": 73,
+    "slug": "073-cv-and-resume-assistant",
+    "name": "CV and r\u00e9sum\u00e9 assistant",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed assistant that turns a user's experience into targeted, honest CVs and r\u00e9sum\u00e9s. Journey: upload or enter history, choose a target role or job description, review suggested rewrites and gaps, select a template, then export ATS-friendly PDF or DOCX versions.",
+    "flow": [
+      "Upload/editor UI",
+      "parser",
+      "structured profile",
+      "tailoring agent",
+      "truthfulness checker",
+      "template renderer",
+      "PDF/DOCX export"
+    ],
+    "tools": [
+      "parser",
+      "structured profile",
+      "tailoring agent",
+      "truthfulness checker",
+      "template renderer"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/073-cv-and-resume-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/073-cv-and-resume-assistant.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#cv-and-rsum-assistant",
+    "sampleRequest": "Demonstrate the main workflow for cv and r\u00e9sum\u00e9 assistant"
+  },
+  {
+    "id": 74,
+    "slug": "074-interview-practice-coach",
+    "name": "Interview-practice coach",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed coach that lets candidates rehearse interviews and receive structured feedback. Journey: pick role and interview type, optionally paste a job description, answer questions by text or voice, receive scored feedback with improved sample structures, then track progress across sessions.",
+    "flow": [
+      "Voice/text client",
+      "session orchestrator",
+      "interviewer agent",
+      "speech-to-text",
+      "evaluator agent",
+      "feedback store",
+      "progress dashboard"
+    ],
+    "tools": [
+      "session orchestrator",
+      "interviewer agent",
+      "speech-to-text",
+      "evaluator agent",
+      "feedback store"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/074-interview-practice-coach.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/074-interview-practice-coach.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#interview-practice-coach",
+    "sampleRequest": "Demonstrate the main workflow for interview-practice coach"
+  },
+  {
+    "id": 75,
+    "slug": "075-job-search-assistant",
+    "name": "Job-search assistant",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed assistant that organizes and accelerates a job search. Journey: set preferences and constraints, receive ranked postings from permitted sources, review fit explanations, track applications in a pipeline, draft follow-ups, and get weekly summaries with next actions.",
+    "flow": [
+      "Preferences UI",
+      "scheduler",
+      "source connectors",
+      "dedupe and ranking agent",
+      "application tracker",
+      "notifier and draft generator"
+    ],
+    "tools": [
+      "scheduler",
+      "source connectors",
+      "dedupe and ranking agent",
+      "application tracker"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/075-job-search-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/075-job-search-assistant.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#job-search-assistant",
+    "sampleRequest": "Demonstrate the main workflow for job-search assistant"
+  },
+  {
+    "id": 76,
+    "slug": "076-personal-productivity-assistant",
+    "name": "Personal productivity assistant",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed assistant that helps individuals capture tasks, set priorities and sustain good work habits. Journey: connect task sources, capture commitments by chat or voice, receive a prioritized view, run focus sessions, and complete a brief weekly review with suggested adjustments.",
+    "flow": [
+      "Chat/voice capture",
+      "inbox normalizer",
+      "priority agent",
+      "task store",
+      "calendar and notification connectors",
+      "weekly review generator"
+    ],
+    "tools": [
+      "inbox normalizer",
+      "priority agent",
+      "task store",
+      "calendar and notification connectors"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/076-personal-productivity-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/076-personal-productivity-assistant.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#personal-productivity-assistant",
+    "sampleRequest": "Demonstrate the main workflow for personal productivity assistant"
+  },
+  {
+    "id": 77,
+    "slug": "077-daily-planning-assistant",
+    "name": "Daily-planning assistant",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed assistant that builds a realistic plan for each day. Journey: each morning it gathers calendar events, tasks and energy preferences, proposes a time-blocked schedule, adapts to interruptions during the day, and closes with a short evening reflection that feeds tomorrow's plan.",
+    "flow": [
+      "Calendar + task connectors",
+      "context aggregator",
+      "scheduling agent",
+      "constraint solver",
+      "proposed day plan",
+      "notifier",
+      "replan loop"
+    ],
+    "tools": [
+      "context aggregator",
+      "scheduling agent",
+      "constraint solver",
+      "proposed day plan",
+      "notifier"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/077-daily-planning-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/077-daily-planning-assistant.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#daily-planning-assistant",
+    "sampleRequest": "Demonstrate the main workflow for daily-planning assistant"
+  },
+  {
+    "id": 78,
+    "slug": "078-email-writing-assistant",
+    "name": "Email-writing assistant",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed assistant that helps users draft, rewrite and reply to email with the right tone. Journey: select a thread or start a new message, state intent, receive draft options with tone controls, edit, and send manually or via an approved action.",
+    "flow": [
+      "Mail client plugin",
+      "thread reader",
+      "context retriever",
+      "drafting agent",
+      "tone and safety checker",
+      "user review",
+      "send"
+    ],
+    "tools": [
+      "thread reader",
+      "context retriever",
+      "drafting agent",
+      "tone and safety checker",
+      "user review"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/078-email-writing-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/078-email-writing-assistant.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#email-writing-assistant",
+    "sampleRequest": "Demonstrate the main workflow for email-writing assistant"
+  },
+  {
+    "id": 79,
+    "slug": "079-personal-knowledge-assistant",
+    "name": "Personal knowledge assistant",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed assistant that lets users capture notes, documents and web clips and query them in natural language with source citations. Journey: connect sources, ingest and index, ask questions, receive cited answers, and review automatically suggested links and summaries.",
+    "flow": [
+      "Source connectors",
+      "ingestion pipeline",
+      "chunker and embeddings",
+      "vector and keyword index + knowledge graph",
+      "retrieval agent",
+      "cited answer UI"
+    ],
+    "tools": [
+      "ingestion pipeline",
+      "chunker and embeddings",
+      "vector and keyword index + knowledge graph",
+      "retrieval agent"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/079-personal-knowledge-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/079-personal-knowledge-assistant.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#personal-knowledge-assistant",
+    "sampleRequest": "Demonstrate the main workflow for personal knowledge assistant"
+  },
+  {
+    "id": 80,
+    "slug": "080-family-schedule-assistant",
+    "name": "Family schedule assistant",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed assistant that coordinates shared family calendars, school events, activities and chores. Journey: adult members create a household, link calendars and school feeds, review detected conflicts, accept suggested solutions, and get role-based reminders and a weekly family overview.",
+    "flow": [
+      "Member calendars + school feeds",
+      "ingest",
+      "conflict detector",
+      "coordination agent",
+      "household calendar",
+      "role-based notifications"
+    ],
+    "tools": [
+      "ingest",
+      "conflict detector",
+      "coordination agent",
+      "household calendar"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/080-family-schedule-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/080-family-schedule-assistant.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#family-schedule-assistant",
+    "sampleRequest": "Demonstrate the main workflow for family schedule assistant"
+  },
+  {
+    "id": 81,
+    "slug": "081-parenting-assistant",
+    "name": "Parenting assistant",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed assistant offering evidence-based parenting guidance, routines and activity ideas. Journey: a parent creates a profile for the child's age band, asks questions about sleep, behavior or development, receives sourced, age-appropriate suggestions and can save routines or reminders.",
+    "flow": [
+      "Parent chat",
+      "safety triage",
+      "retrieval over vetted sources",
+      "guidance agent",
+      "age-aware response with citations",
+      "routine and reminder service"
+    ],
+    "tools": [
+      "safety triage",
+      "retrieval over vetted sources",
+      "guidance agent",
+      "age-aware response with citations"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/081-parenting-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/081-parenting-assistant.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#parenting-assistant",
+    "sampleRequest": "Demonstrate the main workflow for parenting assistant"
+  },
+  {
+    "id": 82,
+    "slug": "082-baby-care-tracker",
+    "name": "Baby-care tracker",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed tracker for logging feeds, sleep, diapers, growth and milestones, with shared access for caregivers. Journey: parents add a baby profile, log events with one tap or voice, view patterns and summaries, share with co-parents, and export reports for pediatric visits.",
+    "flow": [
+      "Mobile app/voice",
+      "event API",
+      "baby event store",
+      "pattern analyzer",
+      "summaries and alerts",
+      "caregiver sharing and export"
+    ],
+    "tools": [
+      "event API",
+      "baby event store",
+      "pattern analyzer",
+      "summaries and alerts"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/082-baby-care-tracker.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/082-baby-care-tracker.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#baby-care-tracker",
+    "sampleRequest": "Demonstrate the main workflow for baby-care tracker"
+  },
+  {
+    "id": 83,
+    "slug": "083-elder-care-coordination-assistant",
+    "name": "Elder-care coordination assistant",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed assistant that helps family and professional caregivers coordinate care for an older adult. Journey: the elder or authorized representative sets up a care circle, records medications, appointments and tasks, caregivers share updates, and the assistant sends reminders and summarizes changes.",
+    "flow": [
+      "Care-circle app",
+      "consent and role service",
+      "task and medication store",
+      "coordination agent",
+      "reminders and summaries",
+      "escalation contacts"
+    ],
+    "tools": [
+      "consent and role service",
+      "task and medication store",
+      "coordination agent",
+      "reminders and summaries"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/083-elder-care-coordination-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/083-elder-care-coordination-assistant.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#elder-care-coordination-assistant",
+    "sampleRequest": "Demonstrate the main workflow for elder-care coordination assistant"
+  },
+  {
+    "id": 84,
+    "slug": "084-accessible-living-assistant",
+    "name": "Accessible-living assistant",
+    "category": "08-career-productivity-family",
+    "purpose": "A proposed assistant that supports people with disabilities and age-related limitations in daily life, such as describing surroundings, reading documents, finding accessible routes and controlling the home. Journey: users set accessibility preferences, then use voice, text or camera input and receive output in their preferred form.",
+    "flow": [
+      "Multimodal input voice/camera/switch",
+      "preference-aware orchestrator",
+      "vision, speech and maps tools",
+      "adaptive output audio/large text/haptic",
+      "user confirmation"
+    ],
+    "tools": [
+      "preference-aware orchestrator",
+      "vision, speech and maps tools",
+      "adaptive output audio/large text/haptic"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/084-accessible-living-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/084-accessible-living-assistant.mmd",
+    "documentationPath": "docs/architectures/08-career-productivity-family.md#accessible-living-assistant",
+    "sampleRequest": "Demonstrate the main workflow for accessible-living assistant"
+  },
+  {
+    "id": 85,
+    "slug": "085-consumer-technical-support-agent",
+    "name": "Consumer technical-support agent",
+    "category": "09-technology-sustainability",
+    "purpose": "Resolves common product problems through chat or voice, from identification to resolution or handoff. A customer describes an issue, confirms product and warranty, follows guided checks, and receives a fix, replacement or human escalation.",
+    "flow": [
+      "Customer channel",
+      "Identity/product lookup",
+      "Support agent",
+      "KB retrieval + diagnostic tools",
+      "Policy engine",
+      "Ticket system/human handoff"
+    ],
+    "tools": [
+      "Identity/product lookup",
+      "Support agent",
+      "KB retrieval + diagnostic tools",
+      "Policy engine"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/085-consumer-technical-support-agent.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/085-consumer-technical-support-agent.mmd",
+    "documentationPath": "docs/architectures/09-technology-sustainability.md#consumer-technical-support-agent",
+    "sampleRequest": "Demonstrate the main workflow for consumer technical-support agent"
+  },
+  {
+    "id": 86,
+    "slug": "086-device-setup-assistant",
+    "name": "Device-setup assistant",
+    "category": "09-technology-sustainability",
+    "purpose": "Guides users through setting up phones, routers, smart-home devices and peripherals. The user scans a model or QR code, receives a personalized checklist, completes steps with confirmations and finishes with a verification test.",
+    "flow": [
+      "Model scan",
+      "Device catalog",
+      "Setup agent",
+      "Step-by-step guide + environment check",
+      "Verification tests",
+      "Completion record"
+    ],
+    "tools": [
+      "Device catalog",
+      "Setup agent",
+      "Step-by-step guide + environment check",
+      "Verification tests"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/086-device-setup-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/086-device-setup-assistant.mmd",
+    "documentationPath": "docs/architectures/09-technology-sustainability.md#device-setup-assistant",
+    "sampleRequest": "Demonstrate the main workflow for device-setup assistant"
+  },
+  {
+    "id": 87,
+    "slug": "087-troubleshooting-assistant",
+    "name": "Troubleshooting assistant",
+    "category": "09-technology-sustainability",
+    "purpose": "Diagnoses faults in appliances, software and connected devices by asking targeted questions and proposing safe tests. A user reports symptoms, answers prompts, applies low-risk fixes and is told when to stop and contact a professional.",
+    "flow": [
+      "Symptom intake",
+      "Triage agent",
+      "Fault-tree/KB retrieval",
+      "Test planner",
+      "Risk gate",
+      "Fix guidance or professional referral"
+    ],
+    "tools": [
+      "Triage agent",
+      "Fault-tree/KB retrieval",
+      "Test planner",
+      "Risk gate"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/087-troubleshooting-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/087-troubleshooting-assistant.mmd",
+    "documentationPath": "docs/architectures/09-technology-sustainability.md#troubleshooting-assistant",
+    "sampleRequest": "Demonstrate the main workflow for troubleshooting assistant"
+  },
+  {
+    "id": 88,
+    "slug": "088-telecom-plan-assistant",
+    "name": "Telecom-plan assistant",
+    "category": "09-technology-sustainability",
+    "purpose": "Helps customers choose or change mobile, broadband and bundle plans. A user provides usage, location and preferences, compares eligible plans with total cost and contract terms, and receives a switching checklist.",
+    "flow": [
+      "Usage input",
+      "Customer profile",
+      "Plan agent",
+      "Offer/coverage APIs",
+      "Cost simulator",
+      "Ranked comparison",
+      "Switch checklist"
+    ],
+    "tools": [
+      "Customer profile",
+      "Plan agent",
+      "Offer/coverage APIs",
+      "Cost simulator",
+      "Ranked comparison"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/088-telecom-plan-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/088-telecom-plan-assistant.mmd",
+    "documentationPath": "docs/architectures/09-technology-sustainability.md#telecom-plan-assistant",
+    "sampleRequest": "Demonstrate the main workflow for telecom-plan assistant"
+  },
+  {
+    "id": 89,
+    "slug": "089-energy-plan-comparison-assistant",
+    "name": "Energy-plan comparison assistant",
+    "category": "09-technology-sustainability",
+    "purpose": "Helps households compare electricity and gas tariffs using consumption, time-of-use patterns and priorities such as price, renewable share or stability. The user uploads usage, reviews ranked options and receives switching guidance.",
+    "flow": [
+      "Bills/smart-meter data",
+      "Usage model",
+      "Energy agent",
+      "Tariff API",
+      "Cost + risk simulator",
+      "Ranked plans",
+      "Switch guide"
+    ],
+    "tools": [
+      "Usage model",
+      "Energy agent",
+      "Tariff API",
+      "Cost + risk simulator",
+      "Ranked plans"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/089-energy-plan-comparison-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/089-energy-plan-comparison-assistant.mmd",
+    "documentationPath": "docs/architectures/09-technology-sustainability.md#energy-plan-comparison-assistant",
+    "sampleRequest": "Demonstrate the main workflow for energy-plan comparison assistant"
+  },
+  {
+    "id": 90,
+    "slug": "090-sustainability-coach",
+    "name": "Sustainability coach",
+    "category": "09-technology-sustainability",
+    "purpose": "Helps people adopt realistic low-impact habits across home, travel, food and shopping. A user sets goals, receives prioritized actions, tracks progress and gets monthly feedback about effort, cost and likely environmental benefit.",
+    "flow": [
+      "Goal profile",
+      "Habit planner",
+      "Coach agent",
+      "Impact library + local data",
+      "Action recommender",
+      "Progress tracker",
+      "Check-ins"
+    ],
+    "tools": [
+      "Habit planner",
+      "Coach agent",
+      "Impact library + local data",
+      "Action recommender",
+      "Progress tracker"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/090-sustainability-coach.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/090-sustainability-coach.mmd",
+    "documentationPath": "docs/architectures/09-technology-sustainability.md#sustainability-coach",
+    "sampleRequest": "Demonstrate the main workflow for sustainability coach"
+  },
+  {
+    "id": 91,
+    "slug": "091-carbon-footprint-assistant",
+    "name": "Carbon-footprint assistant",
+    "category": "09-technology-sustainability",
+    "purpose": "Estimates personal or household emissions and shows how changes would alter them. A user enters or imports travel, energy, diet and purchases, receives a transparent footprint breakdown, compares scenarios and tracks reductions.",
+    "flow": [
+      "Activity data",
+      "Normalizer",
+      "Footprint agent",
+      "Emission-factor engine",
+      "Scenario simulator",
+      "Report + uncertainty ranges",
+      "History store"
+    ],
+    "tools": [
+      "Normalizer",
+      "Footprint agent",
+      "Emission-factor engine",
+      "Scenario simulator",
+      "Report + uncertainty ranges"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/091-carbon-footprint-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/091-carbon-footprint-assistant.mmd",
+    "documentationPath": "docs/architectures/09-technology-sustainability.md#carbon-footprint-assistant",
+    "sampleRequest": "Demonstrate the main workflow for carbon-footprint assistant"
+  },
+  {
+    "id": 92,
+    "slug": "092-gardening-assistant",
+    "name": "Gardening assistant",
+    "category": "09-technology-sustainability",
+    "purpose": "Helps home gardeners plan, plant and maintain gardens. A user enters location, space, sun, soil and goals, receives a seasonal plan, plant suggestions, watering and pest-prevention reminders, and logs progress with photos.",
+    "flow": [
+      "Garden profile",
+      "Climate/soil lookup",
+      "Garden agent",
+      "Plant database + calendar planner",
+      "Reminders",
+      "Journal/photo log"
+    ],
+    "tools": [
+      "Climate/soil lookup",
+      "Garden agent",
+      "Plant database + calendar planner",
+      "Reminders"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/092-gardening-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/092-gardening-assistant.mmd",
+    "documentationPath": "docs/architectures/09-technology-sustainability.md#gardening-assistant",
+    "sampleRequest": "Demonstrate the main workflow for gardening assistant"
+  },
+  {
+    "id": 93,
+    "slug": "093-plant-diagnosis-assistant",
+    "name": "Plant-diagnosis assistant",
+    "category": "09-technology-sustainability",
+    "purpose": "Identifies likely causes of plant problems from photos and descriptions, then suggests confirmation tests and treatments. A user uploads leaf, stem and whole-plant images, answers care questions, and receives ranked possibilities with confidence and next steps.",
+    "flow": [
+      "Photo/care intake",
+      "Image quality check",
+      "Vision + symptom models",
+      "Diagnosis agent",
+      "Differential list",
+      "Treatment guide",
+      "Follow-up tracker"
+    ],
+    "tools": [
+      "Image quality check",
+      "Vision + symptom models",
+      "Diagnosis agent",
+      "Differential list",
+      "Treatment guide"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/093-plant-diagnosis-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/093-plant-diagnosis-assistant.mmd",
+    "documentationPath": "docs/architectures/09-technology-sustainability.md#plant-diagnosis-assistant",
+    "sampleRequest": "Demonstrate the main workflow for plant-diagnosis assistant"
+  },
+  {
+    "id": 94,
+    "slug": "094-photography-coach",
+    "name": "Photography coach",
+    "category": "10-creative-social-public",
+    "purpose": "Helps hobbyist photographers improve through photo critique, shoot planning and practice drills. The user states a goal such as portraits or night skies, uploads images with optional EXIF, receives a structured critique of composition, exposure, focus and editing, gets one short assignment for the next outing, and later sees progress against earlier shots.",
+    "flow": [
+      "Web/mobile app",
+      "upload service",
+      "EXIF + vision analysis",
+      "critique agent",
+      "lesson planner",
+      "progress store"
+    ],
+    "tools": [
+      "upload service",
+      "EXIF + vision analysis",
+      "critique agent",
+      "lesson planner"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/094-photography-coach.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/094-photography-coach.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#photography-coach",
+    "sampleRequest": "Demonstrate the main workflow for photography coach"
+  },
+  {
+    "id": 95,
+    "slug": "095-creative-writing-assistant",
+    "name": "Creative-writing assistant",
+    "category": "10-creative-social-public",
+    "purpose": "Supports fiction and nonfiction writers with brainstorming, outlining, feedback and revision while keeping the author's voice and ownership. A writer opens a project, sets genre, audience and goals, discusses ideas, receives developmental or line-level feedback on pasted chapters, and tracks revision tasks across sessions.",
+    "flow": [
+      "Editor UI",
+      "project service",
+      "context builder story bible",
+      "writing agent",
+      "critique/style tools",
+      "versioned manuscript store"
+    ],
+    "tools": [
+      "project service",
+      "context builder story bible",
+      "writing agent",
+      "critique/style tools"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/095-creative-writing-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/095-creative-writing-assistant.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#creative-writing-assistant",
+    "sampleRequest": "Demonstrate the main workflow for creative-writing assistant"
+  },
+  {
+    "id": 96,
+    "slug": "096-music-discovery-assistant",
+    "name": "Music-discovery assistant",
+    "category": "10-creative-social-public",
+    "purpose": "Helps listeners find new music that matches mood, activity, taste and curiosity, and explains why. The user connects a streaming account or describes preferences, asks for things like \"post-rock for focus, nothing with vocals\", receives a short explained playlist, gives feedback, and saves results back to their service.",
+    "flow": [
+      "Chat/voice UI",
+      "taste-profile service",
+      "candidate retrieval",
+      "ranking and explainer agent",
+      "playlist writer"
+    ],
+    "tools": [
+      "taste-profile service",
+      "candidate retrieval",
+      "ranking and explainer agent"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/096-music-discovery-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/096-music-discovery-assistant.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#music-discovery-assistant",
+    "sampleRequest": "Demonstrate the main workflow for music-discovery assistant"
+  },
+  {
+    "id": 97,
+    "slug": "097-book-recommendation-assistant",
+    "name": "Book-recommendation assistant",
+    "category": "10-creative-social-public",
+    "purpose": "Helps readers choose their next book and manage a reading list. The user imports ratings, describes what they want (\"hopeful sci-fi, short chapters, no cliffhangers\"), receives a handful of explained picks with content notes and availability, and the assistant tracks what they read and reacts to.",
+    "flow": [
+      "Chat UI",
+      "reader-profile store",
+      "hybrid retrieval metadata + reviews",
+      "recommender agent",
+      "availability checker",
+      "reading list"
+    ],
+    "tools": [
+      "reader-profile store",
+      "hybrid retrieval metadata + reviews",
+      "recommender agent",
+      "availability checker"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/097-book-recommendation-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/097-book-recommendation-assistant.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#book-recommendation-assistant",
+    "sampleRequest": "Demonstrate the main workflow for book-recommendation assistant"
+  },
+  {
+    "id": 98,
+    "slug": "098-movie-and-streaming-assistant",
+    "name": "Movie and streaming assistant",
+    "category": "10-creative-social-public",
+    "purpose": "Helps individuals or groups decide what to watch tonight and where to stream it. A user (or household) states mood, time available, ages present and subscriptions owned, gets a ranked shortlist with runtime, ratings, content advisories and where it is available, and can vote or save titles to a watchlist.",
+    "flow": [
+      "Chat UI",
+      "household profile",
+      "catalogue and availability index",
+      "recommender agent",
+      "group-consensus tool",
+      "watchlist/alerts"
+    ],
+    "tools": [
+      "household profile",
+      "catalogue and availability index",
+      "recommender agent",
+      "group-consensus tool"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/098-movie-and-streaming-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/098-movie-and-streaming-assistant.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#movie-and-streaming-assistant",
+    "sampleRequest": "Demonstrate the main workflow for movie and streaming assistant"
+  },
+  {
+    "id": 99,
+    "slug": "099-gaming-assistant",
+    "name": "Gaming assistant",
+    "category": "10-creative-social-public",
+    "purpose": "Helps players pick games, get unstuck, optimise builds and plan play sessions without spoiling the experience. A player names a game, platform and spoiler tolerance, asks for a hint or a build, receives graduated guidance (nudge, hint, full answer), and can track backlog and play time.",
+    "flow": [
+      "Chat/overlay",
+      "game-context resolver",
+      "retrieval over wikis/patch notes",
+      "guide agent",
+      "hint-level controller",
+      "backlog tracker"
+    ],
+    "tools": [
+      "game-context resolver",
+      "retrieval over wikis/patch notes",
+      "guide agent",
+      "hint-level controller"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/099-gaming-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/099-gaming-assistant.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#gaming-assistant",
+    "sampleRequest": "Demonstrate the main workflow for gaming assistant"
+  },
+  {
+    "id": 100,
+    "slug": "100-social-event-assistant",
+    "name": "Social-event assistant",
+    "category": "10-creative-social-public",
+    "purpose": "Helps people organise and attend gatherings such as meetups, birthdays and community events. A host describes the occasion, guest count, budget and constraints; the assistant proposes dates, venues and an agenda, drafts invitations, collects RSVPs and dietary needs, and sends reminders. Attendees can also ask it to find events nearby.",
+    "flow": [
+      "Chat UI",
+      "event planner agent",
+      "scheduling/venue tools",
+      "invitation and RSVP service",
+      "reminders",
+      "post-event feedback"
+    ],
+    "tools": [
+      "event planner agent",
+      "scheduling/venue tools",
+      "invitation and RSVP service",
+      "reminders"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/100-social-event-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/100-social-event-assistant.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#social-event-assistant",
+    "sampleRequest": "Demonstrate the main workflow for social-event assistant"
+  },
+  {
+    "id": 101,
+    "slug": "101-dating-planning-assistant",
+    "name": "Dating-planning assistant",
+    "category": "10-creative-social-public",
+    "purpose": "Helps users plan respectful, enjoyable dates and prepare for meetings, not impersonate them or manipulate partners. A user shares preferences, budget, location, accessibility needs and comfort level, receives date ideas with logistics, message-drafting help in their own voice, and an optional safety plan for first meetings.",
+    "flow": [
+      "Chat UI",
+      "preference profile",
+      "ideas and venue retrieval",
+      "planner agent",
+      "logistics tools",
+      "safety-check module"
+    ],
+    "tools": [
+      "preference profile",
+      "ideas and venue retrieval",
+      "planner agent",
+      "logistics tools"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/101-dating-planning-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/101-dating-planning-assistant.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#dating-planning-assistant",
+    "sampleRequest": "Demonstrate the main workflow for dating-planning assistant"
+  },
+  {
+    "id": 102,
+    "slug": "102-wedding-planning-assistant",
+    "name": "Wedding-planning assistant",
+    "category": "10-creative-social-public",
+    "purpose": "Coordinates the many moving parts of a wedding for couples and planners. The couple enters date range, budget, guest estimate, culture and priorities; the assistant builds a timeline and checklist, shortlists venues and vendors, tracks budget and contracts, manages guest lists and RSVPs, and keeps both partners and helpers aligned.",
+    "flow": [
+      "Web/mobile app",
+      "wedding workspace",
+      "planner agent",
+      "vendor/venue search",
+      "budget and contract tracker",
+      "guest/RSVP service"
+    ],
+    "tools": [
+      "wedding workspace",
+      "planner agent",
+      "vendor/venue search",
+      "budget and contract tracker"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/102-wedding-planning-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/102-wedding-planning-assistant.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#wedding-planning-assistant",
+    "sampleRequest": "Demonstrate the main workflow for wedding-planning assistant"
+  },
+  {
+    "id": 103,
+    "slug": "103-personal-safety-assistant",
+    "name": "Personal safety assistant",
+    "category": "10-creative-social-public",
+    "purpose": "Helps individuals reduce risk in daily life and respond when they feel unsafe, such as when walking home late or meeting someone new. Users set trusted contacts and check-in rules, start a monitored journey, receive route and situational guidance, and can trigger an escalation that alerts contacts and points to emergency services.",
+    "flow": [
+      "Mobile app",
+      "safety-session service",
+      "risk and route tools",
+      "check-in monitor",
+      "escalation engine",
+      "contacts and emergency handoff"
+    ],
+    "tools": [
+      "safety-session service",
+      "risk and route tools",
+      "check-in monitor",
+      "escalation engine"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/103-personal-safety-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/103-personal-safety-assistant.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#personal-safety-assistant",
+    "sampleRequest": "Demonstrate the main workflow for personal safety assistant"
+  },
+  {
+    "id": 104,
+    "slug": "104-emergency-preparedness-assistant",
+    "name": "Emergency-preparedness assistant",
+    "category": "10-creative-social-public",
+    "purpose": "Helps households prepare for disasters such as floods, wildfires, storms, outages and earthquakes. A user enters location, household members, pets, medical needs and mobility constraints; the assistant produces a tailored plan with supply lists, evacuation routes, contact trees and drills, and sends reminders and official alerts. During an event it relays authoritative instructions.",
+    "flow": [
+      "App",
+      "household profile",
+      "hazard-risk service",
+      "plan generator agent",
+      "reminder engine",
+      "official-alert relay"
+    ],
+    "tools": [
+      "household profile",
+      "hazard-risk service",
+      "plan generator agent",
+      "reminder engine"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/104-emergency-preparedness-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/104-emergency-preparedness-assistant.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#emergency-preparedness-assistant",
+    "sampleRequest": "Demonstrate the main workflow for emergency-preparedness assistant"
+  },
+  {
+    "id": 105,
+    "slug": "105-citizen-services-navigator",
+    "name": "Citizen-services navigator",
+    "category": "10-creative-social-public",
+    "purpose": "Helps residents find and complete government services such as renewing a passport, registering a business, claiming benefits or paying a fine. A user describes the need in plain language, the assistant identifies the correct service, jurisdiction, eligibility, documents, fees and deadlines, walks them through steps, and hands off to the official portal or a human office.",
+    "flow": [
+      "Chat/voice",
+      "intent and jurisdiction router",
+      "service-knowledge retrieval",
+      "guidance agent",
+      "checklist/appointment tools",
+      "human handoff"
+    ],
+    "tools": [
+      "intent and jurisdiction router",
+      "service-knowledge retrieval",
+      "guidance agent",
+      "checklist/appointment tools"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/105-citizen-services-navigator.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/105-citizen-services-navigator.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#citizen-services-navigator",
+    "sampleRequest": "Demonstrate the main workflow for citizen-services navigator"
+  },
+  {
+    "id": 106,
+    "slug": "106-immigration-document-organizer",
+    "name": "Immigration-document organizer",
+    "category": "10-creative-social-public",
+    "purpose": "Helps applicants organise paperwork for visa, residence or citizenship processes, not provide legal advice or submit filings on their behalf. The user picks a route and uploads documents; the assistant classifies them, extracts dates, tracks expiry, builds an official-requirements checklist and prepares a reviewable package.",
+    "flow": [
+      "Secure upload vault",
+      "OCR/classification",
+      "field extraction",
+      "requirements checklist engine",
+      "consistency checker",
+      "export for applicant/lawyer"
+    ],
+    "tools": [
+      "OCR/classification",
+      "field extraction",
+      "requirements checklist engine",
+      "consistency checker"
+    ],
+    "requiresApproval": false,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/106-immigration-document-organizer.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/106-immigration-document-organizer.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#immigration-document-organizer",
+    "sampleRequest": "Demonstrate the main workflow for immigration-document organizer"
+  },
+  {
+    "id": 107,
+    "slug": "107-consumer-complaint-assistant",
+    "name": "Consumer complaint assistant",
+    "category": "10-creative-social-public",
+    "purpose": "Helps consumers resolve problems with purchases, services, subscriptions or fees. The user describes the issue and uploads receipts; the assistant identifies rights, builds an evidence timeline, drafts a complaint, picks the channel (merchant, chargeback, regulator, ombudsman) and tracks deadlines.",
+    "flow": [
+      "Chat UI",
+      "case builder",
+      "evidence extractor",
+      "rights retrieval statutes/regulator guidance",
+      "letter drafter",
+      "channel router/tracker"
+    ],
+    "tools": [
+      "case builder",
+      "evidence extractor",
+      "rights retrieval statutes/regulator guidance",
+      "letter drafter"
+    ],
+    "requiresApproval": true,
+    "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/107-consumer-complaint-assistant.svg",
+    "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/107-consumer-complaint-assistant.mmd",
+    "documentationPath": "docs/architectures/10-creative-social-public.md#consumer-complaint-assistant",
+    "sampleRequest": "Demonstrate the main workflow for consumer complaint assistant"
+  }
+]

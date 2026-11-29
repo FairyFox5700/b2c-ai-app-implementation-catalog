@@ -1,0 +1,26 @@
+{
+  "id": 59,
+  "slug": "059-healthcare-navigation-assistant",
+  "name": "Healthcare navigation assistant",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed assistant that helps users understand care options, insurance terms, referrals, and next administrative steps. Journey: consent, describe need, identify care setting, prepare questions and documents, follow up. It does not diagnose or provide treatment advice and does not replace clinicians or insurers.",
+  "flow": [
+    "Chat/voice",
+    "Navigation agent",
+    "Triage-safe router",
+    "Provider directory + Insurance rules",
+    "Document checklist",
+    "Handoff"
+  ],
+  "tools": [
+    "Navigation agent",
+    "Triage-safe router",
+    "Provider directory + Insurance rules",
+    "Document checklist"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/059-healthcare-navigation-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/059-healthcare-navigation-assistant.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#healthcare-navigation-assistant",
+  "sampleRequest": "Demonstrate the main workflow for healthcare navigation assistant"
+}

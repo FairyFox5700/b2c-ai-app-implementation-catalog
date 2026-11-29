@@ -15,6 +15,8 @@ The repository now includes implementation-oriented architecture guides for ever
 
 **[Browse all 107 architecture overviews](docs/architectures/README.md)**
 
+**[Run all 107 config-driven application prototypes](apps/README.md)**
+
 **[Run the reusable C# agent-workflow sample](samples/agent-workflow-csharp/README.md)**
 
 ## Important notes

@@ -1,0 +1,26 @@
+{
+  "id": 87,
+  "slug": "087-troubleshooting-assistant",
+  "name": "Troubleshooting assistant",
+  "category": "09-technology-sustainability",
+  "purpose": "Diagnoses faults in appliances, software and connected devices by asking targeted questions and proposing safe tests. A user reports symptoms, answers prompts, applies low-risk fixes and is told when to stop and contact a professional.",
+  "flow": [
+    "Symptom intake",
+    "Triage agent",
+    "Fault-tree/KB retrieval",
+    "Test planner",
+    "Risk gate",
+    "Fix guidance or professional referral"
+  ],
+  "tools": [
+    "Triage agent",
+    "Fault-tree/KB retrieval",
+    "Test planner",
+    "Risk gate"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/087-troubleshooting-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/087-troubleshooting-assistant.mmd",
+  "documentationPath": "docs/architectures/09-technology-sustainability.md#troubleshooting-assistant",
+  "sampleRequest": "Demonstrate the main workflow for troubleshooting assistant"
+}

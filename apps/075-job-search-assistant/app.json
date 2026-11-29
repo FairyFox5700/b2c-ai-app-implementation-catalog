@@ -1,0 +1,26 @@
+{
+  "id": 75,
+  "slug": "075-job-search-assistant",
+  "name": "Job-search assistant",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed assistant that organizes and accelerates a job search. Journey: set preferences and constraints, receive ranked postings from permitted sources, review fit explanations, track applications in a pipeline, draft follow-ups, and get weekly summaries with next actions.",
+  "flow": [
+    "Preferences UI",
+    "scheduler",
+    "source connectors",
+    "dedupe and ranking agent",
+    "application tracker",
+    "notifier and draft generator"
+  ],
+  "tools": [
+    "scheduler",
+    "source connectors",
+    "dedupe and ranking agent",
+    "application tracker"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/075-job-search-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/075-job-search-assistant.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#job-search-assistant",
+  "sampleRequest": "Demonstrate the main workflow for job-search assistant"
+}

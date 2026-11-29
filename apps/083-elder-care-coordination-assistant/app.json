@@ -1,0 +1,26 @@
+{
+  "id": 83,
+  "slug": "083-elder-care-coordination-assistant",
+  "name": "Elder-care coordination assistant",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed assistant that helps family and professional caregivers coordinate care for an older adult. Journey: the elder or authorized representative sets up a care circle, records medications, appointments and tasks, caregivers share updates, and the assistant sends reminders and summarizes changes.",
+  "flow": [
+    "Care-circle app",
+    "consent and role service",
+    "task and medication store",
+    "coordination agent",
+    "reminders and summaries",
+    "escalation contacts"
+  ],
+  "tools": [
+    "consent and role service",
+    "task and medication store",
+    "coordination agent",
+    "reminders and summaries"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/083-elder-care-coordination-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/083-elder-care-coordination-assistant.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#elder-care-coordination-assistant",
+  "sampleRequest": "Demonstrate the main workflow for elder-care coordination assistant"
+}

@@ -1,0 +1,26 @@
+{
+  "id": 24,
+  "slug": "024-travel-planning-assistant",
+  "name": "Travel-planning assistant",
+  "category": "03-travel-events",
+  "purpose": "Turns vague travel ideas into a workable trip plan covering destination, dates, budget, and logistics. The user describes goals, compares shortlisted options, refines through conversation, and exports a plan ready for booking.",
+  "flow": [
+    "Chat UI",
+    "Trip planner agent",
+    "Destination/price/weather tools",
+    "Constraint scorer",
+    "Plan builder",
+    "Shareable trip workspace"
+  ],
+  "tools": [
+    "Trip planner agent",
+    "Destination/price/weather tools",
+    "Constraint scorer",
+    "Plan builder"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/03-travel-events/024-travel-planning-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/024-travel-planning-assistant.mmd",
+  "documentationPath": "docs/architectures/03-travel-events.md#travel-planning-assistant",
+  "sampleRequest": "Demonstrate the main workflow for travel-planning assistant"
+}

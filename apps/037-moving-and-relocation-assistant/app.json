@@ -1,0 +1,26 @@
+{
+  "id": 37,
+  "slug": "037-moving-and-relocation-assistant",
+  "name": "Moving and relocation assistant",
+  "category": "04-home-property",
+  "purpose": "Organizes a move from decision to settling in. The user enters origin, destination, and date; the assistant builds a timeline, compares movers, tracks tasks, handles address changes, and supplies a destination setup checklist.",
+  "flow": [
+    "Move brief",
+    "Planner agent",
+    "Mover quotes/inventory tools",
+    "Task timeline",
+    "Address-change workflows",
+    "Destination setup guide"
+  ],
+  "tools": [
+    "Planner agent",
+    "Mover quotes/inventory tools",
+    "Task timeline",
+    "Address-change workflows"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/04-home-property/037-moving-and-relocation-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/037-moving-and-relocation-assistant.mmd",
+  "documentationPath": "docs/architectures/04-home-property.md#moving-and-relocation-assistant",
+  "sampleRequest": "Demonstrate the main workflow for moving and relocation assistant"
+}

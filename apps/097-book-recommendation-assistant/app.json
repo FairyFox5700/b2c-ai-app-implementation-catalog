@@ -1,0 +1,26 @@
+{
+  "id": 97,
+  "slug": "097-book-recommendation-assistant",
+  "name": "Book-recommendation assistant",
+  "category": "10-creative-social-public",
+  "purpose": "Helps readers choose their next book and manage a reading list. The user imports ratings, describes what they want (\"hopeful sci-fi, short chapters, no cliffhangers\"), receives a handful of explained picks with content notes and availability, and the assistant tracks what they read and reacts to.",
+  "flow": [
+    "Chat UI",
+    "reader-profile store",
+    "hybrid retrieval metadata + reviews",
+    "recommender agent",
+    "availability checker",
+    "reading list"
+  ],
+  "tools": [
+    "reader-profile store",
+    "hybrid retrieval metadata + reviews",
+    "recommender agent",
+    "availability checker"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/097-book-recommendation-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/097-book-recommendation-assistant.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#book-recommendation-assistant",
+  "sampleRequest": "Demonstrate the main workflow for book-recommendation assistant"
+}

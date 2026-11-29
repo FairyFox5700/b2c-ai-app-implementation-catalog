@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 from dataclasses import dataclass
@@ -12,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "README.md"
 ARCHITECTURES = ROOT / "docs" / "architectures"
+RUNNABLE_CATALOG = ROOT / "apps" / "catalog.json"
 APP_HEADING = re.compile(r"^##\s+(\d+)\.\s+(.+?)\s*$", re.MULTILINE)
 REFERENCE_HEADING = re.compile(r"^(?:\*\*Reference architecture|### Reference architecture)", re.MULTILINE)
 LINK = re.compile(r"^\[([^\]]+)\]\((.+)\)$")
@@ -37,6 +39,7 @@ class CatalogEntry:
     azure_url: str
     alternative_label: str
     alternative_url: str
+    app_slug: str
 
 
 def anchor(value: str) -> str:
@@ -54,6 +57,10 @@ def parse_link(cell: str, context: str) -> tuple[str, str]:
 
 def parse_catalog() -> dict[int, CatalogEntry]:
     entries: dict[int, CatalogEntry] = {}
+    runnable_profiles = {
+        int(profile["id"]): profile["slug"]
+        for profile in json.loads(RUNNABLE_CATALOG.read_text(encoding="utf-8"))
+    }
     category = ""
     for raw_line in CATALOG.read_text(encoding="utf-8").splitlines():
         if raw_line.startswith("## "):
@@ -84,6 +91,7 @@ def parse_catalog() -> dict[int, CatalogEntry]:
             azure_url=azure_url,
             alternative_label=alternative_label,
             alternative_url=alternative_url,
+            app_slug=runnable_profiles[app_id],
         )
 
     expected = set(range(1, 108))
@@ -103,6 +111,8 @@ def implementation_block(entry: CatalogEntry) -> str:
         f"[{entry.azure_label}]({entry.azure_url}) — {explanation}.\n"
         f"- **LangChain / Vercel alternative:** "
         f"[{entry.alternative_label}]({entry.alternative_url}).\n"
+        f"- **Runnable local prototype:** "
+        f"[{entry.app_slug}](../../apps/{entry.app_slug}/README.md).\n"
         f"- **Catalog mapping:** "
         f"[App #{entry.app_id} in {entry.category}](../../README.md#{entry.category_anchor}).\n"
         "<!-- implementation-links:auto:end -->\n\n"

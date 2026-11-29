@@ -1,0 +1,26 @@
+{
+  "id": 104,
+  "slug": "104-emergency-preparedness-assistant",
+  "name": "Emergency-preparedness assistant",
+  "category": "10-creative-social-public",
+  "purpose": "Helps households prepare for disasters such as floods, wildfires, storms, outages and earthquakes. A user enters location, household members, pets, medical needs and mobility constraints; the assistant produces a tailored plan with supply lists, evacuation routes, contact trees and drills, and sends reminders and official alerts. During an event it relays authoritative instructions.",
+  "flow": [
+    "App",
+    "household profile",
+    "hazard-risk service",
+    "plan generator agent",
+    "reminder engine",
+    "official-alert relay"
+  ],
+  "tools": [
+    "household profile",
+    "hazard-risk service",
+    "plan generator agent",
+    "reminder engine"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/104-emergency-preparedness-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/104-emergency-preparedness-assistant.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#emergency-preparedness-assistant",
+  "sampleRequest": "Demonstrate the main workflow for emergency-preparedness assistant"
+}

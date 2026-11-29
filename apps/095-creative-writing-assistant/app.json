@@ -1,0 +1,26 @@
+{
+  "id": 95,
+  "slug": "095-creative-writing-assistant",
+  "name": "Creative-writing assistant",
+  "category": "10-creative-social-public",
+  "purpose": "Supports fiction and nonfiction writers with brainstorming, outlining, feedback and revision while keeping the author's voice and ownership. A writer opens a project, sets genre, audience and goals, discusses ideas, receives developmental or line-level feedback on pasted chapters, and tracks revision tasks across sessions.",
+  "flow": [
+    "Editor UI",
+    "project service",
+    "context builder story bible",
+    "writing agent",
+    "critique/style tools",
+    "versioned manuscript store"
+  ],
+  "tools": [
+    "project service",
+    "context builder story bible",
+    "writing agent",
+    "critique/style tools"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/095-creative-writing-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/095-creative-writing-assistant.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#creative-writing-assistant",
+  "sampleRequest": "Demonstrate the main workflow for creative-writing assistant"
+}

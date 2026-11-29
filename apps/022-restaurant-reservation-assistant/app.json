@@ -1,0 +1,26 @@
+{
+  "id": 22,
+  "slug": "022-restaurant-reservation-assistant",
+  "name": "Restaurant reservation assistant",
+  "category": "02-food-dining",
+  "purpose": "Books, modifies, and cancels restaurant tables on the user's behalf. The user gives party size, time window, and preferences; the assistant checks availability, proposes options, confirms details, books, and adds the reservation to the calendar.",
+  "flow": [
+    "Chat UI",
+    "Reservation agent",
+    "Availability connectors",
+    "Booking executor",
+    "Confirmation store",
+    "Calendar/reminders"
+  ],
+  "tools": [
+    "Reservation agent",
+    "Availability connectors",
+    "Booking executor",
+    "Confirmation store"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/02-food-dining/022-restaurant-reservation-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/022-restaurant-reservation-assistant.mmd",
+  "documentationPath": "docs/architectures/02-food-dining.md#restaurant-reservation-assistant",
+  "sampleRequest": "Demonstrate the main workflow for restaurant reservation assistant"
+}

@@ -1,0 +1,28 @@
+{
+  "id": 58,
+  "slug": "058-medication-reminder",
+  "name": "Medication reminder",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed reminder service that helps users and caregivers remember prescribed medicines. Journey: consent, enter or scan regimen, confirm schedule, receive reminders, log doses, share summaries. It does not diagnose, prescribe, or change doses, and does not replace physicians or pharmacists.",
+  "flow": [
+    "App/SMS",
+    "Reminder API",
+    "Regimen store",
+    "Scheduler",
+    "Notification service",
+    "Adherence log",
+    "Caregiver alerts"
+  ],
+  "tools": [
+    "Reminder API",
+    "Regimen store",
+    "Scheduler",
+    "Notification service",
+    "Adherence log"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/058-medication-reminder.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/058-medication-reminder.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#medication-reminder",
+  "sampleRequest": "Demonstrate the main workflow for medication reminder"
+}

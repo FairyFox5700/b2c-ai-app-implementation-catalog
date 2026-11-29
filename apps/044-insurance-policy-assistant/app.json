@@ -1,0 +1,26 @@
+{
+  "id": 44,
+  "slug": "044-insurance-policy-assistant",
+  "name": "Insurance-policy assistant",
+  "category": "05-finance-legal-automotive",
+  "purpose": "A proposed assistant that explains an existing insurance policy and helps users compare coverage with their needs. The user uploads a policy or schedule, asks what is covered, excluded, or required, sees citations to the exact clauses, and receives a list of questions to put to the insurer or broker.",
+  "flow": [
+    "Policy PDF",
+    "OCR/parse",
+    "clause index",
+    "RAG agent with citations",
+    "answer + gap checklist",
+    "human-handoff"
+  ],
+  "tools": [
+    "OCR/parse",
+    "clause index",
+    "RAG agent with citations",
+    "answer + gap checklist"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/044-insurance-policy-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/044-insurance-policy-assistant.mmd",
+  "documentationPath": "docs/architectures/05-finance-legal-automotive.md#insurance-policy-assistant",
+  "sampleRequest": "Demonstrate the main workflow for insurance-policy assistant"
+}

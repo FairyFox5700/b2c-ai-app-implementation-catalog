@@ -1,0 +1,26 @@
+{
+  "id": 61,
+  "slug": "061-symptom-intake-assistant",
+  "name": "Symptom-intake assistant",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed intake assistant that collects structured symptom history before a clinician visit. Journey: consent, red-flag screening, guided questions, review and edit summary, submit to clinic. It does not diagnose, recommend treatments, or replace professional triage or clinical judgment.",
+  "flow": [
+    "Patient UI",
+    "Red-flag screener",
+    "Intake agent",
+    "Structured summary",
+    "Clinician review queue",
+    "EHR/FHIR"
+  ],
+  "tools": [
+    "Red-flag screener",
+    "Intake agent",
+    "Structured summary",
+    "Clinician review queue"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/061-symptom-intake-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/061-symptom-intake-assistant.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#symptom-intake-assistant",
+  "sampleRequest": "Demonstrate the main workflow for symptom-intake assistant"
+}

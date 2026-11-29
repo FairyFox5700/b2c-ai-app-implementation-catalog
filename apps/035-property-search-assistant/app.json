@@ -1,0 +1,28 @@
+{
+  "id": 35,
+  "slug": "035-property-search-assistant",
+  "name": "Property-search assistant",
+  "category": "04-home-property",
+  "purpose": "Helps buyers find homes matching budget, location, and lifestyle. The user describes needs, reviews ranked listings with neighborhood insights, saves favorites, gets alerts on new matches, and arranges viewings.",
+  "flow": [
+    "Chat UI",
+    "Requirement parser",
+    "Listing search MLS/portal",
+    "Neighborhood enrichment",
+    "Ranker",
+    "Alerts",
+    "Viewing scheduler"
+  ],
+  "tools": [
+    "Requirement parser",
+    "Listing search MLS/portal",
+    "Neighborhood enrichment",
+    "Ranker",
+    "Alerts"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/04-home-property/035-property-search-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/035-property-search-assistant.mmd",
+  "documentationPath": "docs/architectures/04-home-property.md#property-search-assistant",
+  "sampleRequest": "Demonstrate the main workflow for property-search assistant"
+}

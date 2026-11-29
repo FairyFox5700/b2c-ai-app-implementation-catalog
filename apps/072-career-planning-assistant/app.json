@@ -1,0 +1,25 @@
+{
+  "id": 72,
+  "slug": "072-career-planning-assistant",
+  "name": "Career-planning assistant",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed assistant that helps professionals explore roles, identify skill gaps and build a 6\u201324 month career plan. Journey: onboarding questionnaire and optional r\u00e9sum\u00e9 import, goal exploration, role and skill-gap map, milestone plan, then monthly check-ins that revise the plan.",
+  "flow": [
+    "Web/mobile chat",
+    "API gateway",
+    "planner agent",
+    "skills-taxonomy + labor-market tools",
+    "profile store",
+    "plan and reminder service"
+  ],
+  "tools": [
+    "planner agent",
+    "skills-taxonomy + labor-market tools",
+    "profile store"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/072-career-planning-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/072-career-planning-assistant.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#career-planning-assistant",
+  "sampleRequest": "Demonstrate the main workflow for career-planning assistant"
+}

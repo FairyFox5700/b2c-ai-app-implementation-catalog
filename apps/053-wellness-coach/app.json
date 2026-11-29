@@ -1,0 +1,26 @@
+{
+  "id": 53,
+  "slug": "053-wellness-coach",
+  "name": "Wellness coach",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed whole-person coach helping users set small goals across movement, nutrition awareness, stress, and social connection. Journey: consent, values and goal discussion, weekly focus, check-ins, reflection. It does not diagnose or treat conditions and does not replace clinicians, therapists, or dietitians.",
+  "flow": [
+    "Chat UI",
+    "Coach orchestrator",
+    "Goal/Check-in services",
+    "Guardrail classifier",
+    "Memory store",
+    "Integrations"
+  ],
+  "tools": [
+    "Coach orchestrator",
+    "Goal/Check-in services",
+    "Guardrail classifier",
+    "Memory store"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/053-wellness-coach.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/053-wellness-coach.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#wellness-coach",
+  "sampleRequest": "Demonstrate the main workflow for wellness coach"
+}

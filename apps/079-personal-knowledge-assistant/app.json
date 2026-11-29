@@ -1,0 +1,26 @@
+{
+  "id": 79,
+  "slug": "079-personal-knowledge-assistant",
+  "name": "Personal knowledge assistant",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed assistant that lets users capture notes, documents and web clips and query them in natural language with source citations. Journey: connect sources, ingest and index, ask questions, receive cited answers, and review automatically suggested links and summaries.",
+  "flow": [
+    "Source connectors",
+    "ingestion pipeline",
+    "chunker and embeddings",
+    "vector and keyword index + knowledge graph",
+    "retrieval agent",
+    "cited answer UI"
+  ],
+  "tools": [
+    "ingestion pipeline",
+    "chunker and embeddings",
+    "vector and keyword index + knowledge graph",
+    "retrieval agent"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/079-personal-knowledge-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/079-personal-knowledge-assistant.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#personal-knowledge-assistant",
+  "sampleRequest": "Demonstrate the main workflow for personal knowledge assistant"
+}

@@ -1,0 +1,26 @@
+{
+  "id": 86,
+  "slug": "086-device-setup-assistant",
+  "name": "Device-setup assistant",
+  "category": "09-technology-sustainability",
+  "purpose": "Guides users through setting up phones, routers, smart-home devices and peripherals. The user scans a model or QR code, receives a personalized checklist, completes steps with confirmations and finishes with a verification test.",
+  "flow": [
+    "Model scan",
+    "Device catalog",
+    "Setup agent",
+    "Step-by-step guide + environment check",
+    "Verification tests",
+    "Completion record"
+  ],
+  "tools": [
+    "Device catalog",
+    "Setup agent",
+    "Step-by-step guide + environment check",
+    "Verification tests"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/086-device-setup-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/086-device-setup-assistant.mmd",
+  "documentationPath": "docs/architectures/09-technology-sustainability.md#device-setup-assistant",
+  "sampleRequest": "Demonstrate the main workflow for device-setup assistant"
+}

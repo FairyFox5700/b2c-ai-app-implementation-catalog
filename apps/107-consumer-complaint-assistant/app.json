@@ -1,0 +1,26 @@
+{
+  "id": 107,
+  "slug": "107-consumer-complaint-assistant",
+  "name": "Consumer complaint assistant",
+  "category": "10-creative-social-public",
+  "purpose": "Helps consumers resolve problems with purchases, services, subscriptions or fees. The user describes the issue and uploads receipts; the assistant identifies rights, builds an evidence timeline, drafts a complaint, picks the channel (merchant, chargeback, regulator, ombudsman) and tracks deadlines.",
+  "flow": [
+    "Chat UI",
+    "case builder",
+    "evidence extractor",
+    "rights retrieval statutes/regulator guidance",
+    "letter drafter",
+    "channel router/tracker"
+  ],
+  "tools": [
+    "case builder",
+    "evidence extractor",
+    "rights retrieval statutes/regulator guidance",
+    "letter drafter"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/107-consumer-complaint-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/107-consumer-complaint-assistant.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#consumer-complaint-assistant",
+  "sampleRequest": "Demonstrate the main workflow for consumer complaint assistant"
+}

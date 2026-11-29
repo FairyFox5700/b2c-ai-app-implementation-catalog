@@ -1,0 +1,24 @@
+{
+  "id": 96,
+  "slug": "096-music-discovery-assistant",
+  "name": "Music-discovery assistant",
+  "category": "10-creative-social-public",
+  "purpose": "Helps listeners find new music that matches mood, activity, taste and curiosity, and explains why. The user connects a streaming account or describes preferences, asks for things like \"post-rock for focus, nothing with vocals\", receives a short explained playlist, gives feedback, and saves results back to their service.",
+  "flow": [
+    "Chat/voice UI",
+    "taste-profile service",
+    "candidate retrieval",
+    "ranking and explainer agent",
+    "playlist writer"
+  ],
+  "tools": [
+    "taste-profile service",
+    "candidate retrieval",
+    "ranking and explainer agent"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/096-music-discovery-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/096-music-discovery-assistant.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#music-discovery-assistant",
+  "sampleRequest": "Demonstrate the main workflow for music-discovery assistant"
+}

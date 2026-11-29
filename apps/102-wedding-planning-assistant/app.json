@@ -1,0 +1,26 @@
+{
+  "id": 102,
+  "slug": "102-wedding-planning-assistant",
+  "name": "Wedding-planning assistant",
+  "category": "10-creative-social-public",
+  "purpose": "Coordinates the many moving parts of a wedding for couples and planners. The couple enters date range, budget, guest estimate, culture and priorities; the assistant builds a timeline and checklist, shortlists venues and vendors, tracks budget and contracts, manages guest lists and RSVPs, and keeps both partners and helpers aligned.",
+  "flow": [
+    "Web/mobile app",
+    "wedding workspace",
+    "planner agent",
+    "vendor/venue search",
+    "budget and contract tracker",
+    "guest/RSVP service"
+  ],
+  "tools": [
+    "wedding workspace",
+    "planner agent",
+    "vendor/venue search",
+    "budget and contract tracker"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/102-wedding-planning-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/102-wedding-planning-assistant.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#wedding-planning-assistant",
+  "sampleRequest": "Demonstrate the main workflow for wedding-planning assistant"
+}

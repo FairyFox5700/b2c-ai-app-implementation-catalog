@@ -1,0 +1,26 @@
+{
+  "id": 32,
+  "slug": "032-ticket-discovery-assistant",
+  "name": "Ticket-discovery assistant",
+  "category": "03-travel-events",
+  "purpose": "Helps users find tickets to concerts, sports, and shows at fair prices. The user names artists or interests, sees upcoming events and seat or price options, sets alerts, and buys through trusted sellers.",
+  "flow": [
+    "Chat UI",
+    "Event search",
+    "Ticket marketplace APIs",
+    "Price/seat ranker",
+    "Alert service",
+    "Verified seller handoff"
+  ],
+  "tools": [
+    "Event search",
+    "Ticket marketplace APIs",
+    "Price/seat ranker",
+    "Alert service"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/03-travel-events/032-ticket-discovery-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/032-ticket-discovery-assistant.mmd",
+  "documentationPath": "docs/architectures/03-travel-events.md#ticket-discovery-assistant",
+  "sampleRequest": "Demonstrate the main workflow for ticket-discovery assistant"
+}

@@ -1,0 +1,28 @@
+{
+  "id": 31,
+  "slug": "031-event-planning-assistant",
+  "name": "Event-planning assistant",
+  "category": "03-travel-events",
+  "purpose": "Guides organizers through planning parties, meetings, and gatherings. The user states event type, size, budget, and date; the assistant builds a plan, shortlists venues and vendors, tracks tasks and RSVPs, and manages the timeline.",
+  "flow": [
+    "Brief",
+    "Planner agent",
+    "Venue/vendor search",
+    "Budget/task engine",
+    "Guest/RSVP service",
+    "Timeline dashboard",
+    "Vendor messaging"
+  ],
+  "tools": [
+    "Planner agent",
+    "Venue/vendor search",
+    "Budget/task engine",
+    "Guest/RSVP service",
+    "Timeline dashboard"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/03-travel-events/031-event-planning-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/031-event-planning-assistant.mmd",
+  "documentationPath": "docs/architectures/03-travel-events.md#event-planning-assistant",
+  "sampleRequest": "Demonstrate the main workflow for event-planning assistant"
+}

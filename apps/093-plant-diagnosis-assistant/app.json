@@ -1,0 +1,28 @@
+{
+  "id": 93,
+  "slug": "093-plant-diagnosis-assistant",
+  "name": "Plant-diagnosis assistant",
+  "category": "09-technology-sustainability",
+  "purpose": "Identifies likely causes of plant problems from photos and descriptions, then suggests confirmation tests and treatments. A user uploads leaf, stem and whole-plant images, answers care questions, and receives ranked possibilities with confidence and next steps.",
+  "flow": [
+    "Photo/care intake",
+    "Image quality check",
+    "Vision + symptom models",
+    "Diagnosis agent",
+    "Differential list",
+    "Treatment guide",
+    "Follow-up tracker"
+  ],
+  "tools": [
+    "Image quality check",
+    "Vision + symptom models",
+    "Diagnosis agent",
+    "Differential list",
+    "Treatment guide"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/093-plant-diagnosis-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/093-plant-diagnosis-assistant.mmd",
+  "documentationPath": "docs/architectures/09-technology-sustainability.md#plant-diagnosis-assistant",
+  "sampleRequest": "Demonstrate the main workflow for plant-diagnosis assistant"
+}

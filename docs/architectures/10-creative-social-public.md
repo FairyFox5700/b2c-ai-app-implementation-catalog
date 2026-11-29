@@ -58,6 +58,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [C# vision chat application](https://github.com/Azure-Samples/ai-chat-vision-quickstart-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK image generator](https://github.com/vercel-labs/ai-sdk-image-generator).
+- **Runnable local prototype:** [094-photography-coach](../../apps/094-photography-coach/README.md).
 - **Catalog mapping:** [App #94 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -104,6 +105,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK image generator](https://github.com/vercel-labs/ai-sdk-image-generator).
+- **Runnable local prototype:** [095-creative-writing-assistant](../../apps/095-creative-writing-assistant/README.md).
 - **Catalog mapping:** [App #95 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -150,6 +152,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [096-music-discovery-assistant](../../apps/096-music-discovery-assistant/README.md).
 - **Catalog mapping:** [App #96 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -196,6 +199,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [097-book-recommendation-assistant](../../apps/097-book-recommendation-assistant/README.md).
 - **Catalog mapping:** [App #97 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -242,6 +246,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [098-movie-and-streaming-assistant](../../apps/098-movie-and-streaming-assistant/README.md).
 - **Catalog mapping:** [App #98 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -288,6 +293,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [099-gaming-assistant](../../apps/099-gaming-assistant/README.md).
 - **Catalog mapping:** [App #99 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -334,6 +340,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [Multi-Agent Orchestration Workshop](https://github.com/Azure-Samples/multi-agent-orchestration-workshop) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [LangChain deployment cookbook](https://github.com/langchain-ai/deployment-cookbook).
+- **Runnable local prototype:** [100-social-event-assistant](../../apps/100-social-event-assistant/README.md).
 - **Catalog mapping:** [App #100 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -380,6 +387,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [Multi-Agent Orchestration Workshop](https://github.com/Azure-Samples/multi-agent-orchestration-workshop) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [LangChain deployment cookbook](https://github.com/langchain-ai/deployment-cookbook).
+- **Runnable local prototype:** [101-dating-planning-assistant](../../apps/101-dating-planning-assistant/README.md).
 - **Catalog mapping:** [App #101 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -426,6 +434,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [Multi-Agent Orchestration Workshop](https://github.com/Azure-Samples/multi-agent-orchestration-workshop) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [LangChain deployment cookbook](https://github.com/langchain-ai/deployment-cookbook).
+- **Runnable local prototype:** [102-wedding-planning-assistant](../../apps/102-wedding-planning-assistant/README.md).
 - **Catalog mapping:** [App #102 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -472,6 +481,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [Azure Search + OpenAI C# RAG app](https://github.com/Azure-Samples/azure-search-openai-demo-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel real-time voice fact checker](https://github.com/vercel-labs/ai-facts).
+- **Runnable local prototype:** [103-personal-safety-assistant](../../apps/103-personal-safety-assistant/README.md).
 - **Catalog mapping:** [App #103 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -518,6 +528,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [Azure Search + OpenAI C# RAG app](https://github.com/Azure-Samples/azure-search-openai-demo-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel real-time voice fact checker](https://github.com/vercel-labs/ai-facts).
+- **Runnable local prototype:** [104-emergency-preparedness-assistant](../../apps/104-emergency-preparedness-assistant/README.md).
 - **Catalog mapping:** [App #104 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -564,6 +575,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [Azure Search + OpenAI C# RAG app](https://github.com/Azure-Samples/azure-search-openai-demo-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [105-citizen-services-navigator](../../apps/105-citizen-services-navigator/README.md).
 - **Catalog mapping:** [App #105 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -610,6 +622,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Base match):** [Azure Search + OpenAI C# RAG app](https://github.com/Azure-Samples/azure-search-openai-demo-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [106-immigration-document-organizer](../../apps/106-immigration-document-organizer/README.md).
 - **Catalog mapping:** [App #106 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 
@@ -656,6 +669,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/10-creative-social-public/so
 
 - **Azure / Microsoft (Adjacent match):** [eShopSupport](https://github.com/dotnet/eShopSupport) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph customer-support workflow](https://github.com/langchain-ai/langgraph/tree/main/examples/customer-support).
+- **Runnable local prototype:** [107-consumer-complaint-assistant](../../apps/107-consumer-complaint-assistant/README.md).
 - **Catalog mapping:** [App #107 in Creative, social, safety and public services](../../README.md#creative-social-safety-and-public-services).
 <!-- implementation-links:auto:end -->
 

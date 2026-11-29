@@ -1,0 +1,26 @@
+{
+  "id": 47,
+  "slug": "047-tax-document-organizer",
+  "name": "Tax-document organizer",
+  "category": "05-finance-legal-automotive",
+  "purpose": "A proposed assistant that collects, classifies and checks tax paperwork for a tax year. The user uploads receipts, payslips, bank and broker statements, receives an organized folder with a checklist of expected documents, missing-item alerts, and an export package for themselves or their accountant.",
+  "flow": [
+    "Upload/email inbox",
+    "OCR",
+    "document classifier",
+    "field extractor",
+    "checklist engine",
+    "reviewed export pack"
+  ],
+  "tools": [
+    "OCR",
+    "document classifier",
+    "field extractor",
+    "checklist engine"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/047-tax-document-organizer.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/047-tax-document-organizer.mmd",
+  "documentationPath": "docs/architectures/05-finance-legal-automotive.md#tax-document-organizer",
+  "sampleRequest": "Demonstrate the main workflow for tax-document organizer"
+}

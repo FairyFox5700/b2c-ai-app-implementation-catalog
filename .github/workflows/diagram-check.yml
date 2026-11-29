@@ -7,6 +7,10 @@ on:
       - "README.md"
       - "docs/architectures/**"
       - "docs/diagrams/mermaid/**"
+      - "apps/**"
+      - "src/**"
+      - "tests/**"
+      - "scripts/generate_runnable_apps.py"
       - "scripts/render_mermaid_diagrams.py"
       - "scripts/sync_architecture_links.py"
       - "scripts/puppeteer-config.json"
@@ -19,6 +23,10 @@ on:
       - "README.md"
       - "docs/architectures/**"
       - "docs/diagrams/mermaid/**"
+      - "apps/**"
+      - "src/**"
+      - "tests/**"
+      - "scripts/generate_runnable_apps.py"
       - "scripts/render_mermaid_diagrams.py"
       - "scripts/sync_architecture_links.py"
       - "scripts/puppeteer-config.json"
@@ -41,9 +49,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: "10.0.x"
       - name: Install pinned Mermaid CLI
         run: npm ci
       - name: Verify app implementation links
         run: python scripts/sync_architecture_links.py --check
+      - name: Verify generated runnable applications are current
+        run: python scripts/generate_runnable_apps.py && git diff --exit-code
+      - name: Test all 107 application workflows
+        run: dotnet run --configuration Release --project tests/B2CAppKit.Tests/B2CAppKit.Tests.csproj
+      - name: Smoke-test the local web host
+        run: python tests/smoke_host.py
       - name: Render and verify all architecture diagrams
         run: python scripts/render_mermaid_diagrams.py --check

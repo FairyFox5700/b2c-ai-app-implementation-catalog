@@ -1,0 +1,28 @@
+{
+  "id": 29,
+  "slug": "029-travel-disruption-assistant",
+  "name": "Travel-disruption assistant",
+  "category": "03-travel-events",
+  "purpose": "Monitors trips for delays, cancellations, and other disruptions and helps recover quickly. The user's itinerary is tracked; on a disruption, the assistant explains impact, proposes rebooking options, and assists with claims.",
+  "flow": [
+    "Itinerary store",
+    "Flight/status monitors",
+    "Disruption detector",
+    "Recovery agent",
+    "Rebooking options",
+    "Approval",
+    "Notifications/claims"
+  ],
+  "tools": [
+    "Flight/status monitors",
+    "Disruption detector",
+    "Recovery agent",
+    "Rebooking options",
+    "Approval"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/03-travel-events/029-travel-disruption-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/029-travel-disruption-assistant.mmd",
+  "documentationPath": "docs/architectures/03-travel-events.md#travel-disruption-assistant",
+  "sampleRequest": "Demonstrate the main workflow for travel-disruption assistant"
+}

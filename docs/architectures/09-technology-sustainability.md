@@ -56,6 +56,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/09-technology-sustainability
 
 - **Azure / Microsoft (Adjacent match):** [eShopSupport](https://github.com/dotnet/eShopSupport) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph customer-support workflow](https://github.com/langchain-ai/langgraph/tree/main/examples/customer-support).
+- **Runnable local prototype:** [085-consumer-technical-support-agent](../../apps/085-consumer-technical-support-agent/README.md).
 - **Catalog mapping:** [App #85 in Technology, utilities and sustainability](../../README.md#technology-utilities-and-sustainability).
 <!-- implementation-links:auto:end -->
 
@@ -102,6 +103,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/09-technology-sustainability
 
 - **Azure / Microsoft (Adjacent match):** [eShopSupport](https://github.com/dotnet/eShopSupport) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph customer-support workflow](https://github.com/langchain-ai/langgraph/tree/main/examples/customer-support).
+- **Runnable local prototype:** [086-device-setup-assistant](../../apps/086-device-setup-assistant/README.md).
 - **Catalog mapping:** [App #86 in Technology, utilities and sustainability](../../README.md#technology-utilities-and-sustainability).
 <!-- implementation-links:auto:end -->
 
@@ -148,6 +150,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/09-technology-sustainability
 
 - **Azure / Microsoft (Adjacent match):** [eShopSupport](https://github.com/dotnet/eShopSupport) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [LangGraph customer-support workflow](https://github.com/langchain-ai/langgraph/tree/main/examples/customer-support).
+- **Runnable local prototype:** [087-troubleshooting-assistant](../../apps/087-troubleshooting-assistant/README.md).
 - **Catalog mapping:** [App #87 in Technology, utilities and sustainability](../../README.md#technology-utilities-and-sustainability).
 <!-- implementation-links:auto:end -->
 
@@ -194,6 +197,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/09-technology-sustainability
 
 - **Azure / Microsoft (Base match):** [Azure Search + OpenAI C# RAG app](https://github.com/Azure-Samples/azure-search-openai-demo-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [088-telecom-plan-assistant](../../apps/088-telecom-plan-assistant/README.md).
 - **Catalog mapping:** [App #88 in Technology, utilities and sustainability](../../README.md#technology-utilities-and-sustainability).
 <!-- implementation-links:auto:end -->
 
@@ -240,6 +244,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/09-technology-sustainability
 
 - **Azure / Microsoft (Base match):** [Azure Search + OpenAI C# RAG app](https://github.com/Azure-Samples/azure-search-openai-demo-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [089-energy-plan-comparison-assistant](../../apps/089-energy-plan-comparison-assistant/README.md).
 - **Catalog mapping:** [App #89 in Technology, utilities and sustainability](../../README.md#technology-utilities-and-sustainability).
 <!-- implementation-links:auto:end -->
 
@@ -286,6 +291,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/09-technology-sustainability
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [090-sustainability-coach](../../apps/090-sustainability-coach/README.md).
 - **Catalog mapping:** [App #90 in Technology, utilities and sustainability](../../README.md#technology-utilities-and-sustainability).
 <!-- implementation-links:auto:end -->
 
@@ -332,6 +338,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/09-technology-sustainability
 
 - **Azure / Microsoft (Base match):** [Getting Started with Foundry Agents and RAG](https://github.com/Azure-Samples/get-started-with-ai-agents) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [091-carbon-footprint-assistant](../../apps/091-carbon-footprint-assistant/README.md).
 - **Catalog mapping:** [App #91 in Technology, utilities and sustainability](../../README.md#technology-utilities-and-sustainability).
 <!-- implementation-links:auto:end -->
 
@@ -378,6 +385,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/09-technology-sustainability
 
 - **Azure / Microsoft (Adjacent match):** [Garden Shop AI Chat](https://github.com/dotnet/maui-labs/tree/main/samples/AIExtensions.Sample.Garden) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [092-gardening-assistant](../../apps/092-gardening-assistant/README.md).
 - **Catalog mapping:** [App #92 in Technology, utilities and sustainability](../../README.md#technology-utilities-and-sustainability).
 <!-- implementation-links:auto:end -->
 
@@ -424,6 +432,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/09-technology-sustainability
 
 - **Azure / Microsoft (Base match):** [C# vision chat application](https://github.com/Azure-Samples/ai-chat-vision-quickstart-csharp) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI SDK image generator](https://github.com/vercel-labs/ai-sdk-image-generator).
+- **Runnable local prototype:** [093-plant-diagnosis-assistant](../../apps/093-plant-diagnosis-assistant/README.md).
 - **Catalog mapping:** [App #93 in Technology, utilities and sustainability](../../README.md#technology-utilities-and-sustainability).
 <!-- implementation-links:auto:end -->
 

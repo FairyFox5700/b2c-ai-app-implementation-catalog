@@ -1,0 +1,29 @@
+{
+  "id": 1,
+  "slug": "001-personal-shopping-assistant",
+  "name": "Personal shopping assistant",
+  "category": "01-commerce-retail",
+  "purpose": "A conversational assistant that turns a vague need (\"running shoes under 120 EUR for flat feet\") into a ranked shortlist. The user states a need, answers one or two clarifying questions, reviews product cards with reasons, then saves items or sends them to the cart.",
+  "flow": [
+    "Chat UI",
+    "API gateway",
+    "orchestrator agent",
+    "catalog search | profile memory | price/stock tools",
+    "ranker",
+    "product cards",
+    "cart handoff"
+  ],
+  "tools": [
+    "orchestrator agent",
+    "catalog search",
+    "profile memory",
+    "price/stock tools",
+    "ranker",
+    "product cards"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/001-personal-shopping-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/001-personal-shopping-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#personal-shopping-assistant",
+  "sampleRequest": "Demonstrate the main workflow for personal shopping assistant"
+}

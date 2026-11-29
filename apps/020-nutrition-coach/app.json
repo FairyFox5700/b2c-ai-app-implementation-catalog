@@ -1,0 +1,28 @@
+{
+  "id": 20,
+  "slug": "020-nutrition-coach",
+  "name": "Nutrition coach",
+  "category": "02-food-dining",
+  "purpose": "Helps users understand and improve eating habits through logging, insights, and goal-based guidance. The user logs meals by text or photo, sees nutrient trends against goals, and receives small weekly adjustments.",
+  "flow": [
+    "Log UI text/photo",
+    "Food parser",
+    "Nutrient DB lookup",
+    "Trend analyzer",
+    "Coaching agent",
+    "Safety filter",
+    "Weekly report"
+  ],
+  "tools": [
+    "Food parser",
+    "Nutrient DB lookup",
+    "Trend analyzer",
+    "Coaching agent",
+    "Safety filter"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/02-food-dining/020-nutrition-coach.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/020-nutrition-coach.mmd",
+  "documentationPath": "docs/architectures/02-food-dining.md#nutrition-coach",
+  "sampleRequest": "Demonstrate the main workflow for nutrition coach"
+}

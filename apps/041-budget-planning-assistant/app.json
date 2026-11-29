@@ -1,0 +1,26 @@
+{
+  "id": 41,
+  "slug": "041-budget-planning-assistant",
+  "name": "Budget-planning assistant",
+  "category": "05-finance-legal-automotive",
+  "purpose": "A proposed tool that helps a user build a realistic monthly or annual budget from income, fixed obligations and priorities. Journey: describe income and commitments (or import history), receive a draft budget using a chosen method (zero-based, 50/30/20, envelope), adjust categories conversationally, then get alerts when plans drift.",
+  "flow": [
+    "Chat UI",
+    "budget agent",
+    "category model | budget engine | forecast module",
+    "ledger store",
+    "alerts service"
+  ],
+  "tools": [
+    "budget agent",
+    "category model",
+    "budget engine",
+    "forecast module",
+    "ledger store"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/041-budget-planning-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/041-budget-planning-assistant.mmd",
+  "documentationPath": "docs/architectures/05-finance-legal-automotive.md#budget-planning-assistant",
+  "sampleRequest": "Demonstrate the main workflow for budget-planning assistant"
+}

@@ -1,0 +1,26 @@
+{
+  "id": 103,
+  "slug": "103-personal-safety-assistant",
+  "name": "Personal safety assistant",
+  "category": "10-creative-social-public",
+  "purpose": "Helps individuals reduce risk in daily life and respond when they feel unsafe, such as when walking home late or meeting someone new. Users set trusted contacts and check-in rules, start a monitored journey, receive route and situational guidance, and can trigger an escalation that alerts contacts and points to emergency services.",
+  "flow": [
+    "Mobile app",
+    "safety-session service",
+    "risk and route tools",
+    "check-in monitor",
+    "escalation engine",
+    "contacts and emergency handoff"
+  ],
+  "tools": [
+    "safety-session service",
+    "risk and route tools",
+    "check-in monitor",
+    "escalation engine"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/103-personal-safety-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/103-personal-safety-assistant.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#personal-safety-assistant",
+  "sampleRequest": "Demonstrate the main workflow for personal safety assistant"
+}

@@ -1,0 +1,28 @@
+{
+  "id": 18,
+  "slug": "018-meal-planning-coach",
+  "name": "Meal-planning coach",
+  "category": "02-food-dining",
+  "purpose": "Creates weekly meal plans fitted to goals, time, budget, and tastes, then adapts as life changes. The user completes onboarding, receives a plan, swaps meals, gets a shopping list, and logs feedback that improves later weeks.",
+  "flow": [
+    "Onboarding UI",
+    "Planner agent",
+    "Constraint solver",
+    "Recipe retrieval",
+    "Nutrition calculator",
+    "Plan calendar",
+    "Grocery list export"
+  ],
+  "tools": [
+    "Planner agent",
+    "Constraint solver",
+    "Recipe retrieval",
+    "Nutrition calculator",
+    "Plan calendar"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/02-food-dining/018-meal-planning-coach.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/02-food-dining/source/018-meal-planning-coach.mmd",
+  "documentationPath": "docs/architectures/02-food-dining.md#meal-planning-coach",
+  "sampleRequest": "Demonstrate the main workflow for meal-planning coach"
+}

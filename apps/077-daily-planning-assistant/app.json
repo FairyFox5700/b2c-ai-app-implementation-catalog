@@ -1,0 +1,28 @@
+{
+  "id": 77,
+  "slug": "077-daily-planning-assistant",
+  "name": "Daily-planning assistant",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed assistant that builds a realistic plan for each day. Journey: each morning it gathers calendar events, tasks and energy preferences, proposes a time-blocked schedule, adapts to interruptions during the day, and closes with a short evening reflection that feeds tomorrow's plan.",
+  "flow": [
+    "Calendar + task connectors",
+    "context aggregator",
+    "scheduling agent",
+    "constraint solver",
+    "proposed day plan",
+    "notifier",
+    "replan loop"
+  ],
+  "tools": [
+    "context aggregator",
+    "scheduling agent",
+    "constraint solver",
+    "proposed day plan",
+    "notifier"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/077-daily-planning-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/077-daily-planning-assistant.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#daily-planning-assistant",
+  "sampleRequest": "Demonstrate the main workflow for daily-planning assistant"
+}

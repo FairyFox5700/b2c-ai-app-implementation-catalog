@@ -1,0 +1,26 @@
+{
+  "id": 56,
+  "slug": "056-skincare-advisor",
+  "name": "Skincare advisor",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed advisor that builds simple routines from skin type, preferences, allergies, and climate. Journey: consent, profile quiz, optional photo upload, routine suggestion, patch-test guidance, review. It does not diagnose skin conditions and does not replace dermatologists or other clinicians.",
+  "flow": [
+    "App",
+    "Advisor agent",
+    "Ingredient KB + Rules",
+    "Product catalog",
+    "Photo processing optional",
+    "Profile store"
+  ],
+  "tools": [
+    "Advisor agent",
+    "Ingredient KB + Rules",
+    "Product catalog",
+    "Photo processing optional"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/056-skincare-advisor.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/056-skincare-advisor.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#skincare-advisor",
+  "sampleRequest": "Demonstrate the main workflow for skincare advisor"
+}

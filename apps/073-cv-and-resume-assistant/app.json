@@ -1,0 +1,28 @@
+{
+  "id": 73,
+  "slug": "073-cv-and-resume-assistant",
+  "name": "CV and r\u00e9sum\u00e9 assistant",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed assistant that turns a user's experience into targeted, honest CVs and r\u00e9sum\u00e9s. Journey: upload or enter history, choose a target role or job description, review suggested rewrites and gaps, select a template, then export ATS-friendly PDF or DOCX versions.",
+  "flow": [
+    "Upload/editor UI",
+    "parser",
+    "structured profile",
+    "tailoring agent",
+    "truthfulness checker",
+    "template renderer",
+    "PDF/DOCX export"
+  ],
+  "tools": [
+    "parser",
+    "structured profile",
+    "tailoring agent",
+    "truthfulness checker",
+    "template renderer"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/073-cv-and-resume-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/073-cv-and-resume-assistant.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#cv-and-rsum-assistant",
+  "sampleRequest": "Demonstrate the main workflow for cv and r\u00e9sum\u00e9 assistant"
+}

@@ -1,0 +1,27 @@
+{
+  "id": 40,
+  "slug": "040-personal-finance-coach",
+  "name": "Personal finance coach",
+  "category": "05-finance-legal-automotive",
+  "purpose": "A proposed assistant that gives a household one coherent view of its finances and a prioritized plan. The user connects or enters balances, income, debts and goals, receives a ranked action list (emergency fund, high-interest debt, employer retirement match), then returns for monthly check-ins that track progress and adjust the plan.",
+  "flow": [
+    "Web/mobile chat",
+    "API gateway",
+    "orchestrator agent",
+    "finance calc engine | data aggregator | knowledge base",
+    "encrypted store",
+    "audit log"
+  ],
+  "tools": [
+    "orchestrator agent",
+    "finance calc engine",
+    "data aggregator",
+    "knowledge base",
+    "encrypted store"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/040-personal-finance-coach.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/040-personal-finance-coach.mmd",
+  "documentationPath": "docs/architectures/05-finance-legal-automotive.md#personal-finance-coach",
+  "sampleRequest": "Demonstrate the main workflow for personal finance coach"
+}

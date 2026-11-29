@@ -1,0 +1,26 @@
+{
+  "id": 30,
+  "slug": "030-local-activity-concierge",
+  "name": "Local activity concierge",
+  "category": "03-travel-events",
+  "purpose": "Suggests things to do nearby right now or later, matched to mood, group, weather, and budget. The user asks for ideas, gets a few time-aware options with logistics, and can save, share, or book.",
+  "flow": [
+    "Context location/time/weather",
+    "Concierge agent",
+    "Places/events retrieval",
+    "Context ranker",
+    "Suggestions",
+    "Save/share/book"
+  ],
+  "tools": [
+    "Concierge agent",
+    "Places/events retrieval",
+    "Context ranker",
+    "Suggestions"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/03-travel-events/030-local-activity-concierge.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/030-local-activity-concierge.mmd",
+  "documentationPath": "docs/architectures/03-travel-events.md#local-activity-concierge",
+  "sampleRequest": "Demonstrate the main workflow for local activity concierge"
+}

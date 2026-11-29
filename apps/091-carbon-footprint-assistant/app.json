@@ -1,0 +1,28 @@
+{
+  "id": 91,
+  "slug": "091-carbon-footprint-assistant",
+  "name": "Carbon-footprint assistant",
+  "category": "09-technology-sustainability",
+  "purpose": "Estimates personal or household emissions and shows how changes would alter them. A user enters or imports travel, energy, diet and purchases, receives a transparent footprint breakdown, compares scenarios and tracks reductions.",
+  "flow": [
+    "Activity data",
+    "Normalizer",
+    "Footprint agent",
+    "Emission-factor engine",
+    "Scenario simulator",
+    "Report + uncertainty ranges",
+    "History store"
+  ],
+  "tools": [
+    "Normalizer",
+    "Footprint agent",
+    "Emission-factor engine",
+    "Scenario simulator",
+    "Report + uncertainty ranges"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/091-carbon-footprint-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/091-carbon-footprint-assistant.mmd",
+  "documentationPath": "docs/architectures/09-technology-sustainability.md#carbon-footprint-assistant",
+  "sampleRequest": "Demonstrate the main workflow for carbon-footprint assistant"
+}

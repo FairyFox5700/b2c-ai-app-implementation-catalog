@@ -1,0 +1,28 @@
+{
+  "id": 89,
+  "slug": "089-energy-plan-comparison-assistant",
+  "name": "Energy-plan comparison assistant",
+  "category": "09-technology-sustainability",
+  "purpose": "Helps households compare electricity and gas tariffs using consumption, time-of-use patterns and priorities such as price, renewable share or stability. The user uploads usage, reviews ranked options and receives switching guidance.",
+  "flow": [
+    "Bills/smart-meter data",
+    "Usage model",
+    "Energy agent",
+    "Tariff API",
+    "Cost + risk simulator",
+    "Ranked plans",
+    "Switch guide"
+  ],
+  "tools": [
+    "Usage model",
+    "Energy agent",
+    "Tariff API",
+    "Cost + risk simulator",
+    "Ranked plans"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/089-energy-plan-comparison-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/089-energy-plan-comparison-assistant.mmd",
+  "documentationPath": "docs/architectures/09-technology-sustainability.md#energy-plan-comparison-assistant",
+  "sampleRequest": "Demonstrate the main workflow for energy-plan comparison assistant"
+}

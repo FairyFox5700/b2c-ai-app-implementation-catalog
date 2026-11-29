@@ -1,0 +1,26 @@
+{
+  "id": 98,
+  "slug": "098-movie-and-streaming-assistant",
+  "name": "Movie and streaming assistant",
+  "category": "10-creative-social-public",
+  "purpose": "Helps individuals or groups decide what to watch tonight and where to stream it. A user (or household) states mood, time available, ages present and subscriptions owned, gets a ranked shortlist with runtime, ratings, content advisories and where it is available, and can vote or save titles to a watchlist.",
+  "flow": [
+    "Chat UI",
+    "household profile",
+    "catalogue and availability index",
+    "recommender agent",
+    "group-consensus tool",
+    "watchlist/alerts"
+  ],
+  "tools": [
+    "household profile",
+    "catalogue and availability index",
+    "recommender agent",
+    "group-consensus tool"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/098-movie-and-streaming-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/098-movie-and-streaming-assistant.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#movie-and-streaming-assistant",
+  "sampleRequest": "Demonstrate the main workflow for movie and streaming assistant"
+}

@@ -1,0 +1,28 @@
+{
+  "id": 38,
+  "slug": "038-interior-design-assistant",
+  "name": "Interior-design assistant",
+  "category": "04-home-property",
+  "purpose": "Helps users plan and visualize room designs. The user uploads room photos and dimensions, states style and budget, receives layout and palette concepts with shoppable items, and refines them iteratively.",
+  "flow": [
+    "Room photos/dims",
+    "Vision analyzer",
+    "Design agent",
+    "Layout checker",
+    "Product catalog search",
+    "Render/mood board",
+    "Shopping list"
+  ],
+  "tools": [
+    "Vision analyzer",
+    "Design agent",
+    "Layout checker",
+    "Product catalog search",
+    "Render/mood board"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/04-home-property/038-interior-design-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/04-home-property/source/038-interior-design-assistant.mmd",
+  "documentationPath": "docs/architectures/04-home-property.md#interior-design-assistant",
+  "sampleRequest": "Demonstrate the main workflow for interior-design assistant"
+}

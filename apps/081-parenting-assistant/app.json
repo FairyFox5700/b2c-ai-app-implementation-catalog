@@ -1,0 +1,26 @@
+{
+  "id": 81,
+  "slug": "081-parenting-assistant",
+  "name": "Parenting assistant",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed assistant offering evidence-based parenting guidance, routines and activity ideas. Journey: a parent creates a profile for the child's age band, asks questions about sleep, behavior or development, receives sourced, age-appropriate suggestions and can save routines or reminders.",
+  "flow": [
+    "Parent chat",
+    "safety triage",
+    "retrieval over vetted sources",
+    "guidance agent",
+    "age-aware response with citations",
+    "routine and reminder service"
+  ],
+  "tools": [
+    "safety triage",
+    "retrieval over vetted sources",
+    "guidance agent",
+    "age-aware response with citations"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/081-parenting-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/081-parenting-assistant.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#parenting-assistant",
+  "sampleRequest": "Demonstrate the main workflow for parenting assistant"
+}

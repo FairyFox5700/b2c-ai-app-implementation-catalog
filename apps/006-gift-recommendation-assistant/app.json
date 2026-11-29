@@ -1,0 +1,26 @@
+{
+  "id": 6,
+  "slug": "006-gift-recommendation-assistant",
+  "name": "Gift recommendation assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Finds suitable gifts for a recipient, occasion and budget. The buyer answers a short guided interview, gets diverse ideas with rationale, and can order with gift wrap, a message and a delivery date.",
+  "flow": [
+    "Gift brief form/chat",
+    "recipient profile builder",
+    "idea generator",
+    "catalog matcher + delivery-date filter",
+    "curated shortlist",
+    "gift checkout options"
+  ],
+  "tools": [
+    "recipient profile builder",
+    "idea generator",
+    "catalog matcher + delivery-date filter",
+    "curated shortlist"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/006-gift-recommendation-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/006-gift-recommendation-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#gift-recommendation-assistant",
+  "sampleRequest": "Demonstrate the main workflow for gift recommendation assistant"
+}

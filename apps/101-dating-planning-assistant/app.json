@@ -1,0 +1,26 @@
+{
+  "id": 101,
+  "slug": "101-dating-planning-assistant",
+  "name": "Dating-planning assistant",
+  "category": "10-creative-social-public",
+  "purpose": "Helps users plan respectful, enjoyable dates and prepare for meetings, not impersonate them or manipulate partners. A user shares preferences, budget, location, accessibility needs and comfort level, receives date ideas with logistics, message-drafting help in their own voice, and an optional safety plan for first meetings.",
+  "flow": [
+    "Chat UI",
+    "preference profile",
+    "ideas and venue retrieval",
+    "planner agent",
+    "logistics tools",
+    "safety-check module"
+  ],
+  "tools": [
+    "preference profile",
+    "ideas and venue retrieval",
+    "planner agent",
+    "logistics tools"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/101-dating-planning-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/101-dating-planning-assistant.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#dating-planning-assistant",
+  "sampleRequest": "Demonstrate the main workflow for dating-planning assistant"
+}

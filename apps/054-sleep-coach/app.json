@@ -1,0 +1,26 @@
+{
+  "id": 54,
+  "slug": "054-sleep-coach",
+  "name": "Sleep coach",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed coach that helps users understand sleep habits and improve routines using diaries and optional wearable data. Journey: consent, baseline diary, routine experiments, weekly review. It does not diagnose sleep disorders and does not replace physicians or sleep specialists.",
+  "flow": [
+    "App",
+    "Sleep coach agent",
+    "Diary + Wearable ingest",
+    "Pattern analyzer",
+    "CBT-I style content",
+    "Notifications"
+  ],
+  "tools": [
+    "Sleep coach agent",
+    "Diary + Wearable ingest",
+    "Pattern analyzer",
+    "CBT-I style content"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/054-sleep-coach.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/054-sleep-coach.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#sleep-coach",
+  "sampleRequest": "Demonstrate the main workflow for sleep coach"
+}

@@ -58,6 +58,7 @@ These are proposed reference architectures, not descriptions of existing reposit
 
 - **Azure / Microsoft (Adjacent match):** [Healthcare Agent Orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [051-fitness-coach](../../apps/051-fitness-coach/README.md).
 - **Catalog mapping:** [App #51 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -104,6 +105,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Adjacent match):** [Healthcare Agent Orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [052-workout-planning-assistant](../../apps/052-workout-planning-assistant/README.md).
 - **Catalog mapping:** [App #52 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -150,6 +152,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Adjacent match):** [Healthcare Agent Orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [053-wellness-coach](../../apps/053-wellness-coach/README.md).
 - **Catalog mapping:** [App #53 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -196,6 +199,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Adjacent match):** [Healthcare Agent Orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [054-sleep-coach](../../apps/054-sleep-coach/README.md).
 - **Catalog mapping:** [App #54 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -242,6 +246,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Adjacent match):** [Healthcare Agent Orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [055-habit-building-assistant](../../apps/055-habit-building-assistant/README.md).
 - **Catalog mapping:** [App #55 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -288,6 +293,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Exact match):** [Fashion Assistant with Foundry agents](https://github.com/Azure-Samples/app-service-aspire-eshop-agents) — implements the same scenario and is the closest starting point.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [056-skincare-advisor](../../apps/056-skincare-advisor/README.md).
 - **Catalog mapping:** [App #56 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -334,6 +340,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Exact match):** [Fashion Assistant with Foundry agents](https://github.com/Azure-Samples/app-service-aspire-eshop-agents) — implements the same scenario and is the closest starting point.
 - **LangChain / Vercel alternative:** [Vercel semantic image search](https://github.com/vercel-labs/semantic-image-search).
+- **Runnable local prototype:** [057-beauty-product-assistant](../../apps/057-beauty-product-assistant/README.md).
 - **Catalog mapping:** [App #57 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -380,6 +387,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Adjacent match):** [Healthcare Agent Orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [058-medication-reminder](../../apps/058-medication-reminder/README.md).
 - **Catalog mapping:** [App #58 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -426,6 +434,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Adjacent match):** [Healthcare Agent Orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [059-healthcare-navigation-assistant](../../apps/059-healthcare-navigation-assistant/README.md).
 - **Catalog mapping:** [App #59 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -472,6 +481,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Base match):** [Agentic App Service CRUD and tool-calling app](https://github.com/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [LangChain deployment cookbook](https://github.com/langchain-ai/deployment-cookbook).
+- **Runnable local prototype:** [060-appointment-booking-assistant](../../apps/060-appointment-booking-assistant/README.md).
 - **Catalog mapping:** [App #60 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -518,6 +528,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Adjacent match):** [Healthcare Agent Orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [061-symptom-intake-assistant](../../apps/061-symptom-intake-assistant/README.md).
 - **Catalog mapping:** [App #61 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -564,6 +575,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Adjacent match):** [Healthcare Agent Orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [062-mental-wellness-journaling-assistant](../../apps/062-mental-wellness-journaling-assistant/README.md).
 - **Catalog mapping:** [App #62 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -610,6 +622,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Base match):** [Agentic App Service CRUD and tool-calling app](https://github.com/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [063-pet-care-assistant](../../apps/063-pet-care-assistant/README.md).
 - **Catalog mapping:** [App #63 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -656,6 +669,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Base match):** [Agentic App Service CRUD and tool-calling app](https://github.com/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent) — provides reusable technical building blocks rather than a finished domain app.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [064-veterinary-appointment-assistant](../../apps/064-veterinary-appointment-assistant/README.md).
 - **Catalog mapping:** [App #64 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 
@@ -702,6 +716,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/06-health-wellness-pets/sour
 
 - **Azure / Microsoft (Adjacent match):** [eShopLite reference apps](https://github.com/Azure-Samples/eShopLite) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel semantic image search](https://github.com/vercel-labs/semantic-image-search).
+- **Runnable local prototype:** [065-pet-product-recommendation-assistant](../../apps/065-pet-product-recommendation-assistant/README.md).
 - **Catalog mapping:** [App #65 in Health, wellness and pets](../../README.md#health-wellness-and-pets).
 <!-- implementation-links:auto:end -->
 

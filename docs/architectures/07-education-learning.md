@@ -56,6 +56,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/07-education-learning/source
 
 - **Azure / Microsoft (Adjacent match):** [Student–Teacher agent workflow](https://github.com/microsoft/agent-framework/tree/main/python/samples/03-workflows/declarative/student_teacher) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel real-time voice fact checker](https://github.com/vercel-labs/ai-facts).
+- **Runnable local prototype:** [066-language-learning-tutor](../../apps/066-language-learning-tutor/README.md).
 - **Catalog mapping:** [App #66 in Education and learning](../../README.md#education-and-learning).
 <!-- implementation-links:auto:end -->
 
@@ -102,6 +103,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/07-education-learning/source
 
 - **Azure / Microsoft (Adjacent match):** [Student–Teacher agent workflow](https://github.com/microsoft/agent-framework/tree/main/python/samples/03-workflows/declarative/student_teacher) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [067-study-assistant](../../apps/067-study-assistant/README.md).
 - **Catalog mapping:** [App #67 in Education and learning](../../README.md#education-and-learning).
 <!-- implementation-links:auto:end -->
 
@@ -148,6 +150,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/07-education-learning/source
 
 - **Azure / Microsoft (Adjacent match):** [Student–Teacher agent workflow](https://github.com/microsoft/agent-framework/tree/main/python/samples/03-workflows/declarative/student_teacher) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [068-homework-tutor](../../apps/068-homework-tutor/README.md).
 - **Catalog mapping:** [App #68 in Education and learning](../../README.md#education-and-learning).
 <!-- implementation-links:auto:end -->
 
@@ -194,6 +197,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/07-education-learning/source
 
 - **Azure / Microsoft (Adjacent match):** [Student–Teacher agent workflow](https://github.com/microsoft/agent-framework/tree/main/python/samples/03-workflows/declarative/student_teacher) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI SDK RAG starter](https://github.com/vercel/ai-sdk-rag-starter).
+- **Runnable local prototype:** [069-exam-preparation-coach](../../apps/069-exam-preparation-coach/README.md).
 - **Catalog mapping:** [App #69 in Education and learning](../../README.md#education-and-learning).
 <!-- implementation-links:auto:end -->
 
@@ -240,6 +244,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/07-education-learning/source
 
 - **Azure / Microsoft (Adjacent match):** [Student–Teacher agent workflow](https://github.com/microsoft/agent-framework/tree/main/python/samples/03-workflows/declarative/student_teacher) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel real-time voice fact checker](https://github.com/vercel-labs/ai-facts).
+- **Runnable local prototype:** [070-reading-assistant](../../apps/070-reading-assistant/README.md).
 - **Catalog mapping:** [App #70 in Education and learning](../../README.md#education-and-learning).
 <!-- implementation-links:auto:end -->
 
@@ -286,6 +291,7 @@ _[Open editable Mermaid source](../diagrams/mermaid/07-education-learning/source
 
 - **Azure / Microsoft (Adjacent match):** [Student–Teacher agent workflow](https://github.com/microsoft/agent-framework/tree/main/python/samples/03-workflows/declarative/student_teacher) — implements a closely related domain or workflow that needs adaptation.
 - **LangChain / Vercel alternative:** [Vercel AI Chatbot](https://github.com/vercel/chatbot).
+- **Runnable local prototype:** [071-educational-quiz-generator](../../apps/071-educational-quiz-generator/README.md).
 - **Catalog mapping:** [App #71 in Education and learning](../../README.md#education-and-learning).
 <!-- implementation-links:auto:end -->
 

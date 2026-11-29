@@ -1,0 +1,28 @@
+{
+  "id": 90,
+  "slug": "090-sustainability-coach",
+  "name": "Sustainability coach",
+  "category": "09-technology-sustainability",
+  "purpose": "Helps people adopt realistic low-impact habits across home, travel, food and shopping. A user sets goals, receives prioritized actions, tracks progress and gets monthly feedback about effort, cost and likely environmental benefit.",
+  "flow": [
+    "Goal profile",
+    "Habit planner",
+    "Coach agent",
+    "Impact library + local data",
+    "Action recommender",
+    "Progress tracker",
+    "Check-ins"
+  ],
+  "tools": [
+    "Habit planner",
+    "Coach agent",
+    "Impact library + local data",
+    "Action recommender",
+    "Progress tracker"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/09-technology-sustainability/090-sustainability-coach.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/09-technology-sustainability/source/090-sustainability-coach.mmd",
+  "documentationPath": "docs/architectures/09-technology-sustainability.md#sustainability-coach",
+  "sampleRequest": "Demonstrate the main workflow for sustainability coach"
+}

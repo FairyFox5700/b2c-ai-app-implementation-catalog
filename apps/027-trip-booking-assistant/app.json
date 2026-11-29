@@ -1,0 +1,26 @@
+{
+  "id": 27,
+  "slug": "027-trip-booking-assistant",
+  "name": "Trip-booking assistant",
+  "category": "03-travel-events",
+  "purpose": "Executes bookings for flights, hotels, and extras from an approved plan. The user reviews a consolidated itinerary and price, confirms traveler details and payment, and receives confirmations, receipts, and changes in one place.",
+  "flow": [
+    "Approved plan",
+    "Booking orchestrator",
+    "Provider booking APIs",
+    "Payment service",
+    "Confirmation vault",
+    "Itinerary sync/notifications"
+  ],
+  "tools": [
+    "Booking orchestrator",
+    "Provider booking APIs",
+    "Payment service",
+    "Confirmation vault"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/03-travel-events/027-trip-booking-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/027-trip-booking-assistant.mmd",
+  "documentationPath": "docs/architectures/03-travel-events.md#trip-booking-assistant",
+  "sampleRequest": "Demonstrate the main workflow for trip-booking assistant"
+}

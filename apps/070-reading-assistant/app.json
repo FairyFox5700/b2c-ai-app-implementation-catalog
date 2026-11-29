@@ -1,0 +1,28 @@
+{
+  "id": 70,
+  "slug": "070-reading-assistant",
+  "name": "Reading assistant",
+  "category": "07-education-learning",
+  "purpose": "Supports comprehension of texts for learners, including struggling readers and multilingual students. A reader opens a passage, gets leveled explanations, vocabulary help, read-aloud and comprehension questions, then reflects on understanding.",
+  "flow": [
+    "Reader UI",
+    "Text processor",
+    "Reading agent",
+    "Readability + glossary tools",
+    "TTS/translation",
+    "Comprehension checks",
+    "Progress log"
+  ],
+  "tools": [
+    "Text processor",
+    "Reading agent",
+    "Readability + glossary tools",
+    "TTS/translation",
+    "Comprehension checks"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/07-education-learning/070-reading-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/07-education-learning/source/070-reading-assistant.mmd",
+  "documentationPath": "docs/architectures/07-education-learning.md#reading-assistant",
+  "sampleRequest": "Demonstrate the main workflow for reading assistant"
+}

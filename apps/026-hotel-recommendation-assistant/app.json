@@ -1,0 +1,28 @@
+{
+  "id": 26,
+  "slug": "026-hotel-recommendation-assistant",
+  "name": "Hotel recommendation assistant",
+  "category": "03-travel-events",
+  "purpose": "Recommends hotels and stays that match traveler needs such as location, budget, amenities, and trip purpose. The user describes the trip, reviews a ranked shortlist with neighborhood context, compares options, and proceeds to booking.",
+  "flow": [
+    "Chat UI",
+    "Requirement extractor",
+    "Hotel inventory APIs",
+    "Review/location analyzer",
+    "Ranker",
+    "Comparison view",
+    "Booking handoff"
+  ],
+  "tools": [
+    "Requirement extractor",
+    "Hotel inventory APIs",
+    "Review/location analyzer",
+    "Ranker",
+    "Comparison view"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/03-travel-events/026-hotel-recommendation-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/03-travel-events/source/026-hotel-recommendation-assistant.mmd",
+  "documentationPath": "docs/architectures/03-travel-events.md#hotel-recommendation-assistant",
+  "sampleRequest": "Demonstrate the main workflow for hotel recommendation assistant"
+}

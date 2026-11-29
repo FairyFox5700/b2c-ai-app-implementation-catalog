@@ -1,0 +1,26 @@
+{
+  "id": 99,
+  "slug": "099-gaming-assistant",
+  "name": "Gaming assistant",
+  "category": "10-creative-social-public",
+  "purpose": "Helps players pick games, get unstuck, optimise builds and plan play sessions without spoiling the experience. A player names a game, platform and spoiler tolerance, asks for a hint or a build, receives graduated guidance (nudge, hint, full answer), and can track backlog and play time.",
+  "flow": [
+    "Chat/overlay",
+    "game-context resolver",
+    "retrieval over wikis/patch notes",
+    "guide agent",
+    "hint-level controller",
+    "backlog tracker"
+  ],
+  "tools": [
+    "game-context resolver",
+    "retrieval over wikis/patch notes",
+    "guide agent",
+    "hint-level controller"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/099-gaming-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/099-gaming-assistant.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#gaming-assistant",
+  "sampleRequest": "Demonstrate the main workflow for gaming assistant"
+}

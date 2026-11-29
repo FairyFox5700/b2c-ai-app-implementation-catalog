@@ -1,0 +1,24 @@
+{
+  "id": 84,
+  "slug": "084-accessible-living-assistant",
+  "name": "Accessible-living assistant",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed assistant that supports people with disabilities and age-related limitations in daily life, such as describing surroundings, reading documents, finding accessible routes and controlling the home. Journey: users set accessibility preferences, then use voice, text or camera input and receive output in their preferred form.",
+  "flow": [
+    "Multimodal input voice/camera/switch",
+    "preference-aware orchestrator",
+    "vision, speech and maps tools",
+    "adaptive output audio/large text/haptic",
+    "user confirmation"
+  ],
+  "tools": [
+    "preference-aware orchestrator",
+    "vision, speech and maps tools",
+    "adaptive output audio/large text/haptic"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/084-accessible-living-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/084-accessible-living-assistant.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#accessible-living-assistant",
+  "sampleRequest": "Demonstrate the main workflow for accessible-living assistant"
+}

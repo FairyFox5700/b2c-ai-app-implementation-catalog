@@ -1,0 +1,26 @@
+{
+  "id": 64,
+  "slug": "064-veterinary-appointment-assistant",
+  "name": "Veterinary appointment assistant",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed assistant that helps owners find, book, prepare for, and follow up on veterinary appointments. Journey: consent, select pet and reason, check urgency, choose clinic and slot, receive prep reminders, share notes. It does not diagnose animals or replace veterinary triage or care.",
+  "flow": [
+    "Chat/app",
+    "Vet booking agent",
+    "Urgency screener",
+    "Clinic availability APIs",
+    "Booking service",
+    "Reminders + Pet records"
+  ],
+  "tools": [
+    "Vet booking agent",
+    "Urgency screener",
+    "Clinic availability APIs",
+    "Booking service"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/064-veterinary-appointment-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/064-veterinary-appointment-assistant.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#veterinary-appointment-assistant",
+  "sampleRequest": "Demonstrate the main workflow for veterinary appointment assistant"
+}

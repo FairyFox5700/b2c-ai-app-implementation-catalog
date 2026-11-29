@@ -1,0 +1,26 @@
+{
+  "id": 63,
+  "slug": "063-pet-care-assistant",
+  "name": "Pet-care assistant",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed assistant helping owners manage routines for feeding, exercise, grooming, vaccines, and general care. Journey: consent, pet profile, schedule setup, daily reminders, Q&A, record storage. It does not diagnose animals or replace veterinarians.",
+  "flow": [
+    "App",
+    "Pet-care agent",
+    "Pet profile + Care calendar",
+    "Knowledge base",
+    "Urgency rules",
+    "Vet handoff"
+  ],
+  "tools": [
+    "Pet-care agent",
+    "Pet profile + Care calendar",
+    "Knowledge base",
+    "Urgency rules"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/063-pet-care-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/063-pet-care-assistant.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#pet-care-assistant",
+  "sampleRequest": "Demonstrate the main workflow for pet-care assistant"
+}

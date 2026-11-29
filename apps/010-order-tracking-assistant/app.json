@@ -1,0 +1,28 @@
+{
+  "id": 10,
+  "slug": "010-order-tracking-assistant",
+  "name": "Order-tracking assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Answers \"where is my order?\" across channels. The user asks via chat, SMS or email, is verified, and receives a plain status with an estimated delivery window, proactive updates, and options such as rerouting or notifications.",
+  "flow": [
+    "Channel web/SMS/WhatsApp",
+    "identity check",
+    "tracking agent",
+    "order API | carrier tracking aggregator | event store",
+    "status explanation",
+    "proactive notifier"
+  ],
+  "tools": [
+    "identity check",
+    "tracking agent",
+    "order API",
+    "carrier tracking aggregator",
+    "event store",
+    "status explanation"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/010-order-tracking-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/010-order-tracking-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#order-tracking-assistant",
+  "sampleRequest": "Demonstrate the main workflow for order-tracking assistant"
+}

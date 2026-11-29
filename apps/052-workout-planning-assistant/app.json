@@ -1,0 +1,26 @@
+{
+  "id": 52,
+  "slug": "052-workout-planning-assistant",
+  "name": "Workout-planning assistant",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed planner that builds and revises multi-week training programs from goals, available days, equipment, and constraints. Journey: consent, constraint intake, draft plan, user edits, calendar export, adjustment. It is not medical advice and does not replace professional trainers or clinicians.",
+  "flow": [
+    "Web/mobile UI",
+    "Planner API",
+    "Constraint solver + LLM drafter",
+    "Exercise DB",
+    "Calendar sync",
+    "Feedback loop"
+  ],
+  "tools": [
+    "Planner API",
+    "Constraint solver + LLM drafter",
+    "Exercise DB",
+    "Calendar sync"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/052-workout-planning-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/052-workout-planning-assistant.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#workout-planning-assistant",
+  "sampleRequest": "Demonstrate the main workflow for workout-planning assistant"
+}

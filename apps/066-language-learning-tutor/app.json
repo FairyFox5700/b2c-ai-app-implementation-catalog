@@ -1,0 +1,26 @@
+{
+  "id": 66,
+  "slug": "066-language-learning-tutor",
+  "name": "Language-learning tutor",
+  "category": "07-education-learning",
+  "purpose": "Gives learners conversational practice, corrections and spaced review in a target language. A learner sets a goal and level, chats or speaks through a scenario, receives gentle feedback, then reviews personalized flashcards and weekly progress summaries.",
+  "flow": [
+    "Learner app text/voice",
+    "Session API",
+    "Tutor agent",
+    "LLM + CEFR curriculum",
+    "Feedback + SRS scheduler",
+    "Progress DB"
+  ],
+  "tools": [
+    "Session API",
+    "Tutor agent",
+    "LLM + CEFR curriculum",
+    "Feedback + SRS scheduler"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/07-education-learning/066-language-learning-tutor.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/07-education-learning/source/066-language-learning-tutor.mmd",
+  "documentationPath": "docs/architectures/07-education-learning.md#language-learning-tutor",
+  "sampleRequest": "Demonstrate the main workflow for language-learning tutor"
+}

@@ -1,0 +1,28 @@
+{
+  "id": 8,
+  "slug": "008-shopping-cart-assistant",
+  "name": "Shopping-cart assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Helps users complete and optimize a cart. While shopping, it flags compatibility problems, suggests missing accessories, finds cheaper alternatives or bundles, and reminds users about abandoned items.",
+  "flow": [
+    "Cart events",
+    "cart-state service",
+    "assistant agent",
+    "compatibility rules | pricing/promo engine | inventory | recommendations",
+    "inline suggestions",
+    "user-approved cart change"
+  ],
+  "tools": [
+    "cart-state service",
+    "assistant agent",
+    "compatibility rules",
+    "pricing/promo engine",
+    "inventory",
+    "recommendations"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/008-shopping-cart-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/008-shopping-cart-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#shopping-cart-assistant",
+  "sampleRequest": "Demonstrate the main workflow for shopping-cart assistant"
+}

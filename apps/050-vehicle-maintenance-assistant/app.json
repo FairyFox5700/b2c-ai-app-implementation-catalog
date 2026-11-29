@@ -1,0 +1,24 @@
+{
+  "id": 50,
+  "slug": "050-vehicle-maintenance-assistant",
+  "name": "Vehicle-maintenance assistant",
+  "category": "05-finance-legal-automotive",
+  "purpose": "A proposed assistant that helps owners keep a vehicle serviced and safe. The user adds a vehicle (VIN or registration), receives a manufacturer-based service schedule, logs work and mileage, gets reminders, and can describe symptoms to receive possible causes, urgency guidance and questions to ask a garage.",
+  "flow": [
+    "Vehicle profile",
+    "schedule engine + service log",
+    "symptom agent RAG on manuals",
+    "reminders",
+    "garage handoff"
+  ],
+  "tools": [
+    "schedule engine + service log",
+    "symptom agent RAG on manuals",
+    "reminders"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/050-vehicle-maintenance-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/050-vehicle-maintenance-assistant.mmd",
+  "documentationPath": "docs/architectures/05-finance-legal-automotive.md#vehicle-maintenance-assistant",
+  "sampleRequest": "Demonstrate the main workflow for vehicle-maintenance assistant"
+}

@@ -2,6 +2,8 @@
 
 This directory contains proposed, implementation-oriented reference architectures for all **107 B2C AI applications** in the catalog. They are design guides—not claims about the linked example repositories.
 
+Every application now also has an [independently runnable local prototype](../../apps/README.md). Each profile launches the shared .NET web host with its own purpose, diagram, flow, tools, approval mode and explanation.
+
 Each volume includes multiple diagram levels:
 
 - three **Azure icon views** generated with the [Azure Diagrams skill](https://github.com/cmb211087/azure-diagrams-skill): C4-style system context, runtime/transaction flow, and security/data/operations;

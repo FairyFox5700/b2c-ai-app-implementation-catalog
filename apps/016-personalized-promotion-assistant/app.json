@@ -1,0 +1,28 @@
+{
+  "id": 16,
+  "slug": "016-personalized-promotion-assistant",
+  "name": "Personalized promotion assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Delivers relevant offers to the right customer at the right time within margin and fairness limits. A shopper sees tailored coupons or bundles in the app, email or on-site, and merchants control budgets and measure true incremental lift.",
+  "flow": [
+    "Customer events",
+    "feature store",
+    "eligibility and propensity models",
+    "offer optimizer budget/margin rules",
+    "message generator",
+    "channel delivery",
+    "holdout measurement"
+  ],
+  "tools": [
+    "feature store",
+    "eligibility and propensity models",
+    "offer optimizer budget/margin rules",
+    "message generator",
+    "channel delivery"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/016-personalized-promotion-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/016-personalized-promotion-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#personalized-promotion-assistant",
+  "sampleRequest": "Demonstrate the main workflow for personalized promotion assistant"
+}

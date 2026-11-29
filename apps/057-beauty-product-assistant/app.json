@@ -1,0 +1,26 @@
+{
+  "id": 57,
+  "slug": "057-beauty-product-assistant",
+  "name": "Beauty-product assistant",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed shopping assistant that helps users compare makeup, haircare, and personal-care products by preference, shade, budget, and ingredient sensitivities. Journey: consent, preferences, shortlist, comparison, purchase handoff. It gives cosmetic guidance only, not medical diagnosis or treatment.",
+  "flow": [
+    "Chat UI",
+    "Recommender agent",
+    "Catalog search + Reviews index",
+    "Ingredient filter",
+    "Affiliate/checkout links",
+    "Feedback"
+  ],
+  "tools": [
+    "Recommender agent",
+    "Catalog search + Reviews index",
+    "Ingredient filter",
+    "Affiliate/checkout links"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/057-beauty-product-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/057-beauty-product-assistant.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#beauty-product-assistant",
+  "sampleRequest": "Demonstrate the main workflow for beauty-product assistant"
+}

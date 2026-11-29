@@ -1,0 +1,28 @@
+{
+  "id": 14,
+  "slug": "014-subscription-management-assistant",
+  "name": "Subscription-management assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Lets customers manage recurring orders: skip, delay, swap products, change frequency, update payment or cancel. It also helps merchants retain customers with fair offers and prevents surprise charges.",
+  "flow": [
+    "User request",
+    "authentication",
+    "subscription agent",
+    "subscription API | billing/dunning | catalog swaps | retention offers",
+    "confirmation",
+    "scheduled-event updates"
+  ],
+  "tools": [
+    "authentication",
+    "subscription agent",
+    "subscription API",
+    "billing/dunning",
+    "catalog swaps",
+    "retention offers"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/014-subscription-management-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/014-subscription-management-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#subscription-management-assistant",
+  "sampleRequest": "Demonstrate the main workflow for subscription-management assistant"
+}

@@ -1,0 +1,28 @@
+{
+  "id": 74,
+  "slug": "074-interview-practice-coach",
+  "name": "Interview-practice coach",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed coach that lets candidates rehearse interviews and receive structured feedback. Journey: pick role and interview type, optionally paste a job description, answer questions by text or voice, receive scored feedback with improved sample structures, then track progress across sessions.",
+  "flow": [
+    "Voice/text client",
+    "session orchestrator",
+    "interviewer agent",
+    "speech-to-text",
+    "evaluator agent",
+    "feedback store",
+    "progress dashboard"
+  ],
+  "tools": [
+    "session orchestrator",
+    "interviewer agent",
+    "speech-to-text",
+    "evaluator agent",
+    "feedback store"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/074-interview-practice-coach.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/074-interview-practice-coach.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#interview-practice-coach",
+  "sampleRequest": "Demonstrate the main workflow for interview-practice coach"
+}

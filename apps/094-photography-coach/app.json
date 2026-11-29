@@ -1,0 +1,26 @@
+{
+  "id": 94,
+  "slug": "094-photography-coach",
+  "name": "Photography coach",
+  "category": "10-creative-social-public",
+  "purpose": "Helps hobbyist photographers improve through photo critique, shoot planning and practice drills. The user states a goal such as portraits or night skies, uploads images with optional EXIF, receives a structured critique of composition, exposure, focus and editing, gets one short assignment for the next outing, and later sees progress against earlier shots.",
+  "flow": [
+    "Web/mobile app",
+    "upload service",
+    "EXIF + vision analysis",
+    "critique agent",
+    "lesson planner",
+    "progress store"
+  ],
+  "tools": [
+    "upload service",
+    "EXIF + vision analysis",
+    "critique agent",
+    "lesson planner"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/094-photography-coach.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/094-photography-coach.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#photography-coach",
+  "sampleRequest": "Demonstrate the main workflow for photography coach"
+}

@@ -1,0 +1,26 @@
+{
+  "id": 82,
+  "slug": "082-baby-care-tracker",
+  "name": "Baby-care tracker",
+  "category": "08-career-productivity-family",
+  "purpose": "A proposed tracker for logging feeds, sleep, diapers, growth and milestones, with shared access for caregivers. Journey: parents add a baby profile, log events with one tap or voice, view patterns and summaries, share with co-parents, and export reports for pediatric visits.",
+  "flow": [
+    "Mobile app/voice",
+    "event API",
+    "baby event store",
+    "pattern analyzer",
+    "summaries and alerts",
+    "caregiver sharing and export"
+  ],
+  "tools": [
+    "event API",
+    "baby event store",
+    "pattern analyzer",
+    "summaries and alerts"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/08-career-productivity-family/082-baby-care-tracker.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/08-career-productivity-family/source/082-baby-care-tracker.mmd",
+  "documentationPath": "docs/architectures/08-career-productivity-family.md#baby-care-tracker",
+  "sampleRequest": "Demonstrate the main workflow for baby-care tracker"
+}

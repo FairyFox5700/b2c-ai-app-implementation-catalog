@@ -1,0 +1,26 @@
+{
+  "id": 68,
+  "slug": "068-homework-tutor",
+  "name": "Homework tutor",
+  "category": "07-education-learning",
+  "purpose": "Guides students through homework by asking questions, giving hints and checking reasoning rather than handing over answers. A student photographs or types a problem, chooses a hint level, works step by step and receives a reflection summary.",
+  "flow": [
+    "Student UI",
+    "Safety filter",
+    "Tutor agent hint ladder",
+    "Solver/verifier tools",
+    "Step checker",
+    "Guardian/teacher report"
+  ],
+  "tools": [
+    "Safety filter",
+    "Tutor agent hint ladder",
+    "Solver/verifier tools",
+    "Step checker"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/07-education-learning/068-homework-tutor.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/07-education-learning/source/068-homework-tutor.mmd",
+  "documentationPath": "docs/architectures/07-education-learning.md#homework-tutor",
+  "sampleRequest": "Demonstrate the main workflow for homework tutor"
+}

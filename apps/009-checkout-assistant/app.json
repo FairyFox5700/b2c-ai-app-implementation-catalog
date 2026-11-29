@@ -1,0 +1,27 @@
+{
+  "id": 9,
+  "slug": "009-checkout-assistant",
+  "name": "Checkout assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Reduces friction and errors during checkout. It helps with address correction, shipping choice, payment-method questions, tax and fee explanations, and failed-payment recovery, while keeping payment handling out of the model.",
+  "flow": [
+    "Checkout UI",
+    "checkout orchestrator",
+    "address validation | shipping options | tax/fees | payment provider hosted fields",
+    "assistant explanations",
+    "order confirmation"
+  ],
+  "tools": [
+    "checkout orchestrator",
+    "address validation",
+    "shipping options",
+    "tax/fees",
+    "payment provider hosted fields",
+    "assistant explanations"
+  ],
+  "requiresApproval": true,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/009-checkout-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/009-checkout-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#checkout-assistant",
+  "sampleRequest": "Demonstrate the main workflow for checkout assistant"
+}

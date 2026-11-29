@@ -1,0 +1,26 @@
+{
+  "id": 62,
+  "slug": "062-mental-wellness-journaling-assistant",
+  "name": "Mental-wellness journaling assistant",
+  "category": "06-health-wellness-pets",
+  "purpose": "A proposed private journaling companion offering reflective prompts, mood tracking, and gentle pattern summaries. Journey: consent, choose privacy settings, journal, receive optional reflections, review trends. It does not diagnose, provide therapy, or replace mental-health professionals.",
+  "flow": [
+    "App",
+    "Local encrypted journal",
+    "Reflection agent",
+    "Crisis classifier",
+    "Insight service",
+    "Optional clinician export"
+  ],
+  "tools": [
+    "Local encrypted journal",
+    "Reflection agent",
+    "Crisis classifier",
+    "Insight service"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/06-health-wellness-pets/062-mental-wellness-journaling-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/06-health-wellness-pets/source/062-mental-wellness-journaling-assistant.mmd",
+  "documentationPath": "docs/architectures/06-health-wellness-pets.md#mental-wellness-journaling-assistant",
+  "sampleRequest": "Demonstrate the main workflow for mental-wellness journaling assistant"
+}

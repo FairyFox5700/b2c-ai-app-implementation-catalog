@@ -1,0 +1,26 @@
+{
+  "id": 3,
+  "slug": "003-personal-wardrobe-assistant",
+  "name": "Personal wardrobe assistant",
+  "category": "01-commerce-retail",
+  "purpose": "Helps users catalog clothes they already own, plan outfits from them, and spot gaps worth buying. The user photographs items, confirms detected attributes, gets daily outfit suggestions, and sees targeted purchase suggestions.",
+  "flow": [
+    "Photo capture",
+    "image pipeline segment, tag, embed",
+    "wardrobe store",
+    "outfit agent",
+    "daily plan / gap analysis",
+    "optional shop links"
+  ],
+  "tools": [
+    "image pipeline segment, tag, embed",
+    "wardrobe store",
+    "outfit agent",
+    "daily plan / gap analysis"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/01-commerce-retail/003-personal-wardrobe-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/01-commerce-retail/source/003-personal-wardrobe-assistant.mmd",
+  "documentationPath": "docs/architectures/01-commerce-retail.md#personal-wardrobe-assistant",
+  "sampleRequest": "Demonstrate the main workflow for personal wardrobe assistant"
+}

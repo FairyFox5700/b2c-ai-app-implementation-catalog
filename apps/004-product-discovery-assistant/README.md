@@ -1,0 +1,46 @@
+# 4. Product discovery assistant
+
+Helps shoppers who do not know what to search for. They browse by need, mood or use case, refine through facets and conversation, and discover products they would not have found by keyword.
+
+![Product discovery assistant architecture](../../docs/diagrams/mermaid/01-commerce-retail/004-product-discovery-assistant.svg)
+
+## Run locally
+
+From this directory:
+
+```bash
+dotnet run --project ../../src/B2CAppHost/B2CAppHost.csproj -- --profile app.json
+```
+
+Open the printed local URL. The web application exposes:
+
+- an interactive request form;
+- an approval checkbox for consequential actions;
+- the application-specific architecture diagram;
+- the eight-stage execution trace;
+- `GET /api/profile` and `POST /api/run` JSON endpoints.
+
+## How it works
+
+1. Authenticate and validate the request.
+2. Load minimal trusted context and workflow state.
+3. Build a structured proposal using only the tools in `app.json`.
+4. Ground decisions using current data and typed tools.
+5. Apply deterministic policy and schema validation.
+6. Pause state-changing actions for explicit approval.
+7. Execute with idempotency, timeout and bounded retries.
+8. Persist the outcome and emit redacted audit/evaluation events.
+
+**Configured flow:** `Query/browse UI -> intent and facet agent -> hybrid retrieval keyword + vector + graph -> diversified reranker -> explained results -> refinement loop`
+
+**Configured tools:** intent and facet agent, hybrid retrieval keyword + vector + graph, diversified reranker, explained results
+
+## Files and deeper documentation
+
+- [Editable Mermaid source](../../docs/diagrams/mermaid/01-commerce-retail/source/004-product-discovery-assistant.mmd)
+- [Complete architecture explanation](../../docs/architectures/01-commerce-retail.md#product-discovery-assistant)
+- `app.json` — independently runnable application profile
+- `../../src/B2CAppHost` — shared local web host
+- `../../src/B2CAppKit` — tested workflow engine
+
+The default host runs in deterministic demo mode and does not call live providers. Replace the planner and tool adapters with Foundry, Agent Framework, MCP, OpenAPI or domain APIs for a production implementation.

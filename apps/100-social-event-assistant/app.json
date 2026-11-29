@@ -1,0 +1,26 @@
+{
+  "id": 100,
+  "slug": "100-social-event-assistant",
+  "name": "Social-event assistant",
+  "category": "10-creative-social-public",
+  "purpose": "Helps people organise and attend gatherings such as meetups, birthdays and community events. A host describes the occasion, guest count, budget and constraints; the assistant proposes dates, venues and an agenda, drafts invitations, collects RSVPs and dietary needs, and sends reminders. Attendees can also ask it to find events nearby.",
+  "flow": [
+    "Chat UI",
+    "event planner agent",
+    "scheduling/venue tools",
+    "invitation and RSVP service",
+    "reminders",
+    "post-event feedback"
+  ],
+  "tools": [
+    "event planner agent",
+    "scheduling/venue tools",
+    "invitation and RSVP service",
+    "reminders"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/10-creative-social-public/100-social-event-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/10-creative-social-public/source/100-social-event-assistant.mmd",
+  "documentationPath": "docs/architectures/10-creative-social-public.md#social-event-assistant",
+  "sampleRequest": "Demonstrate the main workflow for social-event assistant"
+}

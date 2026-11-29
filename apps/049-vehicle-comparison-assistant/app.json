@@ -1,0 +1,24 @@
+{
+  "id": 49,
+  "slug": "049-vehicle-comparison-assistant",
+  "name": "Vehicle comparison assistant",
+  "category": "05-finance-legal-automotive",
+  "purpose": "A proposed assistant focused on side-by-side comparison of specific vehicles or variants. The user selects two to five candidates, states weighted priorities, and receives a normalized comparison of specifications, running costs, safety ratings, reliability signals and practical fit, with a transparent explanation of the ranking.",
+  "flow": [
+    "Vehicle selection",
+    "spec normalizer",
+    "multi-criteria scorer",
+    "comparison agent",
+    "table/charts with sources"
+  ],
+  "tools": [
+    "spec normalizer",
+    "multi-criteria scorer",
+    "comparison agent"
+  ],
+  "requiresApproval": false,
+  "diagramPath": "docs/diagrams/mermaid/05-finance-legal-automotive/049-vehicle-comparison-assistant.svg",
+  "diagramSourcePath": "docs/diagrams/mermaid/05-finance-legal-automotive/source/049-vehicle-comparison-assistant.mmd",
+  "documentationPath": "docs/architectures/05-finance-legal-automotive.md#vehicle-comparison-assistant",
+  "sampleRequest": "Demonstrate the main workflow for vehicle comparison assistant"
+}
