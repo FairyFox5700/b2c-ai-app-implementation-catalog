@@ -1,0 +1,53 @@
+[
+  {
+    "key": "category-deployment-linkedin",
+    "title": "B2C AI App — Reference Deployment Architecture",
+    "subtitle": "Deterministic business logic owns the system of record; the model proposes, the app decides",
+    "desc": "The application layer owns authorization, validation, workflow state and approval. The model layer only proposes actions through an allowlisted tool gateway — it never becomes the system of record.",
+    "size": {"w": 1480, "h": 740},
+
+    "nodes": [
+      {"key": "ENTRA", "x": 610, "y": 120, "icon": "entra", "title": "Entra ID", "sub": "Identity"},
+      {"key": "KEYVAULT", "x": 790, "y": 120, "icon": "az_keyvault", "title": "Key Vault", "sub": "Secrets, policy"},
+      {"key": "MONITOR", "x": 970, "y": 120, "icon": "az_appinsights", "title": "App Insights", "sub": "Telemetry, evals"},
+
+      {"key": "USER", "x": 70, "y": 330, "icon": "client", "title": "Customer channel", "sub": "Web, mobile, voice, partner"},
+      {"key": "EDGE", "x": 230, "y": 330, "icon": "az_frontdoor", "title": "Front Door + WAF", "sub": "Edge, TLS, DDoS"},
+      {"key": "API", "x": 410, "y": 330, "icon": "az_apim", "title": "API Management", "sub": "Auth, quotas, schema"},
+      {"key": "APP", "x": 610, "y": 330, "icon": "az_containerapps", "title": "App Service / Container Apps", "sub": "Deterministic workflow"},
+      {"key": "ORCH", "x": 790, "y": 330, "icon": "az_functions", "title": "Agent Framework orchestrator", "sub": "Retries, approvals, state"},
+      {"key": "MODEL", "x": 970, "y": 330, "icon": "az_openai", "title": "Foundry model endpoint", "sub": "Reasoning & planning only"},
+      {"key": "TOOLS", "x": 1150, "y": 330, "icon": "az_logicapps", "title": "Controlled tool gateway", "sub": "Typed, idempotent, audited"},
+      {"key": "DOMAIN", "x": 1330, "y": 330, "icon": "az_apim", "title": "Domain & partner APIs", "sub": "Commerce / retail systems"},
+
+      {"key": "STATE", "x": 610, "y": 500, "icon": "az_cosmos", "title": "Cosmos DB / SQL", "sub": "Workflow state"},
+      {"key": "SEARCH", "x": 790, "y": 500, "icon": "az_cognitive", "title": "AI Search / retrieval", "sub": "Grounded facts"},
+      {"key": "BUS", "x": 970, "y": 500, "icon": "az_servicebus", "title": "Service Bus", "sub": "Async retry / compensation"}
+    ],
+
+    "groups": [
+      {"label": "Control plane — identity, secrets, policy, observability", "dashed": true, "nodes": ["ENTRA", "KEYVAULT", "MONITOR"], "pad": 28},
+      {"label": "Application boundary — edge, API, orchestration, model, tools", "dashed": false, "nodes": ["EDGE", "API", "APP", "ORCH", "MODEL", "TOOLS"], "pad": 30},
+      {"label": "Data & async layer", "dashed": false, "nodes": ["STATE", "SEARCH", "BUS"], "pad": 26}
+    ],
+
+    "edges": [
+      {"s": "USER", "d": "EDGE", "kind": "req", "label": "Request", "n": "1"},
+      {"s": "EDGE", "d": "API", "kind": "req", "label": "Routed", "n": "2"},
+      {"s": "API", "d": "APP", "kind": "req", "label": "Validated call", "n": "3"},
+      {"s": "APP", "d": "ORCH", "kind": "req", "label": "Delegates", "n": "4"},
+      {"s": "ORCH", "d": "MODEL", "kind": "req", "label": "Plan / explain", "n": "5"},
+      {"s": "ORCH", "d": "TOOLS", "kind": "req", "label": "Allowlisted call", "n": "6"},
+      {"s": "TOOLS", "d": "DOMAIN", "kind": "req", "label": "Typed operation", "n": "7"},
+      {"s": "ORCH", "d": "STATE", "kind": "req", "label": "Read / write state", "n": "8a"},
+      {"s": "ORCH", "d": "SEARCH", "kind": "req", "label": "Retrieve", "n": "8b"},
+      {"s": "ORCH", "d": "BUS", "kind": "sup", "label": "Async work", "n": "8c"},
+
+      {"s": "ENTRA", "d": "APP", "kind": "id", "label": "Identity", "ss": "b", "ds": "t"},
+      {"s": "KEYVAULT", "d": "ORCH", "kind": "id", "label": "Secrets", "ss": "b", "ds": "t"},
+      {"s": "KEYVAULT", "d": "TOOLS", "kind": "id", "label": "Secrets", "ss": "br", "ds": "t"},
+      {"s": "MONITOR", "d": "ORCH", "kind": "sup", "label": "Telemetry", "ss": "bl", "ds": "t"}
+    ],
+    "notes": "Solid = primary request/data path. Blue dashed = identity, secrets, policy. Grey = supporting / telemetry / async."
+  }
+]
