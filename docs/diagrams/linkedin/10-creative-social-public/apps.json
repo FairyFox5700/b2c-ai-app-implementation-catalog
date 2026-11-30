@@ -1,0 +1,169 @@
+[
+  {
+    "num": 94, "title": "Photography coach",
+    "purpose": "Photo critique, shoot planning and practice drills for hobbyist photographers.",
+    "stages": [
+      ["Web/mobile app", "channel"],
+      ["Upload service", "backend"],
+      ["EXIF + vision analysis", "tool"],
+      ["Critique agent", "agent"],
+      ["Lesson planner", "agent"],
+      ["Progress store", "data"]
+    ]
+  },
+  {
+    "num": 95, "title": "Creative-writing assistant",
+    "purpose": "Brainstorming, outlining and feedback for fiction and nonfiction writers.",
+    "stages": [
+      ["Editor UI", "channel"],
+      ["Project service", "backend"],
+      ["Context builder (story bible)", "data"],
+      ["Writing agent", "agent"],
+      ["Critique / style tools", "tool"],
+      ["Versioned manuscript store", "data"]
+    ]
+  },
+  {
+    "num": 96, "title": "Music-discovery assistant",
+    "purpose": "Finds new music matching mood, activity and taste, with explanations.",
+    "stages": [
+      ["Chat/voice UI", "channel"],
+      ["Taste-profile service", "data"],
+      ["Candidate retrieval", "data"],
+      ["Ranking & explainer agent", "agent"],
+      ["Playlist writer", "tool"]
+    ]
+  },
+  {
+    "num": 97, "title": "Book-recommendation assistant",
+    "purpose": "Helps readers choose their next book and manage a reading list.",
+    "stages": [
+      ["Chat UI", "channel"],
+      ["Reader-profile store", "data"],
+      ["Hybrid retrieval (metadata + reviews)", "data"],
+      ["Recommender agent", "agent"],
+      ["Availability checker", "tool"],
+      ["Reading list", "data"]
+    ]
+  },
+  {
+    "num": 98, "title": "Movie and streaming assistant",
+    "purpose": "Helps households decide what to watch tonight and where to stream it.",
+    "stages": [
+      ["Chat UI", "channel"],
+      ["Household profile", "data"],
+      ["Catalogue & availability index", "data"],
+      ["Recommender agent", "agent"],
+      ["Group-consensus tool", "tool"],
+      ["Watchlist / alerts", "data"]
+    ]
+  },
+  {
+    "num": 99, "title": "Gaming assistant",
+    "purpose": "Helps players pick games, get unstuck and optimise builds without spoilers.",
+    "stages": [
+      ["Chat / overlay", "channel"],
+      ["Game-context resolver", "backend"],
+      ["Retrieval over wikis / patch notes", "data"],
+      ["Guide agent", "agent"],
+      ["Hint-level controller", "tool"],
+      ["Backlog tracker", "data"]
+    ]
+  },
+  {
+    "num": 100, "title": "Social-event assistant",
+    "purpose": "Helps people organise and attend gatherings: meetups, birthdays, community events.",
+    "stages": [
+      ["Chat UI", "channel"],
+      ["Event planner agent", "agent"],
+      ["Scheduling / venue tools", "tool"],
+      ["Invitation & RSVP service", "backend"],
+      ["Reminders", "tool"],
+      ["Post-event feedback", "data"]
+    ]
+  },
+  {
+    "num": 101, "title": "Dating-planning assistant",
+    "purpose": "Plans respectful, enjoyable dates and prepares users for first meetings safely.",
+    "stages": [
+      ["Chat UI", "channel"],
+      ["Preference profile", "data"],
+      ["Ideas & venue retrieval", "data"],
+      ["Planner agent", "agent"],
+      ["Logistics tools", "tool"],
+      ["Safety-check module", "control"]
+    ]
+  },
+  {
+    "num": 102, "title": "Wedding-planning assistant",
+    "purpose": "Coordinates timeline, budget, vendors, guests and RSVPs for a wedding.",
+    "stages": [
+      ["Web/mobile app", "channel"],
+      ["Wedding workspace", "backend"],
+      ["Planner agent", "agent"],
+      ["Vendor / venue search", "tool"],
+      ["Budget & contract tracker", "data"],
+      ["Guest / RSVP service", "backend"]
+    ]
+  },
+  {
+    "num": 103, "title": "Personal safety assistant",
+    "purpose": "Reduces daily risk and responds when a user feels unsafe, with trusted-contact escalation.",
+    "stages": [
+      ["Mobile app", "channel"],
+      ["Safety-session service", "backend"],
+      ["Risk & route tools", "tool"],
+      ["Check-in monitor", "control"],
+      ["Escalation engine", "control"],
+      ["Contacts & emergency handoff", "control"]
+    ]
+  },
+  {
+    "num": 104, "title": "Emergency-preparedness assistant",
+    "purpose": "Helps households prepare tailored plans for floods, wildfires, storms and outages.",
+    "stages": [
+      ["App", "channel"],
+      ["Household profile", "data"],
+      ["Hazard-risk service", "tool"],
+      ["Plan generator agent", "agent"],
+      ["Reminder engine", "backend"],
+      ["Official-alert relay", "external"]
+    ]
+  },
+  {
+    "num": 105, "title": "Citizen-services navigator",
+    "purpose": "Helps residents find and complete government services: renewals, benefits, fines.",
+    "stages": [
+      ["Chat / voice", "channel"],
+      ["Intent & jurisdiction router", "backend"],
+      ["Service-knowledge retrieval", "data"],
+      ["Guidance agent", "agent"],
+      ["Checklist / appointment tools", "tool"],
+      ["Human handoff", "control"]
+    ]
+  },
+  {
+    "num": 106, "title": "Immigration-document organizer",
+    "purpose": "Organizes documents, checks requirements and flags discrepancies for applicants.",
+    "stages": [
+      ["Secure upload vault", "channel"],
+      ["OCR / classification", "tool"],
+      ["Field extraction", "tool"],
+      ["Requirements checklist engine", "tool"],
+      ["Consistency checker", "control"],
+      ["Export for applicant / lawyer", "external"]
+    ]
+  },
+  {
+    "num": 107, "title": "Consumer complaint assistant",
+    "purpose": "Helps consumers resolve purchase, service, subscription or fee disputes.",
+    "stages": [
+      ["Chat UI", "channel"],
+      ["Case builder", "backend"],
+      ["Evidence extractor", "tool"],
+      ["Rights retrieval (statutes / regulator guidance)", "data"],
+      ["Letter drafter", "agent"],
+      ["Channel router / tracker", "tool"]
+    ]
+  }
+]
