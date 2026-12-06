@@ -1,10 +1,14 @@
 #!/usr/bin/env python
-"""Render and verify the catalog's committed Mermaid SVG diagrams.
+"""Render and verify the catalog's committed architecture SVG diagrams.
 
 The published architecture pages reference committed SVG files instead of asking
 GitHub to render 7-17 Mermaid blocks on one page. Editable Mermaid source lives
-beside each SVG. Rendering is pinned and `--check` compares a fresh render with
-the committed output, so stale diagrams fail CI.
+beside each SVG and remains the data source of truth for node/edge content, but
+rendering goes through the repo's light 'infographic' box-and-bullet renderer
+(scripts/infographic_render.py + generate_infographic_diagrams.py) instead of
+mermaid-cli, so every diagram shares one consistent, readable visual language.
+`--check` recomputes each source's hash and verifies the committed SVG carries
+a matching provenance header, so stale diagrams fail CI.
 """
 
 from __future__ import annotations
@@ -13,8 +17,7 @@ import argparse
 import hashlib
 import os
 import re
-import shutil
-import subprocess
+import sys
 import tempfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -22,13 +25,19 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 ARCHITECTURES = ROOT / "docs" / "architectures"
 DIAGRAMS = ROOT / "docs" / "diagrams" / "mermaid"
-PUPPETEER_CONFIG = ROOT / "scripts" / "puppeteer-config.json"
-MERMAID_VERSION = "12.2.0"
-MERMAID_PACKAGE = f"@mermaid-js/mermaid-cli@{MERMAID_VERSION}"
+RENDERER_TAG = "infographic-v1"
 MERMAID_BLOCK = re.compile(r"```mermaid\s*\n(.*?)\n```", re.DOTALL)
 IMAGE_LINK = re.compile(r"!\[[^\]]*\]\((\.\./diagrams/mermaid/[^)]+\.svg)\)")
 SOURCE_LINK = re.compile(r"\[[^\]]*\]\((\.\./diagrams/mermaid/[^)]+\.mmd)\)")
-SOURCE_HASH = re.compile(r"^<!-- source-sha256: ([0-9a-f]{64}); mermaid-cli: ([^ ]+) -->$")
+SOURCE_HASH = re.compile(r"^<!-- source-sha256: ([0-9a-f]{64}); renderer: ([^ ]+) -->$")
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from generate_infographic_diagrams import (  # noqa: E402
+    render_app_flow,
+    render_category_deployment,
+    humanize,
+)
+from generate_azure_infographics import category_title  # noqa: E402
 
 
 def temporary_directory(prefix: str) -> tempfile.TemporaryDirectory[str]:
@@ -40,18 +49,6 @@ def temporary_directory(prefix: str) -> tempfile.TemporaryDirectory[str]:
     return tempfile.TemporaryDirectory(prefix=prefix)
 
 
-def mermaid_command() -> list[str]:
-    local_name = "mmdc.cmd" if os.name == "nt" else "mmdc"
-    local = ROOT / "node_modules" / ".bin" / local_name
-    if local.is_file():
-        return [str(local)]
-
-    npx = shutil.which("npx") or shutil.which("npx.cmd")
-    if not npx:
-        raise RuntimeError("Node.js and npx are required to render diagrams")
-    return [npx, "--yes", MERMAID_PACKAGE]
-
-
 def source_digest(source: Path) -> str:
     normalized = source.read_bytes().replace(b"\r\n", b"\n").replace(b"\r", b"\n")
     return hashlib.sha256(normalized).hexdigest()
@@ -59,8 +56,15 @@ def source_digest(source: Path) -> str:
 
 def normalized_svg(source: Path, rendered: Path) -> str:
     svg = rendered.read_text(encoding="utf-8").replace("\r\n", "\n").lstrip("\ufeff")
-    metadata = f"<!-- source-sha256: {source_digest(source)}; mermaid-cli: {MERMAID_VERSION} -->"
+    metadata = f"<!-- source-sha256: {source_digest(source)}; renderer: {RENDERER_TAG} -->"
     return metadata + "\n" + svg.rstrip() + "\n"
+
+
+def category_label_for(category_dir: Path) -> str:
+    md_path = ARCHITECTURES / f"{category_dir.name}.md"
+    if md_path.is_file():
+        return category_title(md_path, category_dir.name)
+    return humanize(category_dir.name)
 
 
 def render_category(category_dir: Path, destination: Path) -> int:
@@ -69,44 +73,15 @@ def render_category(category_dir: Path, destination: Path) -> int:
         raise RuntimeError(f"No Mermaid sources found under {category_dir / 'source'}")
 
     destination.mkdir(parents=True, exist_ok=True)
-    with temporary_directory("mermaid-render-") as temp_name:
+    category_label = category_label_for(category_dir)
+    with temporary_directory("infographic-render-") as temp_name:
         temp = Path(temp_name)
-        markdown = temp / f"{category_dir.name}.md"
-        rendered_markdown = temp / f"{category_dir.name}-rendered.md"
-        markdown.write_text(
-            "\n\n".join(
-                f"## {source.stem}\n\n```mermaid\n{source.read_text(encoding='utf-8').rstrip()}\n```"
-                for source in sources
-            )
-            + "\n",
-            encoding="utf-8",
-            newline="\n",
-        )
-
-        subprocess.run(
-            [
-                *mermaid_command(),
-                "-i",
-                str(markdown),
-                "-o",
-                str(rendered_markdown),
-                "-p",
-                str(PUPPETEER_CONFIG),
-            ],
-            cwd=ROOT,
-            check=True,
-        )
-
-        generated = sorted(
-            temp.glob(f"{category_dir.name}-rendered-*.svg"),
-            key=lambda path: int(path.stem.rsplit("-", 1)[1]),
-        )
-        if len(generated) != len(sources):
-            raise RuntimeError(
-                f"{category_dir.name}: rendered {len(generated)} SVGs from {len(sources)} sources"
-            )
-
-        for source, rendered in zip(sources, generated, strict=True):
+        for source in sources:
+            rendered = temp / f"{source.stem}.svg"
+            if source.stem == "000-category-deployment":
+                render_category_deployment(str(source), str(rendered), category_label)
+            else:
+                render_app_flow(str(source), str(rendered), category_label)
             target = destination / f"{source.stem}.svg"
             target.write_text(normalized_svg(source, rendered), encoding="utf-8", newline="\n")
 
@@ -151,7 +126,7 @@ def verify_svg_metadata(expected_count: int) -> None:
         match = SOURCE_HASH.fullmatch(first_line)
         if not match:
             errors.append(f"missing source metadata: {svg.relative_to(ROOT)}")
-        elif match.group(1) != source_digest(source) or match.group(2) != MERMAID_VERSION:
+        elif match.group(1) != source_digest(source) or match.group(2) != RENDERER_TAG:
             errors.append(f"stale: {svg.relative_to(ROOT)}")
         try:
             ET.fromstring("\n".join(text.splitlines()[1:]))
